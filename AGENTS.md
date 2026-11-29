@@ -39,9 +39,9 @@ checkPaths:
   - scripts/build-docpact-0.1.9.sh
   - scripts/patches/docpact-0.1.9-rev-list-stdin.patch
   - scripts/install-git-hooks.sh
-lastReviewedAt: 2026-10-16
-lastReviewedCommit: c50cab7961e0b0ca11c26a600bd4c90fea6c6c32
-lastReviewedNote: "Reviewed Data #43: Actions-only monitoring adds scoped read-only workflow lint and existing identity-verifier tests; exact merged-PR attestation, dataset/reference assets, digests, release retirement and integration requirements remain unchanged."
+lastReviewedAt: 2026-11-29
+lastReviewedCommit: 367642d7994e0e75188e7e241fb2a4b85ffff62f
+lastReviewedNote: "Reviewed Data #45: README.md and README_CN.md add canonical Portal, Prism, TIDAS, and LCDN links and update the retired Soda4LCA URL; dataset payloads, archived release metadata, and retired release workflow remain unchanged."
 related:
   - .docpact/config.yaml
   - docs/agents/repo-architecture.md
