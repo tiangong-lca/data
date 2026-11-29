@@ -18,8 +18,9 @@ checkPaths:
   - .github/workflows/publish.yml
   - release.json
   - release_notes/**
-lastReviewedAt: 2026-06-21
-lastReviewedCommit: 1166585c6ada1d2665efcc2132fd5839b269cc75
+lastReviewedAt: 2026-11-29
+lastReviewedCommit: 367642d7994e0e75188e7e241fb2a4b85ffff62f
+lastReviewedNote: "Data #45: added canonical Portal, Prism, TIDAS, and LCDN public site discovery links and updated the retired Soda4LCA URL to lcdn.tiangong.earth without altering historical maintenance or release/license claims."
 related:
   - README_CN.md
   - AGENTS.md
@@ -30,6 +31,8 @@ related:
 # TianGong LCA Database
 
 [简体中文](README_CN.md)
+
+[TianGong LCA Database](https://www.tiangong.earth/en/lca-database) | [TianGong LCA Knowledge Base](https://prism.tiangong.earth/en/) | [TIDAS Specification](https://tidas.tiangong.earth/en/) | [TianGong LCDN](https://lcdn.tiangong.earth/)
 
 > **Maintenance notice**
 >
@@ -43,16 +46,17 @@ Welcome to the historical repository of **TianGong LCA Database**. Constructed b
 
 To make it easier for you to understand and conduct LCA using TianGong LCA data, this repository remains available as supplemental historical reference material. For active datasets, use the platform export flow.
 
-Besides, we have established an internationally universal life cycle data sharing node, the Soda4LCA, which possesses the technical foundation to connect with international data platforms such as the Global LCA Data Access (GLAD) of the United Nations and the Life Cycle Data Network (LCDN) of the European Union. For more information, please see: [TianGong Soda4LCA data node](https://lcadata.tiangong.world).
+Besides, we have established an internationally universal life cycle data sharing node, the Soda4LCA, which possesses the technical foundation to connect with international data platforms such as the Global LCA Data Access (GLAD) of the United Nations and the Life Cycle Data Network (LCDN) of the European Union. For more information, please see: [TianGong Life Cycle Data Network (LCDN)](https://lcdn.tiangong.earth/).
 
 ## List of Resources
 ### Basic information
-- [TianGong Official website](https://www.tiangong.earth/): Publish information such as related news, data, team introductions, etc.
+- [TianGong LCA Database (Portal)](https://www.tiangong.earth/en/lca-database): Browse public TianGong LCA database guides and dataset catalog pages.
 - [TianGong LCA Platform](https://lca.tiangong.earth/): Access the latest TianGong LCA data and export datasets with the platform's **Export** button.
-- [TianGong Standardized Data Collection Process](https://www.tiangong.earth/post/tiangong-standardized-data-collection-process-public-literature): Release the core principles and standardized data collection workflow.
-- [TianGong AI](https://www.tiangong.earth/ai)
-- [TianGong Team](https://www.tiangong.earth/team)
-- [TianGong LCA Data Contributor](https://www.tiangong.earth/contributors)
+- [TianGong LCA Knowledge Base (Prism)](https://prism.tiangong.earth/en/): Explore the living LCA knowledge base, concepts, and background-database guides.
+- [TIDAS Specification](https://tidas.tiangong.earth/en/): Read the TianGong Data System specification and JSON/ILCD schema documentation.
+- [TianGong Life Cycle Data Network (LCDN)](https://lcdn.tiangong.earth/): Access the public ILCD / Soda4LCA life cycle data distribution node.
+- [TianGong LCA Docs](https://docs.tiangong.earth/en/): Read platform, API, CLI, and integration documentation.
+- [TianGong Team](https://www.tiangong.earth/en/team)
 
 ### Data access
 
