@@ -39,9 +39,12 @@ checkPaths:
   - scripts/build-docpact-0.1.9.sh
   - scripts/patches/docpact-0.1.9-rev-list-stdin.patch
   - scripts/install-git-hooks.sh
-lastReviewedAt: 2026-11-29
-lastReviewedCommit: 367642d7994e0e75188e7e241fb2a4b85ffff62f
-lastReviewedNote: "Reviewed Data #45: README.md and README_CN.md add canonical Portal, Prism, TIDAS, and LCDN links and update the retired Soda4LCA URL; dataset payloads, archived release metadata, and retired release workflow remain unchanged."
+  - scripts/test-docpact-scripts.sh
+  - scripts/validate-changed-xml.py
+  - tests/test_validate_changed_xml.py
+lastReviewedAt: 2026-12-07
+lastReviewedCommit: 3c0f38a591f4a13bda4cfe4b8ead5944866ef6e7
+lastReviewedNote: "Reviewed Data #47: hardened local Docpact cache/gate scripts, bundled offline schemas/xml.xsd + schemas/catalog.xml, added Environmental Footprint to ILCDLCIAMethodologies.xml, added scripts/validate-changed-xml.py and regression tests, hardened CI workflows with sparse-checkout/shellcheck/authenticated PR lookup, and documented historical snapshot caveats."
 related:
   - .docpact/config.yaml
   - docs/agents/repo-architecture.md
@@ -98,13 +101,13 @@ Route those tasks to:
 
 ## Runtime Facts
 
-- This repo is content-oriented; it does not currently define one canonical checked-in validation wrapper like `npm run lint` or `pytest`
-- Validation is therefore change-scoped: review touched data assets directly and verify structural expectations against bundled schema/style assets when relevant
+- This repo is content-oriented and retains historical dataset payloads untouched; use `scripts/validate-changed-xml.py --base origin/main` for change-scoped XML validation (well-formedness, relative `uri` target existence, ILCD UUID checks, and offline `xmllint --nonet` via `schemas/catalog.xml` + `schemas/xml.xsd` when `xmllint` is installed)
+- Validation is change-scoped: review touched data assets directly and verify structural expectations against bundled offline schema/style assets without mass-rewriting the historical snapshot
 - GitHub Release publishing is retired as of 2026-06-21. `release.json` and `release_notes/**` are retained as historical release metadata only; current data access is through the TianGong LCA Platform export flow at https://lca.tiangong.earth/.
 - `.github/workflows/publish.yml` is intentionally a retired notice workflow. It must not create tags, archives, GitHub Releases, or release assets.
 - Repo-local documentation governance is encoded in `.docpact/config.yaml` and enforced locally by the pre-push docpact gate; `.github/workflows/ai-doc-lint.yml` is manual-dispatch fallback
-- `.github/workflows/attest-merged-pr.yml` is a manually dispatched, exact-head qualification path for an already merged same-repository PR. Its read-only job checks the immutable PR identities and complete original Docpact diff; a separate status-only job attests success only after fresh PR identity verification. It does not replace data-science review, run candidate scripts, or publish dataset content.
-- `.github/workflows/dependency-pr.yml` separately validates automation/configuration PRs with read-only workflow lint and the existing identity-verifier unit tests. Actions-only monitoring and tool pins follow `docs/agents/dependency-updates.md`; these checks do not dispatch attestation or qualify dataset content.
+- `.github/workflows/attest-merged-pr.yml` is a manually dispatched, exact-head qualification path for an already merged same-repository PR. Its read-only job uses sparse-checkout for trusted main tooling, checks the immutable PR identities and complete original Docpact diff; a separate status-only job with `pull-requests: read` and `statuses: write` attests success only after authenticated PR identity verification. It does not replace data-science review, run candidate scripts, or publish dataset content.
+- `.github/workflows/dependency-pr.yml` separately validates automation, hook, script, schema, and test PRs using sparse-checkout, `actionlint` (with `shellcheck`), direct `shellcheck`, shell regression tests (`scripts/test-docpact-scripts.sh`), and Python unit tests (`.github/scripts` and `tests`). Actions-only monitoring and tool pins follow `docs/agents/dependency-updates.md`; these checks do not dispatch attestation or qualify dataset content.
 - For documentation-governance changes, run `scripts/docpact validate-config --root . --strict` and `scripts/docpact lint --root . --base origin/main --head HEAD --mode enforce`
 
 ## Hard Boundaries
@@ -131,12 +134,12 @@ Install the versioned local hook once per checkout:
 ./scripts/install-git-hooks.sh
 ```
 
-The `pre-push` hook runs `scripts/docpact-gate.sh`, which delegates CLI lookup to `scripts/docpact` and performs strict config validation plus enforced lint before the push leaves the machine. The wrapper checks `DOCPACT_BIN`, Cargo install locations, Homebrew install locations, and then `PATH`, so local agent shells should not fail only because bare `docpact` is unavailable. The default comparison base is `origin/main`. Override it for unusual stacks with `DOCPACT_BASE_REF=<ref>` or `scripts/docpact-gate.sh --base <ref>`. The gate writes its detailed report to a temporary file so normal pushes do not create `.docpact/runs/` artifacts.
+The `pre-push` hook runs `scripts/docpact-gate.sh` (without forwarding raw Git hook arguments), which delegates CLI lookup to `scripts/docpact` and performs strict config validation plus enforced lint before the push leaves the machine. The wrapper checks `DOCPACT_BIN` first and then the deterministic cached patched 0.1.9 binary produced by `scripts/build-docpact-0.1.9.sh`, refusing to fall back silently to unpatched stock 0.1.9 binaries that fail with `E2BIG` on this repository. The default comparison base is `origin/main`. Override it for unusual stacks with `DOCPACT_BASE_REF=<ref>` or `scripts/docpact-gate.sh --base <ref>` / `--base=<ref>`; unknown flags fail closed with exit status 2. The gate writes its detailed report to a temporary file so normal pushes do not create `.docpact/runs/` artifacts.
 
-The full dataset exceeds the OS argument limit in the published Docpact 0.1.9 Git freshness query. Build the exact-source, checksum-verified 0.1.9 patch once per local shell and export its path before running the gate or pushing:
+The full dataset exceeds the OS argument limit in the published Docpact 0.1.9 Git freshness query. Build and cache the exact-source, checksum-verified 0.1.9 patch once per machine (stored under `${XDG_CACHE_HOME:-$HOME/.cache}/tiangong-data-docpact/` keyed by source commit and patch SHA-256, with automatic cleanup of temporary build directories):
 
 ```bash
-export DOCPACT_BIN="$(scripts/build-docpact-0.1.9.sh)"
+scripts/build-docpact-0.1.9.sh
 scripts/docpact-gate.sh --base origin/main
 ```
 

@@ -18,9 +18,9 @@ checkPaths:
   - .github/workflows/publish.yml
   - release.json
   - release_notes/**
-lastReviewedAt: 2026-11-29
-lastReviewedCommit: 367642d7994e0e75188e7e241fb2a4b85ffff62f
-lastReviewedNote: "Data #45: added canonical Portal, Prism, TIDAS, and LCDN public site discovery links and updated the retired Soda4LCA URL to lcdn.tiangong.earth without altering historical maintenance or release/license claims."
+lastReviewedAt: 2026-12-07
+lastReviewedCommit: 3c0f38a591f4a13bda4cfe4b8ead5944866ef6e7
+lastReviewedNote: "Data #47: documented historical snapshot legacy broken-reference caveat alongside the bundled offline XSD catalog and change-scoped XML validator; maintenance status, links, and retired release claims remain unchanged."
 related:
   - README_CN.md
   - AGENTS.md
@@ -37,6 +37,8 @@ related:
 > **Maintenance notice**
 >
 > This repository is retained as a historical snapshot and is no longer maintained as of June 21, 2026. GitHub Release downloads are no longer published from this repository. For the latest TianGong LCA data, go to the [TianGong LCA Platform](https://lca.tiangong.earth/), open the dataset you need, and use the **Export** button to download it.
+>
+> **Historical snapshot scope & local validation:** Checked-in historical XML files are preserved as archived and include known legacy broken relative references and older schema/formatting quirks that are intentionally not mass-rewritten. For targeted repository maintenance, bundled offline XSD resolution (`schemas/catalog.xml` + `schemas/xml.xsd`) and the change-scoped validator (`scripts/validate-changed-xml.py --base origin/main`) validate touched XML files locally without scanning the full historical snapshot.
 
 Welcome to the historical repository of **TianGong LCA Database**. Constructed by a community of industry experts, the TianGong LCA database brought together unit process data in China and made it available as an open reference dataset.
 

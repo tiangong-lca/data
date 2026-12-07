@@ -1,8 +1,8 @@
 version: 1
 layout: repo
-lastReviewedAt: "2026-11-29"
-lastReviewedCommit: "367642d7994e0e75188e7e241fb2a4b85ffff62f"
-lastReviewedNote: "Reviewed Data #45: README.md and README_CN.md add canonical Portal, Prism, TIDAS, and LCDN links; ownership, coverage, routing, and governance rules remain unchanged."
+lastReviewedAt: "2026-12-07"
+lastReviewedCommit: "3c0f38a591f4a13bda4cfe4b8ead5944866ef6e7"
+lastReviewedNote: "Reviewed Data #47: hardened local Docpact cache/gate scripts, bundled offline schemas/xml.xsd + schemas/catalog.xml, added Environmental Footprint to ILCDLCIAMethodologies.xml, added change-scoped XML validator and tests, hardened CI workflows with sparse-checkout/shellcheck/authenticated PR readback, removed stale Docpact triggers, and documented historical snapshot caveats."
 
 catalog:
   repos:
@@ -58,6 +58,14 @@ ownership:
           - scripts/build-docpact-0.1.9.sh
           - scripts/patches/docpact-0.1.9-rev-list-stdin.patch
           - scripts/install-git-hooks.sh
+          - scripts/test-docpact-scripts.sh
+      ownerRepo: data
+
+    - id: change-scoped-xml-validation
+      paths:
+        include:
+          - scripts/validate-changed-xml.py
+          - tests/test_validate_changed_xml.py
       ownerRepo: data
 
 coverage:
@@ -68,6 +76,9 @@ coverage:
     - scripts/build-docpact-0.1.9.sh
     - scripts/patches/docpact-0.1.9-rev-list-stdin.patch
     - scripts/install-git-hooks.sh
+    - scripts/test-docpact-scripts.sh
+    - scripts/validate-changed-xml.py
+    - tests/test_validate_changed_xml.py
     - AGENTS.md
     - README.md
     - README_CN.md
@@ -110,6 +121,7 @@ routing:
         - scripts/build-docpact-0.1.9.sh
         - scripts/patches/docpact-0.1.9-rev-list-stdin.patch
         - scripts/install-git-hooks.sh
+        - scripts/test-docpact-scripts.sh
     dataset-content:
       paths:
         - tiangong_lca_data/**
@@ -140,6 +152,8 @@ routing:
     proof:
       paths:
         - docs/agents/repo-validation.md
+        - scripts/validate-changed-xml.py
+        - tests/test_validate_changed_xml.py
         - tiangong_lca_data/**
         - schemas/**
         - stylesheets/**
@@ -188,12 +202,6 @@ rules:
         kind: deep-doc
       - path: docs/agents/repo-architecture.md
         kind: deep-doc
-      - path: ai/**
-        kind: legacy-doc-ai-layer
-      - path: .github/scripts/ai-doc-lint.mjs
-        kind: legacy-automation
-      - path: .github/scripts/ai-doc-lint.test.mjs
-        kind: legacy-automation
     requiredDocs:
       - path: AGENTS.md
         mode: review_or_update
@@ -203,7 +211,7 @@ rules:
         mode: review_or_update
       - path: docs/agents/repo-architecture.md
         mode: review_or_update
-    reason: Repo entry guidance, machine-readable routing, retained source docs, and legacy AI-doc removal must stay aligned.
+    reason: Repo entry guidance, machine-readable routing, and retained source docs must stay aligned.
   - id: data-readme-contract
     scope: repo
     repo: data
@@ -310,12 +318,30 @@ rules:
         kind: local-automation
       - path: scripts/install-git-hooks.sh
         kind: local-automation
+      - path: scripts/test-docpact-scripts.sh
+        kind: local-automation-tests
     requiredDocs:
       - path: .docpact/config.yaml
         mode: review_or_update
       - path: docs/agents/repo-validation.md
         mode: review_or_update
     reason: Local push documentation governance gates must stay aligned with repo validation guidance and docpact configuration.
+  - id: data-xml-validation-tooling
+    scope: repo
+    repo: data
+    triggers:
+      - path: scripts/validate-changed-xml.py
+        kind: local-validation-script
+      - path: tests/test_validate_changed_xml.py
+        kind: validation-tests
+    requiredDocs:
+      - path: AGENTS.md
+        mode: review_or_update
+      - path: .docpact/config.yaml
+        mode: review_or_update
+      - path: docs/agents/repo-validation.md
+        mode: review_or_update
+    reason: Change-scoped XML validation tooling and its unit tests must stay aligned with repo validation guidance and docpact configuration.
   - id: data-exact-merged-pr-ci
     scope: repo
     repo: data

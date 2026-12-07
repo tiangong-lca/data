@@ -1,7 +1,8 @@
 #!/bin/sh
 set -eu
 
-docpact_version="${DOCPACT_VERSION:-0.1.9}"
+repo_root="$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)"
+build_script="$repo_root/scripts/build-docpact-0.1.9.sh"
 
 use_candidate() {
   candidate="$1"
@@ -9,6 +10,44 @@ use_candidate() {
     printf '%s\n' "$candidate"
     return 0
   fi
+  return 1
+}
+
+find_unpatched_docpact() {
+  if [ -n "${CARGO_HOME:-}" ] && use_candidate "$CARGO_HOME/bin/docpact" >/dev/null; then
+    printf '%s\n' "$CARGO_HOME/bin/docpact"
+    return 0
+  fi
+
+  if [ -n "${HOME:-}" ] && use_candidate "$HOME/.cargo/bin/docpact" >/dev/null; then
+    printf '%s\n' "$HOME/.cargo/bin/docpact"
+    return 0
+  fi
+
+  if use_candidate "/opt/homebrew/bin/docpact" >/dev/null; then
+    printf '%s\n' "/opt/homebrew/bin/docpact"
+    return 0
+  fi
+
+  if use_candidate "/usr/local/bin/docpact" >/dev/null; then
+    printf '%s\n' "/usr/local/bin/docpact"
+    return 0
+  fi
+
+  if command -v docpact >/dev/null 2>&1; then
+    candidate="$(command -v docpact)"
+    case "$candidate" in
+      */scripts/docpact | scripts/docpact)
+        ;;
+      *)
+        if use_candidate "$candidate" >/dev/null; then
+          printf '%s\n' "$candidate"
+          return 0
+        fi
+        ;;
+    esac
+  fi
+
   return 1
 }
 
@@ -21,38 +60,25 @@ find_docpact() {
     return 127
   fi
 
-  if [ -n "${CARGO_HOME:-}" ] && use_candidate "$CARGO_HOME/bin/docpact"; then
-    return 0
+  cached_bin=""
+  if [ -f "$build_script" ]; then
+    cached_bin="$(sh "$build_script" --print-cache-path 2>/dev/null || true)"
+    if use_candidate "$cached_bin"; then
+      return 0
+    fi
   fi
 
-  if [ -n "${HOME:-}" ] && use_candidate "$HOME/.cargo/bin/docpact"; then
-    return 0
+  if unpatched_bin="$(find_unpatched_docpact)"; then
+    echo "Found unpatched docpact binary at $unpatched_bin, which can fail with E2BIG on this repository." >&2
+  else
+    echo "Patched docpact 0.1.9 was not found." >&2
   fi
-
-  if use_candidate "/opt/homebrew/bin/docpact"; then
-    return 0
+  if [ -n "$cached_bin" ]; then
+    echo "Expected cached patched binary at: $cached_bin" >&2
   fi
-
-  if use_candidate "/usr/local/bin/docpact"; then
-    return 0
-  fi
-
-  if command -v docpact >/dev/null 2>&1; then
-    candidate="$(command -v docpact)"
-    case "$candidate" in
-      */scripts/docpact | scripts/docpact | ./scripts/docpact)
-        ;;
-      *)
-        if use_candidate "$candidate"; then
-          return 0
-        fi
-        ;;
-    esac
-  fi
-
-  echo "docpact was not found." >&2
-  echo "Install it with: cargo install docpact --version $docpact_version --force" >&2
-  echo "Or set DOCPACT_BIN to an executable docpact binary." >&2
+  echo "Build and cache the checksum-verified patched 0.1.9 binary with:" >&2
+  echo "  scripts/build-docpact-0.1.9.sh" >&2
+  echo "Or set DOCPACT_BIN to a patched executable docpact binary." >&2
   return 127
 }
 
