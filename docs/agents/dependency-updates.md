@@ -15,9 +15,9 @@ checkPaths:
   - .github/dependabot.yml
   - .github/workflows/dependency-pr.yml
   - docs/agents/dependency-updates.md
-lastReviewedAt: 2026-10-16
-lastReviewedCommit: c50cab7961e0b0ca11c26a600bd4c90fea6c6c32
-lastReviewedNote: "Data #43 adds Actions-only monitoring and read-only PR checks using actionlint and existing identity-verifier tests; dataset assets, exact attestation and retired publishing remain unchanged."
+lastReviewedAt: 2026-12-07
+lastReviewedCommit: 3c0f38a591f4a13bda4cfe4b8ead5944866ef6e7
+lastReviewedNote: "Data #47 hardens dependency-pr.yml with sparse-checkout, scripts/.githooks/schemas/tests path triggers, ShellCheck via actionlint and direct linting, shell regression tests, and change-scoped XML validator tests; dataset assets, exact attestation and retired publishing boundaries remain unchanged."
 related:
   - ../../AGENTS.md
   - ./repo-validation.md
@@ -32,21 +32,28 @@ Automatic merging is not configured. The version schedule and cooldown do not
 delay security updates.
 
 The separate `Dependency workflow validation` workflow runs for main-target PRs
-touching Dependabot configuration, workflows or `.github/scripts/**`, and supports
-manual validation. It checks out the exact candidate with no persisted credentials,
-has only `contents: read`, and cancels superseded runs for the same PR. It validates
-workflow definitions with the exact actionlint release and Linux archive digest
-declared in the workflow, then runs the existing Python standard-library tests for
-the attestation identity verifier.
+touching Dependabot configuration, workflows, `.github/scripts/**`, `.githooks/**`,
+`scripts/**`, `schemas/**`, or `tests/**`, and supports manual validation. It checks
+out only those tooling and schema directories via sparse-checkout with no persisted
+credentials, has only `contents: read`, and cancels superseded runs for the same PR.
+It validates workflow definitions with the exact actionlint release and Linux archive
+digest declared in the workflow (with ShellCheck enabled), runs ShellCheck over
+repository shell scripts and hooks, runs `bash scripts/test-docpact-scripts.sh`, and
+runs the Python standard-library unit tests for the attestation identity verifier and
+change-scoped XML validator.
 
-actionlint checks workflow syntax, contexts, expressions and job contracts without
-executing the workflows it reads. Optional ShellCheck and Pyflakes integrations
-are disabled so this check does not introduce additional runtime/tool dependencies.
-Local validation uses the actionlint version pinned by the workflow:
+actionlint checks workflow syntax, contexts, expressions, embedded shell scripts (via
+ShellCheck), and job contracts without executing the workflows it reads. Optional
+Pyflakes integration remains disabled so this check does not introduce additional
+Python linter dependencies. Local validation uses the actionlint version pinned by
+the workflow plus ShellCheck:
 
 ```bash
-actionlint -shellcheck= -pyflakes=
-PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s .github/scripts -p 'test_attest_merged_pr.py' -v
+actionlint -pyflakes=
+shellcheck .githooks/pre-push scripts/docpact scripts/docpact-gate.sh scripts/build-docpact-0.1.9.sh scripts/install-git-hooks.sh scripts/test-docpact-scripts.sh
+bash scripts/test-docpact-scripts.sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s .github/scripts -p 'test_*.py' -v
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
 Changing the tool version requires checking the current stable official release,

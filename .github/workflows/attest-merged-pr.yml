@@ -46,6 +46,10 @@ jobs:
           ref: ${{ github.sha }}
           path: trusted
           fetch-depth: 0
+          sparse-checkout: |
+            scripts
+            .github/scripts
+            schemas
           persist-credentials: false
 
       - name: Test trusted identity verifier
@@ -103,30 +107,6 @@ jobs:
             --base "$VERIFIED_BASE" --head "$VERIFIED_HEAD" --mode enforce \
             --output "$RUNNER_TEMP/docpact-exact-head.json"
 
-      - name: Recheck Data PR 38 Source structure and retired Process
-        if: inputs.pr_number == '38'
-        run: |
-          set -euo pipefail
-          if ! command -v xmllint >/dev/null 2>&1; then
-            sudo apt-get update -qq
-            sudo apt-get install -y -qq libxml2-utils
-          fi
-          # The bundled schema imports W3C xml.xsd. Map that one import to a
-          # checksum-verified copy so the candidate XML is parsed with --nonet.
-          curl --fail-with-body -sSL --retry 3 --max-time 30 \
-            -o "$RUNNER_TEMP/xml.xsd" https://www.w3.org/2001/xml.xsd
-          echo "61960fb3131e38022caad5360e2f33a3382578ab3c80cd58bd74320ede61b20c  $RUNNER_TEMP/xml.xsd" \
-            | sha256sum --check --status
-          cat > "$RUNNER_TEMP/xml-catalog.xml" <<EOF
-          <catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
-            <uri name="http://www.w3.org/2001/xml.xsd" uri="file://$RUNNER_TEMP/xml.xsd"/>
-          </catalog>
-          EOF
-          XML_CATALOG_FILES="$RUNNER_TEMP/xml-catalog.xml" \
-            xmllint --nonet --noout --schema trusted/schemas/ILCD_SourceDataSet.xsd \
-            candidate/tiangong_lca_data/sources/4bc9807c-8f71-409d-91a0-b6e84199aa78.xml
-          test ! -e candidate/tiangong_lca_data/processes/a87288f0-8b94-417d-9045-c752719172f2.xml
-
   publish:
     needs: verify
     if: >-
@@ -136,6 +116,7 @@ jobs:
       github.repository == 'tiangong-lca/data'
     runs-on: ubuntu-latest
     permissions:
+      pull-requests: read
       statuses: write
     steps:
       - name: Fresh PR readback, then post exact-head success status
@@ -160,9 +141,10 @@ jobs:
           test "$EXPECTED_HEAD" = "$VERIFIED_HEAD"
           test "$EXPECTED_MERGE" = "$VERIFIED_MERGE"
 
-          # Read public PR state without granting pull-requests:read to this job.
+          # Read PR state with authenticated pull-requests:read to avoid anonymous API rate limits.
           pr_json="$(curl --fail-with-body -sS --retry 3 --max-time 30 \
             -H 'Accept: application/vnd.github+json' \
+            -H "Authorization: Bearer $STATUS_TOKEN" \
             "https://api.github.com/repos/tiangong-lca/data/pulls/$PR_NUMBER")"
           jq -e --argjson number "$PR_NUMBER" --arg base "$VERIFIED_BASE" \
             --arg head "$VERIFIED_HEAD" \

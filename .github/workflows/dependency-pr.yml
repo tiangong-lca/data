@@ -8,6 +8,10 @@ on:
       - .github/dependabot.yml
       - .github/workflows/**
       - .github/scripts/**
+      - .githooks/**
+      - scripts/**
+      - schemas/**
+      - tests/**
   workflow_dispatch:
 
 permissions:
@@ -28,6 +32,12 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          sparse-checkout: |
+            .github
+            .githooks
+            scripts
+            schemas
+            tests
           persist-credentials: false
 
       - name: Install checksum-pinned actionlint
@@ -41,7 +51,24 @@ jobs:
           tar -xzf "$archive" -C "$RUNNER_TEMP" actionlint
 
       - name: Validate workflow syntax and GitHub Actions contracts
-        run: '"$RUNNER_TEMP/actionlint" -shellcheck= -pyflakes='
+        run: '"$RUNNER_TEMP/actionlint" -pyflakes='
 
-      - name: Test existing attestation identity verifier
-        run: python3 -m unittest discover -s .github/scripts -p 'test_attest_merged_pr.py' -v
+      - name: Lint repository shell scripts and hooks
+        run: |
+          set -euo pipefail
+          shellcheck \
+            .githooks/pre-push \
+            scripts/docpact \
+            scripts/docpact-gate.sh \
+            scripts/build-docpact-0.1.9.sh \
+            scripts/install-git-hooks.sh \
+            scripts/test-docpact-scripts.sh
+
+      - name: Test Docpact wrapper and gate scripts
+        run: bash scripts/test-docpact-scripts.sh
+
+      - name: Test attestation identity verifier and change-scoped XML validator
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s .github/scripts -p 'test_*.py' -v
+          python3 -m unittest discover -s tests -p 'test_*.py' -v

@@ -29,9 +29,12 @@ checkPaths:
   - scripts/build-docpact-0.1.9.sh
   - scripts/patches/docpact-0.1.9-rev-list-stdin.patch
   - scripts/install-git-hooks.sh
-lastReviewedAt: 2026-11-29
-lastReviewedCommit: 367642d7994e0e75188e7e241fb2a4b85ffff62f
-lastReviewedNote: "Reviewed Data #45: README.md and README_CN.md add canonical Portal, Prism, TIDAS, and LCDN links; repository ownership and retired release architecture remain unchanged."
+  - scripts/test-docpact-scripts.sh
+  - scripts/validate-changed-xml.py
+  - tests/test_validate_changed_xml.py
+lastReviewedAt: 2026-12-07
+lastReviewedCommit: 3c0f38a591f4a13bda4cfe4b8ead5944866ef6e7
+lastReviewedNote: "Reviewed Data #47: bundled offline schemas/xml.xsd + schemas/catalog.xml, added Environmental Footprint to ILCDLCIAMethodologies.xml, added change-scoped XML validation script/tests, hardened Docpact gate scripts and CI workflows; repository ownership and retired release architecture remain unchanged."
 related:
   - AGENTS.md
   - .docpact/config.yaml
@@ -45,8 +48,9 @@ related:
 ## Owned Surfaces
 
 - `tiangong_lca_data/**` is the checked-in dataset payload and bundled package content.
-- `schemas/**` contains schema reference files that travel with the data repository.
+- `schemas/**` contains schema reference files that travel with the data repository, including bundled `schemas/xml.xsd` and `schemas/catalog.xml` for offline XSD validation.
 - `stylesheets/**` contains transformation or presentation assets that ship with the data repository.
+- `scripts/validate-changed-xml.py` and `tests/test_validate_changed_xml.py` provide zero-dependency, change-scoped XML well-formedness, relative URI, UUID, and offline XSD validation without mutating the historical snapshot.
 - `release.json` records the historical dataset release version retained with archived release metadata.
 - `release_notes/**` records archived versioned data release notes and release history.
 - `README.md`, `README_CN.md`, and `wechat.jpg` are human-facing repository context and assets.
@@ -72,8 +76,8 @@ A merged PR in this repository is repo-complete only. If the dataset snapshot mu
 
 ## Local Docpact Push Gate
 
-This repository has a versioned local `pre-push` hook under `.githooks/pre-push` that delegates to `scripts/docpact-gate.sh`. The gate resolves the CLI through `scripts/docpact`, so local agent shells do not need bare `docpact` on `PATH`. The hook is a local developer guard for docpact config validation and enforced doc-governance linting; ordinary PRs and pushes rely on the local gate; `.github/workflows/ai-doc-lint.yml` is manual-dispatch fallback for remote reproduction.
+This repository has a versioned local `pre-push` hook under `.githooks/pre-push` that delegates to `scripts/docpact-gate.sh` without forwarding raw Git hook arguments. The gate resolves the cached patched 0.1.9 CLI through `scripts/docpact` (built once by `scripts/build-docpact-0.1.9.sh`), refusing to fall back silently to unpatched stock binaries that hit `E2BIG`. The hook is a local developer guard for docpact config validation and enforced doc-governance linting; ordinary PRs and pushes rely on the local gate; `.github/workflows/ai-doc-lint.yml` is manual-dispatch fallback for remote reproduction.
 
 The temporary Docpact 0.1.9 build patch is governance tooling only. It does not change data package content or the retired release workflow.
 
-The separate read-only dependency workflow checks automation/configuration PRs with workflow lint and the existing identity-verifier unit tests. It executes no attestation, publication or dataset generation workflow; [the dependency guide](dependency-updates.md) owns its monitoring and validation details.
+The separate read-only dependency workflow checks automation, hook, script, schema, and test PRs using sparse-checkout, workflow/shell lint, shell regression tests, and Python unit tests. It executes no attestation, publication or dataset generation workflow; [the dependency guide](dependency-updates.md) owns its monitoring and validation details.

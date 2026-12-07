@@ -18,9 +18,9 @@ checkPaths:
   - .github/workflows/publish.yml
   - release.json
   - release_notes/**
-lastReviewedAt: 2026-11-29
-lastReviewedCommit: 367642d7994e0e75188e7e241fb2a4b85ffff62f
-lastReviewedNote: "Data #45：补充门户、知识库、TIDAS 与 LCDN 公开站点规范链接，并将失效的 Soda4LCA 地址更新为 lcdn.tiangong.earth；历史维护说明与发布/许可声明保持不变。"
+lastReviewedAt: 2026-12-07
+lastReviewedCommit: 3c0f38a591f4a13bda4cfe4b8ead5944866ef6e7
+lastReviewedNote: "Data #47：补充历史快照已知遗留失效引用说明以及内置离线 XSD 目录与变更范围 XML 校验脚本说明；维护状态、规范链接与归档发布声明保持不变。"
 related:
   - README.md
   - AGENTS.md
@@ -37,6 +37,8 @@ related:
 > **维护说明**
 >
 > 本仓库作为历史快照保留，自 2026 年 6 月 21 日起不再维护，也不再通过 GitHub Release 发布下载文件。如需获取最新的天工 LCA 数据，请访问 [天工 LCA 平台](https://lca.tiangong.earth/)，打开所需数据集后使用平台中的 **Export** 按钮导出。
+>
+> **历史快照说明与本地校验：** 仓库中保留的历史 XML 数据集按归档原貌存放，包含已知的遗留失效相对引用及早期结构/格式差异，不作批量改写。针对定向维护变更，仓库提供内置离线 XSD 解析目录（`schemas/catalog.xml` 与 `schemas/xml.xsd`）及变更范围校验脚本（`scripts/validate-changed-xml.py --base origin/main`），仅校验受影响的 XML 文件。
 
 欢迎访问 **天工 LCA 数据库**的历史仓库。天工 LCA 数据库由行业专家社区共同建设，汇集了中国本土单元过程数据，并将其作为开放参考数据集提供使用。
 
