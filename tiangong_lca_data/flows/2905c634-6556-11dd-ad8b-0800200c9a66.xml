@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sulfur oxides</baseName>
 </name>
-      <common:synonyms xml:lang="en">AC1L1ARN;Anhydride, Sulfurous;Dioxide, Sulfur;Fermenicide liquid;Fermenicide powder;Oxosulfane oxide;RAHZWNYVWXNFOC-UHFFFAOYSA-;SO2;SULFUR-DIOXIDE;Schwefel(IV)-oxid;Schwefeldioxid;Schwefeldioxyd;Siarki dwutlenek;Sulfur dioxide (NF);Sulfur dioxide (SO2);Sulfur oxide (SO2);Sulfur superoxide;Sulfurous acid anhydride;Sulfurous anhydride;Sulfurous oxide;Surfur dioxide (anhydrous);dioxidosulfur;sulfur dioxide;sulphur dioxide</common:synonyms>
+      <common:synonyms xml:lang="en">SOx</common:synonyms>
       <common:synonyms xml:lang="de">Schwefeldioxyd</common:synonyms>
       <common:synonyms xml:lang="pl">Siarki dwutlenek</common:synonyms>
       <classificationInformation>

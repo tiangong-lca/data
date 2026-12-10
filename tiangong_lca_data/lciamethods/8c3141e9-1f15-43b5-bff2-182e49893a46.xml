@@ -3,7 +3,8 @@
  <LCIAMethodInformation>
   <dataSetInformation>
 <common:UUID>8c3141e9-1f15-43b5-bff2-182e49893a46</common:UUID>
-<common:name xml:lang="en">Human toxicity, non-cancer_organics</common:name>
+<common:name xml:lang="en">Human toxicity, non-cancer-organics</common:name>
+<common:name xml:lang="zh">人类毒性, 非致癌-有机物</common:name>
 <methodology>Environmental Footprint</methodology>
 <impactCategory>Non-cancer human health effects</impactCategory>
 <impactIndicator>Comparative Toxic Unit for human (CTUh)</impactIndicator>
@@ -41224,7 +41225,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="fae25851-0bf1-4a5d-ab3c-375fad19063e" type="flow data set" uri="../flows/fae25851-0bf1-4a5d-ab3c-375fad19063e.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -141754,7 +141755,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="fe0acd60-3ddc-11dd-a8d9-0050c2490048" type="flow data set" uri="../flows/fe0acd60-3ddc-11dd-a8d9-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -160904,7 +160905,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="e2fb79f3-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f3-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -168414,7 +168415,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="e2fb79f0-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f0-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -227684,7 +227685,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="e2fb79f4-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f4-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -245954,7 +245955,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="e2fb79f1-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f1-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -292904,7 +292905,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="e2fb79ee-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79ee-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -299234,7 +299235,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="e2fb79ef-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79ef-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to fresh water)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to fresh water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -312744,7 +312745,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="fe0acd60-3ddc-11dd-a8d7-0050c2490048" type="flow data set" uri="../flows/fe0acd60-3ddc-11dd-a8d7-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -314344,7 +314345,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="e2fb79f2-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f2-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to sea water)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to sea water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -319554,7 +319555,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="e2fb79f5-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f5-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -330954,7 +330955,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="fe0acd60-3ddc-11dd-a8d8-0050c2490048" type="flow data set" uri="../flows/fe0acd60-3ddc-11dd-a8d8-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -343814,7 +343815,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="4d9a8790-3ddd-11dd-96e1-0050c2490048" type="flow data set" uri="../flows/4d9a8790-3ddd-11dd-96e1-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -389014,7 +389015,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="76687408-858e-48d8-b122-ec7bf5bb752d" type="flow data set" uri="../flows/76687408-858e-48d8-b122-ec7bf5bb752d.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">butene (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">butene, homopolymer (products derived from butene) (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>

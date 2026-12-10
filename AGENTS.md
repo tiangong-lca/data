@@ -42,9 +42,9 @@ checkPaths:
   - scripts/test-docpact-scripts.sh
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
-lastReviewedAt: 2026-12-07
-lastReviewedCommit: 3c0f38a591f4a13bda4cfe4b8ead5944866ef6e7
-lastReviewedNote: "Reviewed Data #47: hardened local Docpact cache/gate scripts, bundled offline schemas/xml.xsd + schemas/catalog.xml, added Environmental Footprint to ILCDLCIAMethodologies.xml, added scripts/validate-changed-xml.py and regression tests, hardened CI workflows with sparse-checkout/shellcheck/authenticated PR lookup, and documented historical snapshot caveats."
+lastReviewedAt: 2026-12-10
+lastReviewedCommit: 66eda6d8687782a98e65c0d12b17023cb52445a2
+lastReviewedNote: "Reviewed Data #49: synced upstream linancn/EF-reference-package-3.1-Correction PR #3-#8 (commit 6a114a8fe3849612fcc478cc03dd825346191d32) across 280 flow XMLs and 25 LCIA method XMLs (including 9ec743ea -> 503699e0 filename alignment, EF-01 b2ad66ce GLO -42.950, EF-18/CO POCP factors, bilingual method names, and flow CAS/baseName/synonym/flow-property fixes); repository ownership, branch policy, and retired release boundaries remain unchanged."
 related:
   - .docpact/config.yaml
   - docs/agents/repo-architecture.md

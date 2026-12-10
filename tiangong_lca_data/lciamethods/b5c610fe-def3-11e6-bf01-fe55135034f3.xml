@@ -5,6 +5,7 @@
 		<dataSetInformation>
 			<common:UUID>b5c610fe-def3-11e6-bf01-fe55135034f3</common:UUID>
 			<common:name xml:lang="en">Photochemical ozone formation - human health</common:name>
+			<common:name xml:lang="zh">光化学烟雾, 人类健康</common:name>
 			<methodology>Environmental Footprint</methodology>
 			<impactCategory>Photochemical ozone creation</impactCategory>
 			<impactIndicator>Tropospheric ozone concentration increase</impactIndicator>
@@ -2510,6 +2511,106 @@
 		<factor>
 			<referenceToFlowDataSet refObjectId="0c86331f-bdc6-4933-a679-0664eee45d0c" type="flow data set" uri="../flows/0c86331f-bdc6-4933-a679-0664eee45d0c.xml" version="01.00.004">
 				<common:shortDescription xml:lang="en">carbon monoxide (fossil) (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.0456</meanValue>
+			<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="242520d7-9e70-4422-af5c-6ea7042703fb" type="flow data set" uri="../flows/242520d7-9e70-4422-af5c-6ea7042703fb.xml" version="01.00.004">
+				<common:shortDescription xml:lang="en">carbon monoxide (biogenic) (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.0456</meanValue>
+			<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="28adb254-63de-4eea-baee-1cdab96554ed" type="flow data set" uri="../flows/28adb254-63de-4eea-baee-1cdab96554ed.xml" version="01.00.004">
+				<common:shortDescription xml:lang="en">carbon monoxide (biogenic) (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.0456</meanValue>
+			<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="63969afa-e2f6-4833-8def-32244fa4142e" type="flow data set" uri="../flows/63969afa-e2f6-4833-8def-32244fa4142e.xml" version="01.00.004">
+				<common:shortDescription xml:lang="en">carbon monoxide (biogenic) (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.0456</meanValue>
+			<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="8a313a02-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a313a02-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
+				<common:shortDescription xml:lang="en">carbon monoxide (biogenic) (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.0456</meanValue>
+			<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="a29f36f7-efd4-4420-867c-3aa2ecac8cba" type="flow data set" uri="../flows/a29f36f7-efd4-4420-867c-3aa2ecac8cba.xml" version="01.00.004">
+				<common:shortDescription xml:lang="en">carbon monoxide (biogenic) (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.0456</meanValue>
+			<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="577f5b6b-82d6-4dc6-9207-927f9a1b273d" type="flow data set" uri="../flows/577f5b6b-82d6-4dc6-9207-927f9a1b273d.xml" version="01.00.004">
+				<common:shortDescription xml:lang="en">carbon monoxide (land use change) (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.0456</meanValue>
+			<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="7126de37-7d78-48d1-819b-7c973fc63670" type="flow data set" uri="../flows/7126de37-7d78-48d1-819b-7c973fc63670.xml" version="01.00.004">
+				<common:shortDescription xml:lang="en">carbon monoxide (land use change) (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.0456</meanValue>
+			<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="8a313bb0-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a313bb0-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
+				<common:shortDescription xml:lang="en">carbon monoxide (land use change) (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.0456</meanValue>
+			<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="cfb825a8-709e-4d1b-9a6e-d500c6f66b77" type="flow data set" uri="../flows/cfb825a8-709e-4d1b-9a6e-d500c6f66b77.xml" version="01.00.004">
+				<common:shortDescription xml:lang="en">carbon monoxide (land use change) (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.0456</meanValue>
+			<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="fa690678-920c-4f34-a407-d94e408ec11a" type="flow data set" uri="../flows/fa690678-920c-4f34-a407-d94e408ec11a.xml" version="01.00.004">
+				<common:shortDescription xml:lang="en">carbon monoxide (land use change) (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -9489,6 +9590,15 @@
 		<factor>
 			<referenceToFlowDataSet refObjectId="2a1621b7-af49-4ecb-8ebc-f5a37c6b5c85" type="flow data set" uri="../flows/2a1621b7-af49-4ecb-8ebc-f5a37c6b5c85.xml" version="03.00.004">
 				<common:shortDescription xml:lang="en">2-methylbutan-1-ol (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+			</referenceToFlowDataSet>
+			<location/>
+			<exchangeDirection>Output</exchangeDirection>
+			<meanValue>0.826</meanValue>
+			<generalComment/>
+		</factor>
+		<factor>
+			<referenceToFlowDataSet refObjectId="079c74c7-6334-4bd4-95cf-2e4f60e7602f" type="flow data set" uri="../flows/079c74c7-6334-4bd4-95cf-2e4f60e7602f.xml" version="00.00.002">
+				<common:shortDescription xml:lang="en">2-methylbutan-1-ol (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>

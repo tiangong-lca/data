@@ -4,6 +4,7 @@
   <dataSetInformation>
 <common:UUID>b2ad66ce-c78d-11e6-9d9d-cec0c932ce01</common:UUID>
 <common:name xml:lang="en">Water use</common:name>
+<common:name xml:lang="zh">水资源消耗</common:name>
 <methodology>Environmental Footprint</methodology>
 <impactCategory>other</impactCategory>
 <impactIndicator>User deprivation potential (deprivation-weighted water consumption)</impactIndicator>
@@ -18986,7 +18987,7 @@
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
-<meanValue>-4.2955E+01</meanValue>
+<meanValue>-4.2950E+01</meanValue>
 <dataDerivationTypeStatus>Unknown derivation</dataDerivationTypeStatus>
   <generalComment/>
 </factor>

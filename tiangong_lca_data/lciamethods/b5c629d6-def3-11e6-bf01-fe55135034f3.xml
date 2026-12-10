@@ -4,6 +4,7 @@
   <dataSetInformation>
 <common:UUID>b5c629d6-def3-11e6-bf01-fe55135034f3</common:UUID>
 <common:name xml:lang="en">Ozone depletion</common:name>
+<common:name xml:lang="zh">臭氧消耗</common:name>
 <methodology>Environmental Footprint</methodology>
 <impactCategory>Ozone depletion</impactCategory>
 <impactIndicator>Ozone Depletion Potential (ODP) </impactIndicator>
@@ -1093,6 +1094,15 @@
   <factor>
 <referenceToFlowDataSet refObjectId="9ae439e4-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/9ae439e4-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004"> 
   <common:shortDescription xml:lang="en">Methyl bromide(Mass,kg,Emissions to urban air close to ground)</common:shortDescription>
+</referenceToFlowDataSet>
+<exchangeDirection>Output</exchangeDirection>
+<meanValue>0.57</meanValue>
+<dataDerivationTypeStatus>Calculated</dataDerivationTypeStatus>
+  <generalComment/>
+</factor>
+  <factor>
+<referenceToFlowDataSet refObjectId="b5e3438d-f01c-4e18-89fb-a0215d5ba067" type="flow data set" uri="../flows/b5e3438d-f01c-4e18-89fb-a0215d5ba067.xml" version="01.00.004"> 
+  <common:shortDescription xml:lang="en">Methyl bromide(Mass,kg,Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <exchangeDirection>Output</exchangeDirection>
 <meanValue>0.57</meanValue>

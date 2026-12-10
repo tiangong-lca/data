@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>7d11f8ca-e251-11e6-bf01-fe55135034f3</common:UUID>
       <name>
-        <baseName xml:lang="en">1,1-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane</baseName>
+        <baseName xml:lang="en">1,1-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane]</baseName>
 </name>
-      
+      <common:synonyms xml:lang="en"/>
       
       <classificationInformation>
         <common:elementaryFlowCategorization>

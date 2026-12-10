@@ -5,6 +5,7 @@
 		<dataSetInformation>
 			<common:UUID>05316e7a-b254-4bea-9cf0-6bf33eb5c630</common:UUID>
 			<common:name xml:lang="en">Ecotoxicity, freshwater</common:name>
+			<common:name xml:lang="zh">生态毒性, 淡水</common:name>
 			<methodology>Environmental Footprint</methodology>
 			<impactCategory>Aquatic eco-toxicity</impactCategory>
 			<impactIndicator>Comparative Toxic Unit for ecosystems (CTUe) </impactIndicator>
@@ -4417,7 +4418,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="0ce4c692-7497-41ae-b630-97f9722eee16" type="flow data set" uri="../flows/0ce4c692-7497-41ae-b630-97f9722eee16.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">basic violet 2 (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -8087,7 +8088,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="2ffca6ac-fb8c-49ff-87aa-a4e5da526c21" type="flow data set" uri="../flows/2ffca6ac-fb8c-49ff-87aa-a4e5da526c21.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -43397,7 +43398,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="e2fb79ee-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79ee-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -58547,7 +58548,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="ba46efaa-8075-497a-a304-a9408b255e0e" type="flow data set" uri="../flows/ba46efaa-8075-497a-a304-a9408b255e0e.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -89117,7 +89118,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="4d9a8790-3ddd-11dd-96e1-0050c2490048" type="flow data set" uri="../flows/4d9a8790-3ddd-11dd-96e1-0050c2490048.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -106897,7 +106898,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="e2fb79f5-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f5-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -108997,7 +108998,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="e2fb79f2-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f2-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to sea water)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to sea water)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -120687,7 +120688,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="fe0acd60-3ddc-11dd-a8d8-0050c2490048" type="flow data set" uri="../flows/fe0acd60-3ddc-11dd-a8d8-0050c2490048.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -180437,7 +180438,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="da63d12c-c4eb-4956-a1f7-dd83f579e841" type="flow data set" uri="../flows/da63d12c-c4eb-4956-a1f7-dd83f579e841.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to sea water)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to sea water)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -184687,7 +184688,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="76cd1a4d-513f-404b-80d6-54b3401b98f3" type="flow data set" uri="../flows/76cd1a4d-513f-404b-80d6-54b3401b98f3.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -205437,7 +205438,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="9dccd6a0-43be-4a9c-88cd-b09695f64bd7" type="flow data set" uri="../flows/9dccd6a0-43be-4a9c-88cd-b09695f64bd7.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">basic violet 8 (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -229507,7 +229508,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="c2df57bc-bfe7-467a-b8f2-b1bf9f2700a4" type="flow data set" uri="../flows/c2df57bc-bfe7-467a-b8f2-b1bf9f2700a4.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -259007,7 +259008,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="aea8b4ce-a45f-43ad-90b0-976d848ee020" type="flow data set" uri="../flows/aea8b4ce-a45f-43ad-90b0-976d848ee020.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -259817,7 +259818,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="a49780f7-2e15-4d96-9010-d49ccb96c5d0" type="flow data set" uri="../flows/a49780f7-2e15-4d96-9010-d49ccb96c5d0.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">basic violet 9 (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -264287,7 +264288,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="3934355c-15ce-44d6-8fbe-b2ffdd808626" type="flow data set" uri="../flows/3934355c-15ce-44d6-8fbe-b2ffdd808626.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">basic violet 3 (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -270907,7 +270908,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="f78f6832-92fb-42c9-ad86-ea1cc5524b80" type="flow data set" uri="../flows/f78f6832-92fb-42c9-ad86-ea1cc5524b80.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -311477,7 +311478,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="e2fb79ef-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79ef-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to fresh water)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to fresh water)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -316107,7 +316108,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="62324a88-5f09-4ac4-95d7-8230e00fde1a" type="flow data set" uri="../flows/62324a88-5f09-4ac4-95d7-8230e00fde1a.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">basic violet 5 (Mass, kg, Emissions to sea water)</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to sea water)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -375447,7 +375448,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="e2fb79f1-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f1-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -384127,7 +384128,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="3ae40407-ab7b-460e-877c-95e71e920bc7" type="flow data set" uri="../flows/3ae40407-ab7b-460e-877c-95e71e920bc7.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">basic violet 4 (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -388757,7 +388758,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="fbe88181-4955-4fa3-ac5d-f0b9a35c53ed" type="flow data set" uri="../flows/fbe88181-4955-4fa3-ac5d-f0b9a35c53ed.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">basic violet 13 (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -388777,7 +388778,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="ba232b23-9491-45ab-977f-8dfb8b524409" type="flow data set" uri="../flows/ba232b23-9491-45ab-977f-8dfb8b524409.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">basic violet 11 (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -392577,7 +392578,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="fae25851-0bf1-4a5d-ab3c-375fad19063e" type="flow data set" uri="../flows/fae25851-0bf1-4a5d-ab3c-375fad19063e.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -395627,7 +395628,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="e2fb79f4-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f4-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -403977,7 +403978,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="ba13c942-4750-4808-80e5-3c5af57bac66" type="flow data set" uri="../flows/ba13c942-4750-4808-80e5-3c5af57bac66.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -472207,7 +472208,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="f3ed77d4-cc94-4c03-a687-aa28c6fbac50" type="flow data set" uri="../flows/f3ed77d4-cc94-4c03-a687-aa28c6fbac50.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -492667,7 +492668,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="569b3ff0-923a-4842-a22a-1d2814a64d3d" type="flow data set" uri="../flows/569b3ff0-923a-4842-a22a-1d2814a64d3d.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -515317,7 +515318,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="2c4262fa-6ee1-4ddd-bde6-9ad35fe72d19" type="flow data set" uri="../flows/2c4262fa-6ee1-4ddd-bde6-9ad35fe72d19.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -524407,7 +524408,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="da24c7b9-b9ef-44bf-a726-5c8e7282a2cc" type="flow data set" uri="../flows/da24c7b9-b9ef-44bf-a726-5c8e7282a2cc.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">basic violet 12 (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -524417,7 +524418,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="ed2da0e9-043b-470c-9f77-8513aebc5962" type="flow data set" uri="../flows/ed2da0e9-043b-470c-9f77-8513aebc5962.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -532947,7 +532948,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="c08910ab-8ad3-419c-bf56-ce6549206e97" type="flow data set" uri="../flows/c08910ab-8ad3-419c-bf56-ce6549206e97.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -540597,7 +540598,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="a6b5c7a1-5e5f-4c98-a055-85611f597a07" type="flow data set" uri="../flows/a6b5c7a1-5e5f-4c98-a055-85611f597a07.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">basic violet 10 (Mass, kg, Emissions to fresh water)</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to fresh water)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -554257,7 +554258,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="fe0acd60-3ddc-11dd-a8d9-0050c2490048" type="flow data set" uri="../flows/fe0acd60-3ddc-11dd-a8d9-0050c2490048.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -570197,7 +570198,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="572137b4-bbd8-4dad-83e5-5458cfb59171" type="flow data set" uri="../flows/572137b4-bbd8-4dad-83e5-5458cfb59171.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -608117,7 +608118,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="8024b05e-3a8e-4196-bda3-1488c31b5865" type="flow data set" uri="../flows/8024b05e-3a8e-4196-bda3-1488c31b5865.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">basic violet 7 (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -613777,7 +613778,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="7e2b93ae-cd6e-4355-aec7-d6e2f3bc743f" type="flow data set" uri="../flows/7e2b93ae-cd6e-4355-aec7-d6e2f3bc743f.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -617877,7 +617878,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="7043b365-9796-4971-89b7-060f3bc51e73" type="flow data set" uri="../flows/7043b365-9796-4971-89b7-060f3bc51e73.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to sea water)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to sea water)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -617967,7 +617968,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="5d3e4983-e629-4fc1-aca7-03ef02a35b80" type="flow data set" uri="../flows/5d3e4983-e629-4fc1-aca7-03ef02a35b80.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -659347,7 +659348,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="e2fb79f3-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f3-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -659787,7 +659788,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="e2fb79f0-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/e2fb79f0-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -680617,7 +680618,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="782ae43c-2c2f-4154-80c2-4f2f7a730b4f" type="flow data set" uri="../flows/782ae43c-2c2f-4154-80c2-4f2f7a730b4f.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to fresh water)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to fresh water)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -695647,7 +695648,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="6d66804c-4dfc-432e-8ece-9c268811db20" type="flow data set" uri="../flows/6d66804c-4dfc-432e-8ece-9c268811db20.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">basic violet 6 (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">basic violet 1 (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -702067,7 +702068,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="e7f41296-fc5e-43e5-ba56-dadbc88fcb2b" type="flow data set" uri="../flows/e7f41296-fc5e-43e5-ba56-dadbc88fcb2b.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to fresh water)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to fresh water)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -702977,7 +702978,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="76687408-858e-48d8-b122-ec7bf5bb752d" type="flow data set" uri="../flows/76687408-858e-48d8-b122-ec7bf5bb752d.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">butene (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+				<common:shortDescription xml:lang="en">butene, homopolymer (products derived from butene) (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -707357,7 +707358,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="573303c3-6843-4e79-9ef3-140d889fa492" type="flow data set" uri="../flows/573303c3-6843-4e79-9ef3-140d889fa492.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -712147,7 +712148,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="fe0acd60-3ddc-11dd-a8d7-0050c2490048" type="flow data set" uri="../flows/fe0acd60-3ddc-11dd-a8d7-0050c2490048.xml" version="03.00.004">
-				<common:shortDescription xml:lang="en">methacrylate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">methyl acrylate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -713547,7 +713548,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="5cb269aa-01cb-492a-b344-ba63d381e37d" type="flow data set" uri="../flows/5cb269aa-01cb-492a-b344-ba63d381e37d.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -725027,7 +725028,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="9dc0b1a2-7bb7-409e-b2ca-40ffc165810d" type="flow data set" uri="../flows/9dc0b1a2-7bb7-409e-b2ca-40ffc165810d.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -726787,7 +726788,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="4ee4c280-11b7-421c-b967-52f17a91bcac" type="flow data set" uri="../flows/4ee4c280-11b7-421c-b967-52f17a91bcac.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -727787,7 +727788,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="529108ef-688b-4cff-8da3-090d3c2aa498" type="flow data set" uri="../flows/529108ef-688b-4cff-8da3-090d3c2aa498.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">1-pentene (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+				<common:shortDescription xml:lang="en">pentene (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -757767,7 +757768,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="891e6275-65c2-41c2-a681-ded4169c5aae" type="flow data set" uri="../flows/891e6275-65c2-41c2-a681-ded4169c5aae.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>
@@ -789277,7 +789278,7 @@
 		</factor>
 		<factor>
 			<referenceToFlowDataSet refObjectId="2e35e741-3510-4bcb-b48d-61881ca51ad5" type="flow data set" uri="../flows/2e35e741-3510-4bcb-b48d-61881ca51ad5.xml" version="00.00.002">
-				<common:shortDescription xml:lang="en">calcium dihydrogen phosphate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+				<common:shortDescription xml:lang="en">calcium hydrogen phosphate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 			</referenceToFlowDataSet>
 			<location/>
 			<exchangeDirection>Output</exchangeDirection>

@@ -4,6 +4,7 @@
   <dataSetInformation>
 <common:UUID>7fce5b3a-66b8-4ce1-91e8-a925aee1f186</common:UUID>
 <common:name xml:lang="en">Climate change-Fossil</common:name>
+<common:name xml:lang="zh">气候变化-化石源</common:name>
 <methodology>Environmental Footprint</methodology>
 <impactCategory>Climate change</impactCategory>
 <impactIndicator>Radiative forcing as Global Warming Potential (GWP100)</impactIndicator>
@@ -831,7 +832,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11fab4-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11fab4-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane] (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -1001,7 +1002,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a311c48-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a311c48-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Hep- tadecafluorodec-1-ene (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Heptadecafluorodec-1-ene (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -1251,7 +1252,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11e33a-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11e33a-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,13,13,15,15-eico- safluoro-2,5,8,11,14-Pentaoxapentadecane (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,13,13,15,15-eicosafluoro-2,5,8,11,14-Pentaoxapentadecane (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -1341,7 +1342,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11e52e-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11e52e-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,13,13,15,15-eico- safluoro-2,5,8,11,14-Pentaoxapentadecane (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,13,13,15,15-eicosafluoro-2,5,8,11,14-Pentaoxapentadecane (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -1421,7 +1422,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a31235a-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a31235a-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Non- adecafluoroundecan-1-ol (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Nonadecafluoroundecan-1-ol (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -1961,7 +1962,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11eed4-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11eed4-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-hexa- decafluoro-2,5,8,11-Tetraoxadodecane (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-hexadecafluoro-2,5,8,11-Tetraoxadodecane (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -2501,7 +2502,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11ed3a-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11ed3a-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-hexa- decafluoro-2,5,8,11-Tetraoxadodecane (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-hexadecafluoro-2,5,8,11-Tetraoxadodecane (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -3361,7 +3362,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11fdfc-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11fdfc-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane] (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -3461,7 +3462,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a31201c-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a31201c-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Non- adecafluoroundecan-1-ol (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Nonadecafluoroundecan-1-ol (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -3471,7 +3472,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11e9c0-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11e9c0-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,13,13,15,15-eico- safluoro-2,5,8,11,14-Pentaoxapentadecane (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,13,13,15,15-eicosafluoro-2,5,8,11,14-Pentaoxapentadecane (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -3821,7 +3822,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11f546-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11f546-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-hexa- decafluoro-2,5,8,11-Tetraoxadodecane (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-hexadecafluoro-2,5,8,11-Tetraoxadodecane (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -5691,7 +5692,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11fc58-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11fc58-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane] (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -5701,7 +5702,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11f064-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11f064-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-hexa- decafluoro-2,5,8,11-Tetraoxadodecane (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-hexadecafluoro-2,5,8,11-Tetraoxadodecane (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -6301,7 +6302,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11f8ca-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11f8ca-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane] (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -7021,7 +7022,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11eb78-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11eb78-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,13,13,15,15-eico- safluoro-2,5,8,11,14-Pentaoxapentadecane (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,13,13,15,15-eicosafluoro-2,5,8,11,14-Pentaoxapentadecane (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -7751,7 +7752,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a312828-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a312828-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Non- adecafluoroundecan-1-ol (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Nonadecafluoroundecan-1-ol (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -8291,7 +8292,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a310e88-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a310e88-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Hep- tadecafluorodec-1-ene (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Heptadecafluorodec-1-ene (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -9011,7 +9012,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a3121b6-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a3121b6-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Non- adecafluoroundecan-1-ol (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Nonadecafluoroundecan-1-ol (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -9311,7 +9312,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a311e6e-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a311e6e-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Hep- tadecafluorodec-1-ene (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Heptadecafluorodec-1-ene (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -9991,7 +9992,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a311a36-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a311a36-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Hep- tadecafluorodec-1-ene (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Heptadecafluorodec-1-ene (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
