@@ -2,8 +2,9 @@
 <?xml-stylesheet type='text/xsl' href='../../stylesheets/lciamethod2html.xsl'?><LCIAMethodDataSet xmlns="http://lca.jrc.it/ILCD/LCIAMethod" xmlns:common="http://lca.jrc.it/ILCD/Common" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" xsi:schemaLocation="http://lca.jrc.it/ILCD/LCIAMethod ../../schemas/ILCD_LCIAMethodDataSet.xsd">      
  <LCIAMethodInformation>
   <dataSetInformation>
-<common:UUID>b5c602c6-def3-11e6-bf01-fe55135034f3</common:UUID>              
+<common:UUID>b5c602c6-def3-11e6-bf01-fe55135034f3</common:UUID>
 <common:name xml:lang="en">EF-particulate Matter</common:name>
+<common:name xml:lang="zh">颗粒物</common:name>
 <methodology>Environmental Footprint</methodology>
 <impactCategory>Respiratory inorganics</impactCategory>
 <impactIndicator>Impact on human health</impactIndicator>

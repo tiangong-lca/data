@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">gypsum</baseName>
 </name>
-      <common:synonyms xml:lang="en">A 30;AB1002300;AC1L2NH5;AC1LAX8M;Anhydrite;Anhydrous calcium sulfate;Anhydrous gypsum;Anhydrous sulfate of lime;Basic calcium sulfate;CALCIUM SULFATE;CAS 20;CaSO4;Calcium sulfate (1:1);Calcium sulfate (CaSO4);Calcium sulfate, anhydrous;Calcium sulfuricum;Calcium sulphate, natural;Crysalba;Drierite;Drierite(R);Franklin Fiber H 45;GIBS;Kalziumsulfat;Karstenite;Muriacite;Natural anhydrite;Oparex 10;Osteoset;Pigment white 25;Plaster of Paris, anhydrite;SSS-A;Satin White;Sulfuric acid, calcium salt;Sulfuric acid, calcium salt (1:1);Surfuric acid calcium(2+) salt (1:1);Thiolite;calcium sulphate</common:synonyms>
+      <common:synonyms xml:lang="en">Calcium sulfate dihydrate;CaSO4.2H2O</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Resources</common:category>
@@ -14,7 +14,7 @@
           <common:category level="2">Non-renewable material resources from ground</common:category>
 </common:elementaryFlowCategorization>
 </classificationInformation>
-      <CASNumber>7778-18-9</CASNumber>
+      <CASNumber>13397-24-5</CASNumber>
       <common:generalComment xml:lang="en">Reference elementary flow of the International Reference Life Cycle Data System (ILCD).</common:generalComment>
 </dataSetInformation>
     <quantitativeReference>

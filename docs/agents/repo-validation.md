@@ -37,9 +37,9 @@ checkPaths:
   - scripts/test-docpact-scripts.sh
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
-lastReviewedAt: 2026-12-07
-lastReviewedCommit: 3c0f38a591f4a13bda4cfe4b8ead5944866ef6e7
-lastReviewedNote: "Reviewed Data #47: added offline XSD catalog (schemas/xml.xsd + schemas/catalog.xml), Environmental Footprint methodology entry, change-scoped XML validator and tests, deterministic Docpact caching and flag validation, shell regression tests, and hardened CI workflows."
+lastReviewedAt: 2026-12-10
+lastReviewedCommit: 66eda6d8687782a98e65c0d12b17023cb52445a2
+lastReviewedNote: "Reviewed Data #49: synced upstream linancn/EF-reference-package-3.1-Correction PR #3-#8 (commit 6a114a8fe3849612fcc478cc03dd825346191d32) across 280 flow XMLs and 25 LCIA method XMLs; validated all 280 flows (0 well-formedness/URI/UUID errors, 0 non-CASNumber XSD errors under ILCD 1.1 unpadded-CAS caveat) and all 25 LCIA methods (25/25 filename==UUID, EN+ZH names, 0 newly introduced URI gaps); validation tooling and governance rules remain unchanged."
 related:
   - AGENTS.md
   - .docpact/config.yaml

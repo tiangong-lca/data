@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrocarbons, c3-4</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;hydrocarbons,c3-4;petroleumgas;butane;c3/c4mixture;coupec3-c4;lpg;propane;propanebutanetechnicalmix;propylenerefinerygrade;refineryc3mix</common:synonyms>
+      <common:synonyms xml:lang="en">petroleum product;hydrocarbons,c3-4;petroleumgas;c3/c4mixture;coupec3-c4;lpg;propanebutanetechnicalmix;propylenerefinerygrade;refineryc3mix</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -3,7 +3,8 @@
  <LCIAMethodInformation>
   <dataSetInformation>
 <common:UUID>503699e0-eca9-4089-8bf8-e0f49c93e578</common:UUID>
-<common:name xml:lang="en">Human toxicity, cancer_organics</common:name>
+<common:name xml:lang="en">Human toxicity, cancer-organics</common:name>
+<common:name xml:lang="zh">人类毒性, 致癌-有机物</common:name>
 <methodology>Environmental Footprint</methodology>
 <impactCategory>Cancer human health effects</impactCategory>
 <impactIndicator>Comparative Toxic Unit for human (CTUh) </impactIndicator>
@@ -11793,7 +11794,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="3a0708b6-44e1-458e-8702-49da1a099fe8" type="flow data set" uri="../flows/3a0708b6-44e1-458e-8702-49da1a099fe8.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -28103,7 +28104,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="ef83568c-1dcf-41c8-8e8e-e858e9ce8c09" type="flow data set" uri="../flows/ef83568c-1dcf-41c8-8e8e-e858e9ce8c09.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -46943,7 +46944,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="df97302e-534e-4a8d-ae83-9920cd654945" type="flow data set" uri="../flows/df97302e-534e-4a8d-ae83-9920cd654945.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to fresh water)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to fresh water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -65013,7 +65014,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="2009c787-6123-4074-ba32-5934267530bc" type="flow data set" uri="../flows/2009c787-6123-4074-ba32-5934267530bc.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -72703,7 +72704,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="5bd6768c-c9f5-4a3f-a05d-2d2d349b1445" type="flow data set" uri="../flows/5bd6768c-c9f5-4a3f-a05d-2d2d349b1445.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -77613,7 +77614,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="c9fa8940-cd81-4964-b8aa-133098195452" type="flow data set" uri="../flows/c9fa8940-cd81-4964-b8aa-133098195452.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -78913,7 +78914,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="bcfe35cb-6ffe-4951-8f37-3478bfbd8130" type="flow data set" uri="../flows/bcfe35cb-6ffe-4951-8f37-3478bfbd8130.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -81073,7 +81074,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="eb998f1c-ab52-4255-b859-1fa865848d7a" type="flow data set" uri="../flows/eb998f1c-ab52-4255-b859-1fa865848d7a.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -81943,7 +81944,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="0b0fbc84-3592-47f8-9735-17d3f38fecd8" type="flow data set" uri="../flows/0b0fbc84-3592-47f8-9735-17d3f38fecd8.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -112063,7 +112064,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="d931883f-f189-47e0-a9fb-4df1b37da4e7" type="flow data set" uri="../flows/d931883f-f189-47e0-a9fb-4df1b37da4e7.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -117583,7 +117584,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="14f562b9-5272-410d-ac82-fec1cbe7f353" type="flow data set" uri="../flows/14f562b9-5272-410d-ac82-fec1cbe7f353.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to sea water)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to sea water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -117673,7 +117674,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="ee97f00c-ec02-4a3d-b4f3-b11ac330da78" type="flow data set" uri="../flows/ee97f00c-ec02-4a3d-b4f3-b11ac330da78.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -122263,7 +122264,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="064591e0-b497-4575-a0e5-5f71cfa772ac" type="flow data set" uri="../flows/064591e0-b497-4575-a0e5-5f71cfa772ac.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,3-benzenediamine (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,3-benzenediamine dihydrochloride (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>

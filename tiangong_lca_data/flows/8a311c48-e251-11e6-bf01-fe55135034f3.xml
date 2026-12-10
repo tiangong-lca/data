@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>8a311c48-e251-11e6-bf01-fe55135034f3</common:UUID>
       <name>
-        <baseName xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Hep- tadecafluorodec-1-ene</baseName>
+        <baseName xml:lang="en">3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Heptadecafluorodec-1-ene</baseName>
 </name>
-      
+      <common:synonyms xml:lang="en"/>
       
       <classificationInformation>
         <common:elementaryFlowCategorization>
