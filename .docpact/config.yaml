@@ -1,8 +1,8 @@
 version: 1
 layout: repo
-lastReviewedAt: "2026-12-10"
-lastReviewedCommit: "66eda6d8687782a98e65c0d12b17023cb52445a2"
-lastReviewedNote: "Reviewed Data #49: synced upstream linancn/EF-reference-package-3.1-Correction PR #3-#8 (commit 6a114a8fe3849612fcc478cc03dd825346191d32) across 280 flow XMLs and 25 LCIA method XMLs (including 9ec743ea -> 503699e0 filename alignment, EF-01 b2ad66ce GLO -42.950, EF-18/CO POCP factors, bilingual method names, and flow CAS/baseName/synonym/flow-property fixes); catalog, ownership, coverage, and docpact rules remain unchanged."
+lastReviewedAt: "2026-12-12"
+lastReviewedCommit: "5bf698d92fa495356d4d93118b7836caf974ee57"
+lastReviewedNote: "Data #51 adds read-only changed XML validation on main pull requests with mandatory offline XSD checks. Historical dataset bytes and release behavior remain unchanged."
 
 catalog:
   repos:
@@ -32,6 +32,7 @@ ownership:
           - .github/workflows/ai-doc-lint.yml
           - .github/workflows/attest-merged-pr.yml
           - .github/workflows/dependency-pr.yml
+          - .github/workflows/validate-xml.yml
           - .github/dependabot.yml
           - .github/scripts/attest_merged_pr.py
           - .github/scripts/test_attest_merged_pr.py
@@ -94,6 +95,7 @@ coverage:
     - .github/workflows/ai-doc-lint.yml
     - .github/workflows/attest-merged-pr.yml
     - .github/workflows/dependency-pr.yml
+    - .github/workflows/validate-xml.yml
     - .github/dependabot.yml
     - .github/scripts/attest_merged_pr.py
     - .github/scripts/test_attest_merged_pr.py
@@ -151,6 +153,7 @@ routing:
         - .github/scripts/test_attest_merged_pr.py
     proof:
       paths:
+        - .github/workflows/validate-xml.yml
         - docs/agents/repo-validation.md
         - scripts/validate-changed-xml.py
         - tests/test_validate_changed_xml.py
@@ -330,6 +333,8 @@ rules:
     scope: repo
     repo: data
     triggers:
+      - path: .github/workflows/validate-xml.yml
+        kind: read-only-xml-validation
       - path: scripts/validate-changed-xml.py
         kind: local-validation-script
       - path: tests/test_validate_changed_xml.py

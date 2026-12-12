@@ -1,0 +1,46 @@
+name: Validate changed XML
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - tiangong_lca_data/**
+      - schemas/**
+      - scripts/validate-changed-xml.py
+      - tests/test_validate_changed_xml.py
+      - .github/workflows/validate-xml.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: changed-xml-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  changed-xml:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the candidate and its complete reference tree
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Ensure offline schema validation is available
+        run: |
+          if ! command -v xmllint >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends libxml2-utils
+          fi
+          xmllint --version
+      - name: Verify the XML validator with positive and negative fixtures
+        run: python3 -m unittest discover -s tests -p 'test_validate_changed_xml.py' -v
+      - name: Check only changed XML against the bundled offline schemas
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$HEAD_SHA"
+          python3 scripts/validate-changed-xml.py --base "$BASE_SHA" --head "$HEAD_SHA" --require-xmllint

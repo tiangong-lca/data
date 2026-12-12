@@ -35,11 +35,12 @@ checkPaths:
   - scripts/patches/docpact-0.1.9-rev-list-stdin.patch
   - scripts/install-git-hooks.sh
   - scripts/test-docpact-scripts.sh
+  - .github/workflows/validate-xml.yml
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
-lastReviewedAt: 2026-12-10
-lastReviewedCommit: 66eda6d8687782a98e65c0d12b17023cb52445a2
-lastReviewedNote: "Reviewed Data #49: synced upstream linancn/EF-reference-package-3.1-Correction PR #3-#8 (commit 6a114a8fe3849612fcc478cc03dd825346191d32) across 280 flow XMLs and 25 LCIA method XMLs; validated all 280 flows (0 well-formedness/URI/UUID errors, 0 non-CASNumber XSD errors under ILCD 1.1 unpadded-CAS caveat) and all 25 LCIA methods (25/25 filename==UUID, EN+ZH names, 0 newly introduced URI gaps); validation tooling and governance rules remain unchanged."
+lastReviewedAt: 2026-12-12
+lastReviewedCommit: 5bf698d92fa495356d4d93118b7836caf974ee57
+lastReviewedNote: "Data #51 adds read-only changed XML validation on main pull requests with mandatory offline XSD checks. Historical dataset bytes and release behavior remain unchanged."
 related:
   - AGENTS.md
   - .docpact/config.yaml
@@ -59,6 +60,8 @@ This repository is content-oriented and retains its historical dataset snapshot 
 - Documentation-governance changes require docpact validation.
 
 ## Change-Scoped XML and Offline XSD Validation
+
+The read-only `.github/workflows/validate-xml.yml` job runs for main-target changes to dataset payloads, schemas, the validator, its tests or the workflow. It verifies the PR head, checks the positive and negative fixtures, then compares that head with its merge base against the event base SHA. Hosted runs require `xmllint` and the bundled offline schemas. A pre-existing error in a touched file still fails validation. Unchanged historical files remain available as reference targets and are never bulk validated. Deletions alone do not prove the absence of inbound links.
 
 The checked-in historical dataset snapshot preserves legacy payloads as archived and contains known broken relative references and older schema/formatting quirks. Do not mass-edit historical dataset files; validate only touched XML files when making targeted changes:
 
