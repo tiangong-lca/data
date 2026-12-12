@@ -207,6 +207,23 @@ class ValidateChangedXmlTests(unittest.TestCase):
             self.assertEqual(len(errors_bad), 1)
             self.assertIn("offline XSD validation failed", errors_bad[0])
 
+    def test_pr_gate_requires_exact_changed_files_and_offline_schema_checks(self) -> None:
+        workflow = (REPO_ROOT / ".github/workflows/validate-xml.yml").read_text()
+        self.assertIn("  pull_request:\n    branches: [main]", workflow)
+        self.assertIn("      - tiangong_lca_data/**", workflow)
+        self.assertIn("  contents: read", workflow)
+        self.assertNotIn("pull_request_target:", workflow)
+        self.assertNotIn("secrets.", workflow)
+        self.assertIn("ref: ${{ github.event.pull_request.head.sha }}", workflow)
+        self.assertIn("fetch-depth: 0", workflow)
+        self.assertIn("persist-credentials: false", workflow)
+        self.assertIn("BASE_SHA: ${{ github.event.pull_request.base.sha }}", workflow)
+        self.assertIn("HEAD_SHA: ${{ github.event.pull_request.head.sha }}", workflow)
+        self.assertIn(
+            'python3 scripts/validate-changed-xml.py --base "$BASE_SHA" --head "$HEAD_SHA" --require-xmllint',
+            workflow,
+        )
+
     def test_git_diff_discovery_and_cli_invocation(self) -> None:
         with self._create_sandbox() as tmp_name:
             root = Path(tmp_name)

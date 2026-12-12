@@ -30,11 +30,12 @@ checkPaths:
   - scripts/patches/docpact-0.1.9-rev-list-stdin.patch
   - scripts/install-git-hooks.sh
   - scripts/test-docpact-scripts.sh
+  - .github/workflows/validate-xml.yml
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
-lastReviewedAt: 2026-12-10
-lastReviewedCommit: 66eda6d8687782a98e65c0d12b17023cb52445a2
-lastReviewedNote: "Reviewed Data #49: synced upstream linancn/EF-reference-package-3.1-Correction PR #3-#8 (commit 6a114a8fe3849612fcc478cc03dd825346191d32) across 280 flow XMLs and 25 LCIA method XMLs (including 9ec743ea -> 503699e0 filename alignment); repository ownership and retired release architecture remain unchanged."
+lastReviewedAt: 2026-12-12
+lastReviewedCommit: 5bf698d92fa495356d4d93118b7836caf974ee57
+lastReviewedNote: "Data #51 adds read-only changed XML validation on main pull requests with mandatory offline XSD checks. Historical dataset bytes and release behavior remain unchanged."
 related:
   - AGENTS.md
   - .docpact/config.yaml
@@ -50,6 +51,7 @@ related:
 - `tiangong_lca_data/**` is the checked-in dataset payload and bundled package content.
 - `schemas/**` contains schema reference files that travel with the data repository, including bundled `schemas/xml.xsd` and `schemas/catalog.xml` for offline XSD validation.
 - `stylesheets/**` contains transformation or presentation assets that ship with the data repository.
+- `.github/workflows/validate-xml.yml` checks out the full candidate so relative links resolve. Only changed XML files enter the validator.
 - `scripts/validate-changed-xml.py` and `tests/test_validate_changed_xml.py` provide zero-dependency, change-scoped XML well-formedness, relative URI, UUID, and offline XSD validation without mutating the historical snapshot.
 - `release.json` records the historical dataset release version retained with archived release metadata.
 - `release_notes/**` records archived versioned data release notes and release history.
