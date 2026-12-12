@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c14-22</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c14-22;palmerablc35;palmerablc50;pristerene4943;pristerene4945</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c14-22;palmerablc35;palmerablc50;pristerene4943;pristerene4945</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

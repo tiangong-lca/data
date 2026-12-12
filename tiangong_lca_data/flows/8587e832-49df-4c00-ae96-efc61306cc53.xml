@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">disodium selenite</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumselenite</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumselenite</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

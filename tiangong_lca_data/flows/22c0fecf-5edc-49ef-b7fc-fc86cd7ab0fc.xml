@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium phosphinate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumphosphinate;hypophosphitedesodiumtc;sodiumhypophosphite;sodiumhypophosphitehpgrade;sodiumhypophosphitemnh;sodiumhypophosphitemonohydrate;sodiumhypophosphitetechgrade;sodiumhypophosphiteupgrade;sofibex;sofibexhd;sofibexsuisseothernamessodiumhypophosphite</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumphosphinate;hypophosphitedesodiumtc;sodiumhypophosphite;sodiumhypophosphitehpgrade;sodiumhypophosphitemnh;sodiumhypophosphitemonohydrate;sodiumhypophosphitetechgrade;sodiumhypophosphiteupgrade;sofibex;sofibexhd;sofibexsuisseothernamessodiumhypophosphite</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">potassium cyanide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;potassiumcyanide;cyplus(r)potassiumcyanide</common:synonyms>
+      <common:synonyms xml:lang="en">potassiumcyanide;cyplus(r)potassiumcyanide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-{9-azatricyclo[9.4.0.0³,⁸]pentadeca-1(11),3(8),4,6,9,12,14-heptaen-10-ylmethyl}-2,3-dihydro-1h-isoindole-1,3-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1h-isoindole-1,3(2h)-dione,2-(11h-dibenz[b,e]azepin-6-ylmethyl)-</common:synonyms>
+      <common:synonyms xml:lang="en">1h-isoindole-1,3(2h)-dione,2-(11h-dibenz[b,e]azepin-6-ylmethyl)-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>b4c1df30-36b7-4d95-b2c4-84aa3d313663</common:UUID>
       <name>
-        <baseName xml:lang="en">6,6'-[[3,3',5,5'-tetrakis(1,1-dimethylethyl)-[1,1'- biphenyl]-2,2'-diyl] bis(oxy)]bis-dibenzo[d,f][1,3,2]-dioxaphosphepin</baseName>
+        <baseName xml:lang="en">6,6'-[[3,3',5,5'-tetrakis(1,1-dimethylethyl)-[1,1'-biphenyl]-2,2'-diyl] bis(oxy)]bis-dibenzo[d,f][1,3,2]-dioxaphosphepin</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;lpoxo(sm)normax(tm)catalyst</common:synonyms>
+      <common:synonyms xml:lang="en">lpoxo(sm)normax(tm)catalyst</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

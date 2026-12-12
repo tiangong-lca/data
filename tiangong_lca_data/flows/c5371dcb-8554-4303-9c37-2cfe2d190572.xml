@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4,4,4-trifluoro-3-methylamino-but-2-enoic acid ethyl ester, (2z)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

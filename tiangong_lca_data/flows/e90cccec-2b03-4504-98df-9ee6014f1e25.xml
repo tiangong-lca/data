@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium o,o-diethyl dithiophosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiumo,o-diethyldithiophosphate;danafloat123;ep1-na;ethyl-dtp-na</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumo,o-diethyldithiophosphate;danafloat123;ep1-na;ethyl-dtp-na</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

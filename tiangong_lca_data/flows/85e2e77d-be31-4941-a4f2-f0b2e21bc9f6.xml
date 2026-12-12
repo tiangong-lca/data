@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-bis[1-(tert-butylperoxy)-1-methylethyl]benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;di-tert-butylî±,î±,î±&amp;#039;,î±&amp;#039;-tetramethyl-(p-phenylenedimethylene)diperoxide</common:synonyms>
+      <common:synonyms xml:lang="en">di-tert-butylî±,î±,î±',î±'-tetramethyl-(p-phenylenedimethylene)diperoxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

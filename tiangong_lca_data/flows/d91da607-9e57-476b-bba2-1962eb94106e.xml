@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-(4-methyl-1h-imidazol-1-yl)-5-(trifluoromethyl)aniline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;5-(4-methyl-imidiazol-1-yl)-3-trifluoromethyl-phenylamine;amn107b6;methimidazolyl-tfm-benzamine</common:synonyms>
+      <common:synonyms xml:lang="en">5-(4-methyl-imidiazol-1-yl)-3-trifluoromethyl-phenylamine;amn107b6;methimidazolyl-tfm-benzamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>88fafd85-badb-478b-8622-2307c03b6639</common:UUID>
       <name>
-        <baseName xml:lang="en">x sodium (8-x) hydrogen {ethane-1,2-diylbis[nitrilobis(methylene)]}tetrakis(phosphonate)/n/n</baseName>
+        <baseName xml:lang="en">x sodium (8-x) hydrogen {ethane-1,2-diylbis[nitrilobis(methylene)]}tetrakis(phosphonate)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[ethylenebis[nitrilobis(methylene)]]tetrakisphosphonicacid,sodiumsalt;aquacidâ®1095ex;cublene3016;cublene3115;cublene3115s</common:synonyms>
+      <common:synonyms xml:lang="en">[ethylenebis[nitrilobis(methylene)]]tetrakisphosphonicacid,sodiumsalt;aquacidâ®1095ex;cublene3016;cublene3115;cublene3115s</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

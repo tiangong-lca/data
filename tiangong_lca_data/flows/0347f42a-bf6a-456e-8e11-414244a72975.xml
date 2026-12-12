@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-anhydro-2,3,6-tri-o-oleoyl-l-iditol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;anhydro-d-glucitoltrioleate;mosselmansorbitantrioleate;radiasurf7354;radiasurf7355;radiasurf7755;span85;span85v</common:synonyms>
+      <common:synonyms xml:lang="en">anhydro-d-glucitoltrioleate;mosselmansorbitantrioleate;radiasurf7354;radiasurf7355;radiasurf7755;span85;span85v</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

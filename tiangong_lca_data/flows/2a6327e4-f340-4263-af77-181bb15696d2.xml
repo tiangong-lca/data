@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">disodium dithionite</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumdithionite;sodiumhydrosulphite;albitea;albiteaf;albiteb;albited;albitede;albitee;albiteeb;albiteef;albitela;albitelef;albitepb;albitepc;albitepm;disodiumdithionite;disodiumhydrosulfite;dithionousacid,disodiumsalt(8ci,9ci);hydrosulfite(prd30496991);hydrosulfitf(prd30497001);hydrosulfitkonz.basf(prd30048423);hydrosulfitp;natriumdithionit;sodiumdithionite(na2(s2o4));sodiumdithionite(na2s2o4);sodiumhydrosulfite;sodiumhydrosulfite(na2s2o4);sodiumhydrosulfite90%;sodiumhyposulfiteothernamessodiumhydrosulfite</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumdithionite;sodiumhydrosulphite;albitea;albiteaf;albiteb;albited;albitede;albitee;albiteeb;albiteef;albitela;albitelef;albitepb;albitepc;albitepm;disodiumdithionite;disodiumhydrosulfite;dithionousacid,disodiumsalt(8ci,9ci);hydrosulfite(prd30496991);hydrosulfitf(prd30497001);hydrosulfitkonz.basf(prd30048423);hydrosulfitp;natriumdithionit;sodiumdithionite(na2(s2o4));sodiumdithionite(na2s2o4);sodiumhydrosulfite;sodiumhydrosulfite(na2s2o4);sodiumhydrosulfite90%;sodiumhyposulfiteothernamessodiumhydrosulfite</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

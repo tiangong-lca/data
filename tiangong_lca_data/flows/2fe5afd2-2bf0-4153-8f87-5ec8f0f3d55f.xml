@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tolazamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tolazamide</common:synonyms>
+      <common:synonyms xml:lang="en">tolazamide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

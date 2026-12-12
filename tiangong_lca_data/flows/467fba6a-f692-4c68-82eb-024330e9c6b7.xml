@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trimethoxy(methyl)silane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;trimethoxy(methyl)silane;88742methyltrimethoxysilane;a-1130;a-163;dowcorning(r)z6070silane;dowcorning(r)z-6071silane;dowcorning(r)z-6366silane;dynasylan(r)mtms;loceram;methyltrimethoxysilane;mts-31r;n-mp;siloprencrosslinkertp3312;tsl8113;tsl8113e;tsl8113m</common:synonyms>
+      <common:synonyms xml:lang="en">trimethoxy(methyl)silane;88742methyltrimethoxysilane;a-1130;a-163;dowcorning(r)z6070silane;dowcorning(r)z-6071silane;dowcorning(r)z-6366silane;dynasylan(r)mtms;loceram;methyltrimethoxysilane;mts-31r;n-mp;siloprencrosslinkertp3312;tsl8113;tsl8113e;tsl8113m</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">potassium hydrogen carbonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;potassiumhydrogencarbonate;kaliumhydrogencarbonat;potassiumacidcarbonate;potassiumbicarbonate</common:synonyms>
+      <common:synonyms xml:lang="en">potassiumhydrogencarbonate;kaliumhydrogencarbonat;potassiumacidcarbonate;potassiumbicarbonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

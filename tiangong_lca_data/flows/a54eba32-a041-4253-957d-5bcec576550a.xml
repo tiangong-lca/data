@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of 2-propenoic acid and 1,2-propanediol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;acrylicacid,monoesterwithpropane-1,2-diol;1,2-propanediol,monoacrylate(8ci);2-propenoicacid,monoesterwith1,2-propanediol(9ci);acrylicacid,monoesterwith1,2-propanediol(8ci);hpa;hydroxypropylacrylate;propyleneglycolacrylate;rocryl(tm)430(hpa)monomerla</common:synonyms>
+      <common:synonyms xml:lang="en">acrylicacid,monoesterwithpropane-1,2-diol;1,2-propanediol,monoacrylate(8ci);2-propenoicacid,monoesterwith1,2-propanediol(9ci);acrylicacid,monoesterwith1,2-propanediol(8ci);hpa;hydroxypropylacrylate;propyleneglycolacrylate;rocryl(tm)430(hpa)monomerla</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

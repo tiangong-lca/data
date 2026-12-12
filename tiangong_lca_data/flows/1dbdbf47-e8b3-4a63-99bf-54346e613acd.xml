@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">potassium perchlorate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;potassiumperchlorate</common:synonyms>
+      <common:synonyms xml:lang="en">potassiumperchlorate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

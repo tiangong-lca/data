@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>b9572c23-b3ef-4e28-8d0d-44e68e1e4090</common:UUID>
       <name>
-        <baseName xml:lang="en">n-[3-({[2,2-dimethyl-3-(morpholin-4-yl)propylidene]amino}methyl)-3,5,5-trimethylcyclohexyl]-2,2-dimethyl-3-(morpholin-4-yl)propan-1-imine/n</baseName>
+        <baseName xml:lang="en">n-[3-({[2,2-dimethyl-3-(morpholin-4-yl)propylidene]amino}methyl)-3,5,5-trimethylcyclohexyl]-2,2-dimethyl-3-(morpholin-4-yl)propan-1-imine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sikahã¤rtermi</common:synonyms>
+      <common:synonyms xml:lang="en">sikahã¤rtermi</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

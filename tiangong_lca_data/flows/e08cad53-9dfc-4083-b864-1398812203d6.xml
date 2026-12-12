@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium hydrogen {[bis(phosphonomethyl)amino]methyl}phosphonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[nitrilotris(methylene)]trisphosphonicacid,sodiumsalt;aminotris(methylenephosphonicacid),sodiumsalt;atmp.na5;atmp.xna;briquest301-30sh;briquest301-32s;cublena4014;cublena4015;nitrilotrimethylenetris(phosphonicacid),sodiumsalt;pentasodiumsaltofaminotrimethylenephosphonicacid;phosphonicacid,[nitrilotris(methylene)]tris-,sodiumsalt;poliflux</common:synonyms>
+      <common:synonyms xml:lang="en">[nitrilotris(methylene)]trisphosphonicacid,sodiumsalt;aminotris(methylenephosphonicacid),sodiumsalt;atmp.na5;atmp.xna;briquest301-30sh;briquest301-32s;cublena4014;cublena4015;nitrilotrimethylenetris(phosphonicacid),sodiumsalt;pentasodiumsaltofaminotrimethylenephosphonicacid;phosphonicacid,[nitrilotris(methylene)]tris-,sodiumsalt;poliflux</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

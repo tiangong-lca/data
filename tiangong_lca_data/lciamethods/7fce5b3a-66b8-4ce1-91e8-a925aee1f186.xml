@@ -502,7 +502,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a30c66c-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a30c66c-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">2-Ethoxy-3,3,4,4,5-pentafluorotetrahydro-2,5-bis[1,2,2,2- tetrafluoro-1-(trifluoromethyl)ethyl]-furan (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">2-Ethoxy-3,3,4,4,5-pentafluorotetrahydro-2,5-bis[1,2,2,2-tetrafluoro-1-(trifluoromethyl)ethyl]-furan (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -532,7 +532,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11b8ec-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11b8ec-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,1,2,2,3,3-Heptafluoro-3-(1,2,2,2- tetrafluoroethoxy)-propane (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,1,2,2,3,3-Heptafluoro-3-(1,2,2,2-tetrafluoroethoxy)-propane (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -602,7 +602,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11b72a-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11b72a-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,1,2,2,3,3-Heptafluoro-3-(1,2,2,2- tetrafluoroethoxy)-propane (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,1,2,2,3,3-Heptafluoro-3-(1,2,2,2-tetrafluoroethoxy)-propane (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -1162,7 +1162,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11ba86-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11ba86-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,1,2,2,3,3-Heptafluoro-3-(1,2,2,2- tetrafluoroethoxy)-propane (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,1,2,2,3,3-Heptafluoro-3-(1,2,2,2-tetrafluoroethoxy)-propane (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -1222,7 +1222,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="a41bfad5-d6f1-4fff-8006-f9effb5a9221" type="flow data set" uri="../flows/a41bfad5-d6f1-4fff-8006-f9effb5a9221.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -1622,7 +1622,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d117ada-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d117ada-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">(E)-1-Chloro-3,3,3- trifluoroprop-1-ene (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">(E)-1-Chloro-3,3,3-trifluoroprop-1-ene (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -3692,7 +3692,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="ce70935a-a344-4bb4-97f9-eb3aab3d326d" type="flow data set" uri="../flows/ce70935a-a344-4bb4-97f9-eb3aab3d326d.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -4102,7 +4102,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d116aea-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d116aea-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">(E)-1-Chloro-3,3,3- trifluoroprop-1-ene (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">(E)-1-Chloro-3,3,3-trifluoroprop-1-ene (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -4262,7 +4262,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d11b540-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d11b540-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">1,1,1,2,2,3,3-Heptafluoro-3-(1,2,2,2- tetrafluoroethoxy)-propane (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,1,2,2,3,3-Heptafluoro-3-(1,2,2,2-tetrafluoroethoxy)-propane (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -4892,7 +4892,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7c8b93aa-b440-4132-b452-784e2a5dbd73" type="flow data set" uri="../flows/7c8b93aa-b440-4132-b452-784e2a5dbd73.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -5962,7 +5962,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a30cbc6-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a30cbc6-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">2-Ethoxy-3,3,4,4,5-pentafluorotetrahydro-2,5-bis[1,2,2,2- tetrafluoro-1-(trifluoromethyl)ethyl]-furan (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-Ethoxy-3,3,4,4,5-pentafluorotetrahydro-2,5-bis[1,2,2,2-tetrafluoro-1-(trifluoromethyl)ethyl]-furan (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -6032,7 +6032,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d117288-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d117288-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">(E)-1-Chloro-3,3,3- trifluoroprop-1-ene (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">(E)-1-Chloro-3,3,3-trifluoroprop-1-ene (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -6112,7 +6112,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7d116e5a-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/7d116e5a-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">(E)-1-Chloro-3,3,3- trifluoroprop-1-ene (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">(E)-1-Chloro-3,3,3-trifluoroprop-1-ene (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -6432,7 +6432,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="38d0a3e3-5f56-40e8-b191-46b97510a0ba" type="flow data set" uri="../flows/38d0a3e3-5f56-40e8-b191-46b97510a0ba.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -7692,7 +7692,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="1577b8a4-4d17-4990-820a-ff2d80eb7576" type="flow data set" uri="../flows/1577b8a4-4d17-4990-820a-ff2d80eb7576.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -7882,7 +7882,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="64775608-d065-4731-b84c-55464e03cced" type="flow data set" uri="../flows/64775608-d065-4731-b84c-55464e03cced.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -9182,7 +9182,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a30cd74-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a30cd74-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">2-Ethoxy-3,3,4,4,5-pentafluorotetrahydro-2,5-bis[1,2,2,2- tetrafluoro-1-(trifluoromethyl)ethyl]-furan (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-Ethoxy-3,3,4,4,5-pentafluorotetrahydro-2,5-bis[1,2,2,2-tetrafluoro-1-(trifluoromethyl)ethyl]-furan (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -9192,7 +9192,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a30c496-e251-11e6-bf01-fe55135034f3" type="flow data set" uri="../flows/8a30c496-e251-11e6-bf01-fe55135034f3.xml" version="01.00.004">
-<common:shortDescription xml:lang="en">2-Ethoxy-3,3,4,4,5-pentafluorotetrahydro-2,5-bis[1,2,2,2- tetrafluoro-1-(trifluoromethyl)ethyl]-furan (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-Ethoxy-3,3,4,4,5-pentafluorotetrahydro-2,5-bis[1,2,2,2-tetrafluoro-1-(trifluoromethyl)ethyl]-furan (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>

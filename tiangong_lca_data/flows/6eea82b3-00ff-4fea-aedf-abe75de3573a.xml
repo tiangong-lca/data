@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-(4-{[3-chloro-5-(trifluoromethyl)pyridin-2-yl]oxy}phenoxy)propanoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;propanoicacid,2-[4-[[3-chloro-5-(trifluoromethyl)-2-pyridinyl]oxy]phenoxy]-,(2r)-othernameshaloxyfop-p</common:synonyms>
+      <common:synonyms xml:lang="en">propanoicacid,2-[4-[[3-chloro-5-(trifluoromethyl)-2-pyridinyl]oxy]phenoxy]-,(2r)-othernameshaloxyfop-p</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

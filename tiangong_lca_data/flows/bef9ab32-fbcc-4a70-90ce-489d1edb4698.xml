@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4,4'-sulfonyldiphenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4,4&amp;#039;-sulfonyldiphenol;4,4&amp;#039;-sulphonyldiphenol;1,1&amp;#039;-sulfonylbis[4-hydroxybenzene];4,4&amp;#039;-bisphenols;4,4&amp;#039;-dihydroxydiphenylsulfone;4,4&amp;#039;-sulfonylbisphenol;4-hydroxyphenylsulfone;bis(4-hydroxyphenyl)sulfone;bis(hydroxyphenyl)sulfone;bis(hydroxyphenyl)sulphone;bis(p-hydroxyphenyl)sulfone;bisphenols;bps1;dihydroxydiphenylsulfone;dihydroxydiphenylsulphone;diphonec;p,p&amp;#039;-dihydroxydiphenylsulfone;phenol,4,4&amp;#039;-sulfonylbis-(9ci);phenol,4,4&amp;#039;-sulfonyldi-(6ci,8ci);phenol,sulfonylbis-;phenol,sulfonyldi-;phenol,sulphonylbis;phenol,sulphonyldi;sulfonyldiphenol-;sulphonyldiphenol</common:synonyms>
+      <common:synonyms xml:lang="en">4,4'-sulfonyldiphenol;4,4'-sulphonyldiphenol;1,1'-sulfonylbis[4-hydroxybenzene];4,4'-bisphenols;4,4'-dihydroxydiphenylsulfone;4,4'-sulfonylbisphenol;4-hydroxyphenylsulfone;bis(4-hydroxyphenyl)sulfone;bis(hydroxyphenyl)sulfone;bis(hydroxyphenyl)sulphone;bis(p-hydroxyphenyl)sulfone;bisphenols;bps1;dihydroxydiphenylsulfone;dihydroxydiphenylsulphone;diphonec;p,p'-dihydroxydiphenylsulfone;phenol,4,4'-sulfonylbis-(9ci);phenol,4,4'-sulfonyldi-(6ci,8ci);phenol,sulfonylbis-;phenol,sulfonyldi-;phenol,sulphonylbis;phenol,sulphonyldi;sulfonyldiphenol-;sulphonyldiphenol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

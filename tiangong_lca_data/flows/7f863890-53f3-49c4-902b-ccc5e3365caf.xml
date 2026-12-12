@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-ethoxy-1,1,1,2,3,4,4,5,5,6,6,6-dodecafluoro-2-(trifluoromethyl)-hexane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3-ethoxy-1,1,1,2,3,4,4,5,5,6,6,6-dodecafluoro-2-(trifluoromethyl)-hexane;hfe-7500engineeredfluid</common:synonyms>
+      <common:synonyms xml:lang="en">3-ethoxy-1,1,1,2,3,4,4,5,5,6,6,6-dodecafluoro-2-(trifluoromethyl)-hexane;hfe-7500engineeredfluid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of (4ar,8r,9bs)-7,7,8,9,9-pentamethyl-4,4a,5,6,7,8,9,9b-octahydroindeno[4,5-d][1,3]dioxine and (4ar,8s,9bs)-7,7,8,9,9-pentamethyl-4,4a,5,6,7,8,9,9b-octahydroindeno[4,5-d][1,3]dioxine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

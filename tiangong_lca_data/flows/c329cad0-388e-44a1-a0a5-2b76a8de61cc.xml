@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">phenyl n-(4,6-dimethoxypyrimidin-2-yl)carbamate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phenyln-(4,6-dimethoxypyrimidin-2-yl)carbamate;4,6-dimethoxy-2-((phenoxycarbonyl)amino)pyrimidine;admp-c;p5458</common:synonyms>
+      <common:synonyms xml:lang="en">phenyln-(4,6-dimethoxypyrimidin-2-yl)carbamate;4,6-dimethoxy-2-((phenoxycarbonyl)amino)pyrimidine;admp-c;p5458</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

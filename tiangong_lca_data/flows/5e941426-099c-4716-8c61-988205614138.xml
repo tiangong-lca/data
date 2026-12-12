@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-[2-(dimethylamino)ethyl]-n,n',n'-trimethylethane-1,2-diamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;bis(2-dimethylaminoethyl)(methyl)amine;1,1,4,7,7-pentamethyldiethylenetriamine;1,2-ethanediamine,n-[2-(dimethylamino)ethyl]-n,n&amp;#039;,n&amp;#039;-trimethyl-(9ci);2,5,8-trimethyl-2,5,8-triazanonane;diethylenetriamine,1,1,4,7,7-pentamethyl-(6ci,7ci,8ci);kaolizer3;n,n,n&amp;#039;,n&amp;#039;&amp;#039;,n&amp;#039;&amp;#039;-pentamethyl-3-azapentane-1,5-diamine;n,n,n&amp;#039;,n&amp;#039;,n&amp;#039;&amp;#039;-pentamethylbis(2-aminoethyl)amine;n,n,n&amp;#039;,n&amp;#039;,n&amp;#039;&amp;#039;-pentamethyldiethylenetriamine;n,n-bis[2-(dimethylamino)ethyl]methylamine;pentamethyldiethylenetriamine;pentamethyldiethylentriamin;pmdeta;pmdt;pmdta;polycat5;toyocatdt</common:synonyms>
+      <common:synonyms xml:lang="en">bis(2-dimethylaminoethyl)(methyl)amine;1,1,4,7,7-pentamethyldiethylenetriamine;1,2-ethanediamine,n-[2-(dimethylamino)ethyl]-n,n',n'-trimethyl-(9ci);2,5,8-trimethyl-2,5,8-triazanonane;diethylenetriamine,1,1,4,7,7-pentamethyl-(6ci,7ci,8ci);kaolizer3;n,n,n',n'',n''-pentamethyl-3-azapentane-1,5-diamine;n,n,n',n',n''-pentamethylbis(2-aminoethyl)amine;n,n,n',n',n''-pentamethyldiethylenetriamine;n,n-bis[2-(dimethylamino)ethyl]methylamine;pentamethyldiethylenetriamine;pentamethyldiethylentriamin;pmdeta;pmdt;pmdta;polycat5;toyocatdt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

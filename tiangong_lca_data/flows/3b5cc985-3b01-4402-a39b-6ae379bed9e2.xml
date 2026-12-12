@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4,5-dimethyl-2-isopropylphenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

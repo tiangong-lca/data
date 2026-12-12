@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>a254d739-cc93-46f5-8167-ce1c0c88a215</common:UUID>
       <name>
-        <baseName xml:lang="en">n-methyl-o-phenylenediamine  0.77 phosphate</baseName>
+        <baseName xml:lang="en">n-methyl-o-phenylenediamine 0.77 phosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;bibr277-mepda-p;n-methylbenzene-1,2-diammoniumhydrogenphosphate;mepda-p</common:synonyms>
+      <common:synonyms xml:lang="en">bibr277-mepda-p;n-methylbenzene-1,2-diammoniumhydrogenphosphate;mepda-p</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

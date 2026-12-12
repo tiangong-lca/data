@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">11a-hydroxy-estr-4-ene-3,17-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;estr-4-ene-3,17-dione,11-hydroxy-,(11î±)-othernamesestr-4-ene-3,17-dione,11-hydroxy-,(11.alpha.)-;estr-4-ene-3,17-dione,11-hydroxy-,(11alpha)-</common:synonyms>
+      <common:synonyms xml:lang="en">estr-4-ene-3,17-dione,11-hydroxy-,(11î±)-othernamesestr-4-ene-3,17-dione,11-hydroxy-,(11.alpha.)-;estr-4-ene-3,17-dione,11-hydroxy-,(11alpha)-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

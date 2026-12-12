@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl (2s)-2-[n-(2,6-dimethylphenyl)-2-phenylacetamido]propanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;d-alanine,n-(2,6-dimethylphenyl)-n-(2-phenylacetyl)-,methylesterothernamesmethyln-(phenylacetyl)-n-(2,6-xylyl)-d-alaninate</common:synonyms>
+      <common:synonyms xml:lang="en">d-alanine,n-(2,6-dimethylphenyl)-n-(2-phenylacetyl)-,methylesterothernamesmethyln-(phenylacetyl)-n-(2,6-xylyl)-d-alaninate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

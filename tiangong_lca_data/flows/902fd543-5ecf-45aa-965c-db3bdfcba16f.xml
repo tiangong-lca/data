@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">disodium hydrogen phosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;disodiumhydrogenorthophosphate;agentfg14;dinatriumphosphat;disodiumphosphate;disodiumphosphateanhydrous;dsp;hec;johark3;johark3neu;prayphosdsp12tg;prayphosdsp2tg;prayphosdsptgothernamesphosphoricacid,disodiumsalt,dihydrate;phosphoricacid,sodiumsalt(1:2)</common:synonyms>
+      <common:synonyms xml:lang="en">disodiumhydrogenorthophosphate;agentfg14;dinatriumphosphat;disodiumphosphate;disodiumphosphateanhydrous;dsp;hec;johark3;johark3neu;prayphosdsp12tg;prayphosdsp2tg;prayphosdsptgothernamesphosphoricacid,disodiumsalt,dihydrate;phosphoricacid,sodiumsalt(1:2)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-{[3-(trifluoromethyl)phenyl]amino}benzoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;flufenamicacid</common:synonyms>
+      <common:synonyms xml:lang="en">flufenamicacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

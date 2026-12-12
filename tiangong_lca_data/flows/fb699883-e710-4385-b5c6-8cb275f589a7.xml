@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2'-[propane-1,2-diylbis(nitrilomethylylidene)]diphenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;î±,î±&amp;#039;-propylenedinitrilodi-o-cresol;bis(salicylidene)propylenediamine;cuvan80;dmd;kerometmd;metaldeactivator2;n,n&amp;#039;-1,2-propylenebis(salicylideneamine);n,n&amp;#039;-disalicylidene-1,2-diaminopropane;n,n&amp;#039;-disalicylidene-1,2-propanediamine;n,n&amp;#039;-disalicylidene-1,2-propylenediamine;n,n&amp;#039;-propylenebis(salicylideneimine);o-cresol,.alpha.,.alpha.&amp;#039;-(propylenedinitrilo)di-(6ci,7ci,8ci);phenol,2,2&amp;#039;-[(1-methyl-1,2-ethanediyl)bis(nitrilomethylidyne)]bis-(9ci);tenamene60</common:synonyms>
+      <common:synonyms xml:lang="en">î±,î±'-propylenedinitrilodi-o-cresol;bis(salicylidene)propylenediamine;cuvan80;dmd;kerometmd;metaldeactivator2;n,n'-1,2-propylenebis(salicylideneamine);n,n'-disalicylidene-1,2-diaminopropane;n,n'-disalicylidene-1,2-propanediamine;n,n'-disalicylidene-1,2-propylenediamine;n,n'-propylenebis(salicylideneimine);o-cresol,.alpha.,.alpha.'-(propylenedinitrilo)di-(6ci,7ci,8ci);phenol,2,2'-[(1-methyl-1,2-ethanediyl)bis(nitrilomethylidyne)]bis-(9ci);tenamene60</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

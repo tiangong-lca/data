@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">lead dichloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;leaddichloride;nameleadchloride</common:synonyms>
+      <common:synonyms xml:lang="en">leaddichloride;nameleadchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

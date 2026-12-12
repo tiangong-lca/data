@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alkanes, c4-5</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;alkanes,c4-5;petroleumgas</common:synonyms>
+      <common:synonyms xml:lang="en">alkanes,c4-5;petroleumgas</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

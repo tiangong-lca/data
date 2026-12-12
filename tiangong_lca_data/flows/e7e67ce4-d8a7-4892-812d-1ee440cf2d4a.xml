@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ethynyl cyclopropane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyclopropylacetylen;ethynylcyclopropane;cyclopropylacetylene(cpa)</common:synonyms>
+      <common:synonyms xml:lang="en">cyclopropylacetylen;ethynylcyclopropane;cyclopropylacetylene(cpa)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

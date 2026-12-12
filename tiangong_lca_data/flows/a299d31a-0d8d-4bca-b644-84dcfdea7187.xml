@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(rs)-n-(3-ethoxypropyl)-2,4-dihydroxy-3,3-dimethylbutanamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dl-ethylpanthenol;dl-pantothenylethylether;dl-pantylethylether</common:synonyms>
+      <common:synonyms xml:lang="en">dl-ethylpanthenol;dl-pantothenylethylether;dl-pantylethylether</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,3,4,4,5,5,6,6,6-nonafluorohex-1-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3,3,4,4,5,5,6,6,6-nonafluorohexene</common:synonyms>
+      <common:synonyms xml:lang="en">3,3,4,4,5,5,6,6,6-nonafluorohexene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

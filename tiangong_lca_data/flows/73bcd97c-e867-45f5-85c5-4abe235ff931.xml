@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fuel gases</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;fuelgases;fuelgasesacombinationoflightgases.itconsistspredominantlyofhydrogenand/orlowmolecularweighthydrocarbons.;petroleumgasacombinationoflightgases.itconsistspredominantlyofhydrogenand/orlowmolecularweighthydrocarbons.;[acombinationoflightgases.itconsistspredominantlyofhydrogenand/orlowmolecularweighthydrocarbons.]acombinationoflightgases.itconsistspredominantlyofhydrogenand/orlowmolecularweighthydrocarbons.;coupehydrogen;coupehydrogene;fuelgas;gazhydrogeneappauvri;hydrogencut;hydrogennc2;hydrogene;hydrogenevapo</common:synonyms>
+      <common:synonyms xml:lang="en">fuelgases;fuelgasesacombinationoflightgases.itconsistspredominantlyofhydrogenand/orlowmolecularweighthydrocarbons.;petroleumgasacombinationoflightgases.itconsistspredominantlyofhydrogenand/orlowmolecularweighthydrocarbons.;[acombinationoflightgases.itconsistspredominantlyofhydrogenand/orlowmolecularweighthydrocarbons.]acombinationoflightgases.itconsistspredominantlyofhydrogenand/orlowmolecularweighthydrocarbons.;coupehydrogen;coupehydrogene;fuelgas;gazhydrogeneappauvri;hydrogencut;hydrogennc2;hydrogene;hydrogenevapo</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

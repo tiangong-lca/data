@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">palmitic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;palmiticacid;cremerac;kortacid1698/1695/1690;mmfa1680(palmeticacid80%);mmfa1692(palmiticacid92%),;mmfa1695(palmiticacid95%),;mmfa1698(palmiticacid98%);palmac80-16,palmiticacid80%min.;palmac95-16,palmiticacid95%min.;palmac98-16,palmiticacid98%min.;palmata1698;palmeraa8016;palmeraa9216;palmeraa9516;palmeraa9816;radiacid0656;radiacid0657;radiacid0658;tefacidpalmitic92;tefacidpalmitic98</common:synonyms>
+      <common:synonyms xml:lang="en">palmiticacid;cremerac;kortacid1698/1695/1690;mmfa1680(palmeticacid80%);mmfa1692(palmiticacid92%),;mmfa1695(palmiticacid95%),;mmfa1698(palmiticacid98%);palmac80-16,palmiticacid80%min.;palmac95-16,palmiticacid95%min.;palmac98-16,palmiticacid98%min.;palmata1698;palmeraa8016;palmeraa9216;palmeraa9516;palmeraa9816;radiacid0656;radiacid0657;radiacid0658;tefacidpalmitic92;tefacidpalmitic98</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

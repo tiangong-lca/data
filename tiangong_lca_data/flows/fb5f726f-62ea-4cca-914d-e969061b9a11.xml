@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetradecyl chlorocarbonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetradecylchloroformate;carbonochloridicacid,tetradecylester(9ci);formicacid,chloro-,tetradecylester(6ci);myristylchloroformate;myristylchlorformiat;myristyloxycarbonylchloride</common:synonyms>
+      <common:synonyms xml:lang="en">tetradecylchloroformate;carbonochloridicacid,tetradecylester(9ci);formicacid,chloro-,tetradecylester(6ci);myristylchloroformate;myristylchlorformiat;myristyloxycarbonylchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-methyl-2-[(2-nitrophenyl)diazenyl]phenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-[(o-nitrophenyl)azo]-p-cresol</common:synonyms>
+      <common:synonyms xml:lang="en">2-[(o-nitrophenyl)azo]-p-cresol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

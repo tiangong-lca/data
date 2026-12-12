@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methane disulfonic acid disodium salt</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;xp-282</common:synonyms>
+      <common:synonyms xml:lang="en">xp-282</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

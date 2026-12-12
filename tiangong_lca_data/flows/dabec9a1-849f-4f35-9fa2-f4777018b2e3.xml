@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">potassium hexa-2,4-dienoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;potassium(e,e)-hexa-2,4-dienoate;potassium(e,e)-hexa-2,4-dienoate(potassiumsorbate);potassiumsorbateothernames2,4-hexadienoicacid,potassiumsalt(1:1);2,4-hexadienoicacid,potassiumsalt(1:1),(2e,4e)-</common:synonyms>
+      <common:synonyms xml:lang="en">potassium(e,e)-hexa-2,4-dienoate;potassium(e,e)-hexa-2,4-dienoate(potassiumsorbate);potassiumsorbateothernames2,4-hexadienoicacid,potassiumsalt(1:1);2,4-hexadienoicacid,potassiumsalt(1:1),(2e,4e)-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

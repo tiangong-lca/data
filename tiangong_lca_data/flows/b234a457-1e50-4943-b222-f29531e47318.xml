@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>b234a457-1e50-4943-b222-f29531e47318</common:UUID>
       <name>
-        <baseName xml:lang="en">drogen [4-[4-(p-ethoxyanilino)-4'-[ethyl(m-sulphonatobenzyl)amino]-2'-methylbenzhydrylene]-3-methylcyclohexa-2,5-dien-1-ylidene](ethyl)(m-sulphonatobenzyl)ammonium, monosodium salt</baseName>
+        <baseName xml:lang="en">hydrogen [4-[4-(p-ethoxyanilino)-4'-[ethyl(m-sulphonatobenzyl)amino]-2'-methylbenzhydrylene]-3-methylcyclohexa-2,5-dien-1-ylidene](ethyl)(m-sulphonatobenzyl)ammonium, monosodium salt</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hydrogen[4-[4-(p-ethoxyanilino)-4&amp;#039;-[ethyl(m-sulphonatobenzyl)amino]-2&amp;#039;-methylbenzhydrylene]-3-methylcyclohexa-2,5-dien-1-ylidene](ethyl)(m-sulphonatobenzyl)ammonium,monosodiumsalt</common:synonyms>
+      <common:synonyms xml:lang="en">hydrogen[4-[4-(p-ethoxyanilino)-4'-[ethyl(m-sulphonatobenzyl)amino]-2'-methylbenzhydrylene]-3-methylcyclohexa-2,5-dien-1-ylidene](ethyl)(m-sulphonatobenzyl)ammonium,monosodiumsalt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

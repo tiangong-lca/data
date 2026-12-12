@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methacrylamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methacrylamide;2-methacrylamide;2-methyl-2-propenamide;2-methyl-acrylamide;2-methylacrylamide;2-methylpropenamide;2-propeneamide,2-methyl-;alpha-methylacrylicamide;amidkyselinymethakrylove(czech);metacrilamida(spanish);methacrylamid(german);methacrylicacidamide;methacrylicamide;methylacrylicamide;prop-2-enamide,2-methyl-</common:synonyms>
+      <common:synonyms xml:lang="en">methacrylamide;2-methacrylamide;2-methyl-2-propenamide;2-methyl-acrylamide;2-methylacrylamide;2-methylpropenamide;2-propeneamide,2-methyl-;alpha-methylacrylicamide;amidkyselinymethakrylove(czech);metacrilamida(spanish);methacrylamid(german);methacrylicacidamide;methacrylicamide;methylacrylicamide;prop-2-enamide,2-methyl-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

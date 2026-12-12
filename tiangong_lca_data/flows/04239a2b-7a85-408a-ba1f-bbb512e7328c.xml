@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium acid pyrophosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;disodiumdihydrogenpyrophosphate;dinatriumphosphat;diphosphoricaciddisodiumsalt;disodiumdiphosphate;disodiumpyrophosphate;hi-b-281(/3);hi-r-221(/2);natriumpyrophosphat,sauer;phoskadentpyros;pirofosforandisodu;prayphossappfin,li;puron;sapp;sapp-gr;sapp-pw;sodiumacidpyrophopshate(sapp);sodiumacidpyrophosphate;sodiumacidpyrophosphate15;sodiumacidpyrophosphate28;sodiumacidpyrophosphate28,semigranular;sodiumacidpyrophosphate40;sodiumpyrophosphatedibasic;targon26</common:synonyms>
+      <common:synonyms xml:lang="en">disodiumdihydrogenpyrophosphate;dinatriumphosphat;diphosphoricaciddisodiumsalt;disodiumdiphosphate;disodiumpyrophosphate;hi-b-281(/3);hi-r-221(/2);natriumpyrophosphat,sauer;phoskadentpyros;pirofosforandisodu;prayphossappfin,li;puron;sapp;sapp-gr;sapp-pw;sodiumacidpyrophopshate(sapp);sodiumacidpyrophosphate;sodiumacidpyrophosphate15;sodiumacidpyrophosphate28;sodiumacidpyrophosphate28,semigranular;sodiumacidpyrophosphate40;sodiumpyrophosphatedibasic;targon26</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

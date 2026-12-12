@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-methyl-4-(methylsulfonyl)-2-nitrobenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-mesyl-2-nitrotoluene;nmst</common:synonyms>
+      <common:synonyms xml:lang="en">4-mesyl-2-nitrotoluene;nmst</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

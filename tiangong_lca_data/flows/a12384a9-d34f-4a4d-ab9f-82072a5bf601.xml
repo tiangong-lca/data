@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">lubricating oils, used, vacuum distillated</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;lubricatingoils,used,vacuumdistd.;lubricatingoils,used,vacuumdistd.acomplexcombinationofhydrocarbonsobtainedbythevacuumdistillationofusedlubricatingoilandboilingintherangeofapproximately200â°cto360â°c(392â°fto680â°f).</common:synonyms>
+      <common:synonyms xml:lang="en">lubricatingoils,used,vacuumdistd.;lubricatingoils,used,vacuumdistd.acomplexcombinationofhydrocarbonsobtainedbythevacuumdistillationofusedlubricatingoilandboilingintherangeofapproximately200â°cto360â°c(392â°fto680â°f).</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

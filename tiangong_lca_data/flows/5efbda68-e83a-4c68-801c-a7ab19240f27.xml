@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sulfafurazole</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sulfafurazole</common:synonyms>
+      <common:synonyms xml:lang="en">sulfafurazole</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

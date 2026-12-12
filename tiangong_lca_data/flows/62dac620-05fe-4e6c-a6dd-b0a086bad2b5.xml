@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tert-butyl methacrylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tert-butylmethacrylate;2-propenoicacid,2-methyl-,tert.butylester;acryestertb;methacrylicacid,tert.butylester;tert.butyl2-methyl-2-propenoate</common:synonyms>
+      <common:synonyms xml:lang="en">tert-butylmethacrylate;2-propenoicacid,2-methyl-,tert.butylester;acryestertb;methacrylicacid,tert.butylester;tert.butyl2-methyl-2-propenoate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

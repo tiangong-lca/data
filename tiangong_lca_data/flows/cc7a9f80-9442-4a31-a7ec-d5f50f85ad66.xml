@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-[methylenebis(oxy)]dibutane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,1&amp;#039;-[methylenebis(oxy)]dibutane;butane,1,1&amp;#039;-[methylenebis(oxy)]bis-(9ci);butylal;dibutoxymethane;dibutylformal;formaldehydedibutylacetal;methane,dibutoxy-(6ci,7ci,8ci)</common:synonyms>
+      <common:synonyms xml:lang="en">1,1'-[methylenebis(oxy)]dibutane;butane,1,1'-[methylenebis(oxy)]bis-(9ci);butylal;dibutoxymethane;dibutylformal;formaldehydedibutylacetal;methane,dibutoxy-(6ci,7ci,8ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

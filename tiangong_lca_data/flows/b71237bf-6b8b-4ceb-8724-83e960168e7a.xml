@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>b71237bf-6b8b-4ceb-8724-83e960168e7a</common:UUID>
       <name>
-        <baseName xml:lang="en">4,6-dichloro-5-nitro-2-(propylthio)pyrimidine   /n/n</baseName>
+        <baseName xml:lang="en">4,6-dichloro-5-nitro-2-(propylthio)pyrimidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

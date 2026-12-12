@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>d333ad0c-54b9-4f0b-8963-e5134ca6a764</common:UUID>
       <name>
-        <baseName xml:lang="en">tri-sodium 7-(4-(4-fluoro-6-(2-(2-vinylsulphonyethoxy)ethylamino)-1,3,5-triazine- 2-ylamino)-2-ureidophenylazo)naphthalene-1,3,6-trisulphonate</baseName>
+        <baseName xml:lang="en">tri-sodium 7-(4-(4-fluoro-6-(2-(2-vinylsulphonyethoxy)ethylamino)-1,3,5-triazine-2-ylamino)-2-ureidophenylazo)naphthalene-1,3,6-trisulphonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;trisodium7-(4-(4-fluoro-6-(2-(2-vinylsulfonylethoxy)ethylamino)-1,3,5-triazine-2-ylamino)-2-ureidophenylazo)naphthalene-1,3,6-trisulfonate;trisodium7-(4-(6-fluoro-4-(2-(2-vinylsulphonylethoxy)ethylamino)-1,3,5-triazin-2-ylamino)-2-ureidophenylazo)naphthalene-1,3,6-trisulphonate;c.i.reactiveyellow174;gialloreattivo174;jaunereactif174;reaktivgelb174</common:synonyms>
+      <common:synonyms xml:lang="en">trisodium7-(4-(4-fluoro-6-(2-(2-vinylsulfonylethoxy)ethylamino)-1,3,5-triazine-2-ylamino)-2-ureidophenylazo)naphthalene-1,3,6-trisulfonate;trisodium7-(4-(6-fluoro-4-(2-(2-vinylsulphonylethoxy)ethylamino)-1,3,5-triazin-2-ylamino)-2-ureidophenylazo)naphthalene-1,3,6-trisulphonate;c.i.reactiveyellow174;gialloreattivo174;jaunereactif174;reaktivgelb174</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

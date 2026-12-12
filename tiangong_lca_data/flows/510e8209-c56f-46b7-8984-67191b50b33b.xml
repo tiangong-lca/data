@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butane-1,4-diyl bis(2-methylacrylate)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetramethylenedimethacrylate;1,4-bis-methacryloyloxy-butane;1,4-butanedioldimethacrylate;1,4-butanediyl2-methyl-2-propenoate;1,4-butylenedimethacrylate;1,4-butyleneglycoldimethacrylate;1,4-tetramethylenedimethacrylate;2-methyl-acrylicacid4-(2-methyl-acryloyloxy)-butylester;2-propenoicacid,2-methyl-,1,4-butanediylester;bdma;bisomerbddma;butanedioldimethacrylate;dimetacrilatodetetrametileno(spanish);dimethacrylatedetetramethylene(french);dimethacrylate,1,4-butanediyl;methacrylicacid,tetramethyleneester;oligotetramethyleneglycoldimethacrylate;tetramethylendimethacrylat(german);tetramethyleneglycoldimethacrylate;tetramethylenemethacrylate</common:synonyms>
+      <common:synonyms xml:lang="en">tetramethylenedimethacrylate;1,4-bis-methacryloyloxy-butane;1,4-butanedioldimethacrylate;1,4-butanediyl2-methyl-2-propenoate;1,4-butylenedimethacrylate;1,4-butyleneglycoldimethacrylate;1,4-tetramethylenedimethacrylate;2-methyl-acrylicacid4-(2-methyl-acryloyloxy)-butylester;2-propenoicacid,2-methyl-,1,4-butanediylester;bdma;bisomerbddma;butanedioldimethacrylate;dimetacrilatodetetrametileno(spanish);dimethacrylatedetetramethylene(french);dimethacrylate,1,4-butanediyl;methacrylicacid,tetramethyleneester;oligotetramethyleneglycoldimethacrylate;tetramethylendimethacrylat(german);tetramethyleneglycoldimethacrylate;tetramethylenemethacrylate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

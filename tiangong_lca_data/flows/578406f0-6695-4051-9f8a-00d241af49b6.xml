@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butanal, reaction products with aniline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;butanal,reactionproductswithaniline</common:synonyms>
+      <common:synonyms xml:lang="en">butanal,reactionproductswithaniline</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

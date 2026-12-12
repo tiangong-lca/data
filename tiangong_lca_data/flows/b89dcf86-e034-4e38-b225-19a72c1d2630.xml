@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n,n'-diphenyl-p-phenylenediamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n&amp;#039;-diphenyl-1,4-benzenediamine;n,n&amp;#039;-diphenyl-p-phenylenediamine</common:synonyms>
+      <common:synonyms xml:lang="en">n,n'-diphenyl-1,4-benzenediamine;n,n'-diphenyl-p-phenylenediamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dibenzo-p-dioxin</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dibenzo-p-dioxin</common:synonyms>
+      <common:synonyms xml:lang="en">dibenzo-p-dioxin</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

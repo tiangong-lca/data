@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tridec-1-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tridecene</common:synonyms>
+      <common:synonyms xml:lang="en">tridecene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(3s,6s)-3,6-dimethyl-1,4-dioxane-2,5-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(3s-cis)-3,6-dimethyl-1,4-dioxane-2,5-dione;l-lactide</common:synonyms>
+      <common:synonyms xml:lang="en">(3s-cis)-3,6-dimethyl-1,4-dioxane-2,5-dione;l-lactide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">pentane-1,2-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;pentane-1,2-diol;1,2-dihydroxypentan;1,2-dihydroxypentane;1,2-pd;1,2-pentandiol;1,2-pentanediol;1,2-pentanediol(7ci,8ci,9ci)</common:synonyms>
+      <common:synonyms xml:lang="en">pentane-1,2-diol;1,2-dihydroxypentan;1,2-dihydroxypentane;1,2-pd;1,2-pentandiol;1,2-pentanediol;1,2-pentanediol(7ci,8ci,9ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">d-glucopyranose, oligomeric, c8-10 glycosides</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;d-glucopyranose,oligomers,decyloctylglycosides;apg;apg0810;greenapghc0810;greenapgic0810;greenapgpc0810;hpc100.199;milcoside100;mycehpc100.199</common:synonyms>
+      <common:synonyms xml:lang="en">d-glucopyranose,oligomers,decyloctylglycosides;apg;apg0810;greenapghc0810;greenapgic0810;greenapgpc0810;hpc100.199;milcoside100;mycehpc100.199</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

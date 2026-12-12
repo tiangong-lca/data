@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-{methyl[(nonafluorobutyl)sulfonyl]amino}ethyl acrylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-[methyl[(nonafluorobutyl)sulpho-nyl]amino]ethylacrylate;2-[methyl[(nonafluorobutyl)sulphonyl]amino]ethylacrylate</common:synonyms>
+      <common:synonyms xml:lang="en">2-[methyl[(nonafluorobutyl)sulpho-nyl]amino]ethylacrylate;2-[methyl[(nonafluorobutyl)sulphonyl]amino]ethylacrylate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-phenylethanamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dl-î±-methylbenzylamine</common:synonyms>
+      <common:synonyms xml:lang="en">dl-î±-methylbenzylamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n',n'''-methylenebis{1-[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]urea}</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n&amp;#039;&amp;#039;-methylenebis[n&amp;#039;-[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]urea];germal</common:synonyms>
+      <common:synonyms xml:lang="en">n,n''-methylenebis[n'-[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]urea];germal</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

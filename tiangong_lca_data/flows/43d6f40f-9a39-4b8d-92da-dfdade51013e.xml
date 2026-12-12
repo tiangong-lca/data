@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">naphtha, thermal cracked, residues, naphthalene cut</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;naphtha,thermalcracked,residues,naphthalenecut;rawnaphthalenemixture;rohnaphthalin-gemisch</common:synonyms>
+      <common:synonyms xml:lang="en">naphtha,thermalcracked,residues,naphthalenecut;rawnaphthalenemixture;rohnaphthalin-gemisch</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

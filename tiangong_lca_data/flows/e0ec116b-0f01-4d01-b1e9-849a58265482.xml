@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 1,4-diisobutoxy-1,4-dioxobutane-2-sulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodium1,2-diisobutoxycarbonylethanesulphonate</common:synonyms>
+      <common:synonyms xml:lang="en">sodium1,2-diisobutoxycarbonylethanesulphonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

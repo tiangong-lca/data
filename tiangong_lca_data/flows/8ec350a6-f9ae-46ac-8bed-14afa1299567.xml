@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hexadecyl methacrylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hexadecylmethacrylate;1-hexadecanol,methacrylate;2-methyl-2-propenoicacidhexadecylester;2-propenoicacid,2-methyl-,hexadecylester;cetylmethacrylate;hexadecane,2-methylpropenoicacid;hexadecyl2-methyl-2-propenoate;methacrylicacid,hexadecylester</common:synonyms>
+      <common:synonyms xml:lang="en">hexadecylmethacrylate;1-hexadecanol,methacrylate;2-methyl-2-propenoicacidhexadecylester;2-propenoicacid,2-methyl-,hexadecylester;cetylmethacrylate;hexadecane,2-methylpropenoicacid;hexadecyl2-methyl-2-propenoate;methacrylicacid,hexadecylester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

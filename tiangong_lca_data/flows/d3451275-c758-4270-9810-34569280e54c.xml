@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c16-18 (even numbered), esters with ethylene glycol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c16-18,esterswithethyleneglycol;cerasyntm;cithrolegds;cithrolegms;dubdseg;dubseg;egds;eslip2065;glycolstearate;lasemul2/62;lasemul2/62a;radia7268;spcithrolegdsmbal</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c16-18,esterswithethyleneglycol;cerasyntm;cithrolegds;cithrolegms;dubdseg;dubseg;egds;eslip2065;glycolstearate;lasemul2/62;lasemul2/62a;radia7268;spcithrolegdsmbal</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

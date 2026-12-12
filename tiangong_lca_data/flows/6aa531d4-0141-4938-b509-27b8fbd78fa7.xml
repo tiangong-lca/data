@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4,4'-methylenebis(n-sec-butylcyclohexamine)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;clearlink1000</common:synonyms>
+      <common:synonyms xml:lang="en">clearlink1000</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">isopropyl palmitate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isopropylpalmitate;chint:fce(i-propyl)ec16;crodamolipp;dubipp;ipp/98;mmestere1160;palmester1517;palmester1518;palmsurfipp;phaseireachkandidat;radia7732;radia7733;radia7735;waglinol6016;waglinol6016/98</common:synonyms>
+      <common:synonyms xml:lang="en">isopropylpalmitate;chint:fce(i-propyl)ec16;crodamolipp;dubipp;ipp/98;mmestere1160;palmester1517;palmester1518;palmsurfipp;radia7732;radia7733;radia7735;waglinol6016;waglinol6016/98</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

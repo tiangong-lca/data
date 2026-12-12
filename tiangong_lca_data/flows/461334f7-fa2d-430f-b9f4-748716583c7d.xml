@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-methylbenzenesulfonamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;toluene-4-sulphonamide</common:synonyms>
+      <common:synonyms xml:lang="en">toluene-4-sulphonamide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

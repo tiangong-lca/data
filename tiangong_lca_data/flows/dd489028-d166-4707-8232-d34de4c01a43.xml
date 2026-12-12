@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">soaps, stocks, vegetable-oil, acidulated</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;soaps,stocks,vegetable-oil,acidulated;soaps,stocks,vegetable-oil,acidulatedacomplexcombinationoffattyacids,neutralvegetable-oil,proteins,andotherminorcomponentsproducedbyboilingvegetable-oilsoapstockwithmineralacidand,optionally,furtherseparatingtheoilphaseacidulatedsoapstockfromtheaqueousphase.</common:synonyms>
+      <common:synonyms xml:lang="en">soaps,stocks,vegetable-oil,acidulated;soaps,stocks,vegetable-oil,acidulatedacomplexcombinationoffattyacids,neutralvegetable-oil,proteins,andotherminorcomponentsproducedbyboilingvegetable-oilsoapstockwithmineralacidand,optionally,furtherseparatingtheoilphaseacidulatedsoapstockfromtheaqueousphase.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

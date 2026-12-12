@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-methyl-4-oxobut-2-en-1-yl acetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(e)-3-formylbut-2-enylacetate;2-butenal,4-(acetyloxy)-2-methyl-(9ci);2-methyl-4-acetoxy-but-2-enal;3-formylcrotylacetate;4-acetoxy-2-formyl-2-butene;4-acetoxy-2-methyl-2-butenal;4-acetoxy-2-methylcrotonaldehyde;crotonaldehyde,4-hydroxy-2-methyl-,acetate(7ci,8ci)</common:synonyms>
+      <common:synonyms xml:lang="en">(e)-3-formylbut-2-enylacetate;2-butenal,4-(acetyloxy)-2-methyl-(9ci);2-methyl-4-acetoxy-but-2-enal;3-formylcrotylacetate;4-acetoxy-2-formyl-2-butene;4-acetoxy-2-methyl-2-butenal;4-acetoxy-2-methylcrotonaldehyde;crotonaldehyde,4-hydroxy-2-methyl-,acetate(7ci,8ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

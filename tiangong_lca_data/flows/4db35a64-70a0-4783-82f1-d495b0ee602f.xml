@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrocarbons, c4, 1,3-butadiene-free, polymd., dibutylene fraction, hydrogenated</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;hydrocarbons,c4,1,3-butadiene-free,polymd.,dibutylenefraction,hydrogenated</common:synonyms>
+      <common:synonyms xml:lang="en">hydrocarbons,c4,1,3-butadiene-free,polymd.,dibutylenefraction,hydrogenated</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

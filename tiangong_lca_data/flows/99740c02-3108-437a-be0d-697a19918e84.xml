@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-methylacetamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n-methylacetamide;acetamide,n-methyl-;acetamide,n-methyl-(8ci,9ci);methylacetamide;monomethylacetamid;monomethylacetamide</common:synonyms>
+      <common:synonyms xml:lang="en">n-methylacetamide;acetamide,n-methyl-;acetamide,n-methyl-(8ci,9ci);methylacetamide;monomethylacetamid;monomethylacetamide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

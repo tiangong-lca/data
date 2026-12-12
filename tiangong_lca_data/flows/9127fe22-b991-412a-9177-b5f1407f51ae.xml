@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>9127fe22-b991-412a-9177-b5f1407f51ae</common:UUID>
       <name>
-        <baseName xml:lang="en">(1s,3r,5r,6s,8r,10r,11s,13r,15r,16s,18r,20r,21s,23r,25r,26s,28r,30r,31r,32r,33r,34r,35r,36r,37r,38r,39r,40r,41r,42r)-5,10,15,20,25,30-hexakis(hydroxymethyl)-2,4,7,9,12,14,17,19,22,24,27,29-dodecaoxahe ptacyclo[26.2.2.23,6.28,11.213,16.218,21.223,26]dotetracontane-31,32,33,34,35,36,37,38,39,40,41,42-dodecol</baseName>
+        <baseName xml:lang="en">(1s,3r,5r,6s,8r,10r,11s,13r,15r,16s,18r,20r,21s,23r,25r,26s,28r,30r,31r,32r,33r,34r,35r,36r,37r,38r,39r,40r,41r,42r)-5,10,15,20,25,30-hexakis(hydroxymethyl)-2,4,7,9,12,14,17,19,22,24,27,29-dodecaoxaheptacyclo[26.2.2.23,6.28,11.213,16.218,21.223,26]dotetracontane-31,32,33,34,35,36,37,38,39,40,41,42-dodecol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyclohexapentylose;cavamaxw6;cavamaxw6pharma</common:synonyms>
+      <common:synonyms xml:lang="en">cyclohexapentylose;cavamaxw6;cavamaxw6pharma</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">copper (i) chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;copper(i)chloride;copperchloride;cuprouschloride;copperchloride(cu2cl2);copperchloride(cucl)(8ci,9ci);coppermonochloride;copper(1+)chloride;cuprouschloride(cu2cl2);cuprouschloride(cucl);dicopperdichloride;kupfer-i-chlorid</common:synonyms>
+      <common:synonyms xml:lang="en">copper(i)chloride;copperchloride;cuprouschloride;copperchloride(cu2cl2);copperchloride(cucl)(8ci,9ci);coppermonochloride;copper(1+)chloride;cuprouschloride(cu2cl2);cuprouschloride(cucl);dicopperdichloride;kupfer-i-chlorid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

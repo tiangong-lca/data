@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hfc-236fa</baseName>
 </name>
-      <common:synonyms xml:lang="en">fe-36blusmiddel;0.0;fe-36â?¢;mh236;suvaâ®236fa;1,1,1,3,3,3-hexafluoropropane;fe-36;1,1,1,3,3,3-Hexafluoropropane;2,2-Dihydroperfluoropropane;AC1L207P;Bistrifluoromethylmethane;HFC 236fa;I14-3237;PC4788;PROPANE, 1,1,1,3,3,3-HEXAFLUORO-;Propane hexafluoride;Propane, hexafluoro-;R 236fa</common:synonyms>
+      <common:synonyms xml:lang="en">fe-36blusmiddel;fe-36â?¢;mh236;suvaâ®236fa;1,1,1,3,3,3-hexafluoropropane;fe-36;1,1,1,3,3,3-Hexafluoropropane;2,2-Dihydroperfluoropropane;AC1L207P;Bistrifluoromethylmethane;HFC 236fa;I14-3237;PC4788;PROPANE, 1,1,1,3,3,3-HEXAFLUORO-;Propane hexafluoride;Propane, hexafluoro-;R 236fa</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

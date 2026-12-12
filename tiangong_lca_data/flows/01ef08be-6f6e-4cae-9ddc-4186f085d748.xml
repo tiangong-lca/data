@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-aminopentanedioic acid; sodium</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiumhydrogenglutamate;monosodiumglutamate;monosodiuml-glutamate;monosodiuml-glutamatemonohydrate;msg;sodiumhydrogenl-glutamate;sodiuml-glutamate</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumhydrogenglutamate;monosodiumglutamate;monosodiuml-glutamate;monosodiuml-glutamatemonohydrate;msg;sodiumhydrogenl-glutamate;sodiuml-glutamate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

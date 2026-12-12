@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(2r, 3r, 4s)-pentane-1,2,3,4,5-pentol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;xylitol;xylitolt</common:synonyms>
+      <common:synonyms xml:lang="en">xylitol;xylitolt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

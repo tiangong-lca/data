@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,9-bis(2,6-bis(1,1-dimethylethyl)-4-methylphenoxy)-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5]undecane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3,9-bis(2,6-di-tert-butyl-4-methylphenoxy)-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5]undecane;adkstabpep-36</common:synonyms>
+      <common:synonyms xml:lang="en">3,9-bis(2,6-di-tert-butyl-4-methylphenoxy)-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5]undecane;adkstabpep-36</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

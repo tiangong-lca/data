@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">naphthalene-1,5-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;naphthalene-1,5-diol;1.5-dihydroxynaphthalin;1.5-dioxynaphthalin;1.5-naphthalindiol;5-hydroxy-1-naphthol;5-oxy-1-naphthol;azurol</common:synonyms>
+      <common:synonyms xml:lang="en">naphthalene-1,5-diol;1.5-dihydroxynaphthalin;1.5-dioxynaphthalin;1.5-naphthalindiol;5-hydroxy-1-naphthol;5-oxy-1-naphthol;azurol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

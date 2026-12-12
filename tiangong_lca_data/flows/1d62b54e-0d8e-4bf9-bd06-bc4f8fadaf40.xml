@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-((3r,3ar,7r,8as)-3,6,8,8-tetramethyl-2,3,4,7,8,8a-hexahydro-1h-3a,7-methanoazulen-5-yl)ethanone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[3r-(3î±,3aî²,7î²,8aî±)]-1-(2,3,4,7,8,8a-hexahydro-3,6,8,8-tetramethyl-1h-3a,7-methanoazulen-5-yl)ethan-1-one;lixetone;methylcedrylketone;methylcedrylketone(mck);methylcedrylone</common:synonyms>
+      <common:synonyms xml:lang="en">[3r-(3î±,3aî²,7î²,8aî±)]-1-(2,3,4,7,8,8a-hexahydro-3,6,8,8-tetramethyl-1h-3a,7-methanoazulen-5-yl)ethan-1-one;lixetone;methylcedrylketone;methylcedrylketone(mck);methylcedrylone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

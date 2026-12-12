@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c18-unsatd., dimers, hydrogenated</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c18-unsatd.,dimers,hydrogenated;pripol1006;pripol1009;pripol1025;radiacid0960;radiacid0975;radiacid0976;radiacid0977;radiacid0978;unidymexyz</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c18-unsatd.,dimers,hydrogenated;pripol1006;pripol1009;pripol1025;radiacid0960;radiacid0975;radiacid0976;radiacid0977;radiacid0978;unidymexyz</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

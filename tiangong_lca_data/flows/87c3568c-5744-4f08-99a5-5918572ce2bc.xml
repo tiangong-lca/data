@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">diphenylmethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">diphenylmethane;1,1&amp;#039;-methylenedibenzene;benzylbenzene;diphenylmethan;phenylmethylbenzene;(phenylmethyl)benzene;1,1'-Dimethylenebis(benzene);1,1'-METHYLENEBISBENZENE;1,1'-methylenedibenzene;AC1L1P34;AC1O5E2T;AKOS000120567;Benzene, (phenylmethyl)-;Benzene, 1,1'-methylenebis-;Benzene, benzyl-;Benzyl benzene;Benzylbenzene;Benzylphenyl;Diphenyl methane;Diphenylmethan;Diphenylmethyl;Ditan;Ditane;I14-4537;LTBB002310;Methane, diphenyl-;Methane, diphenyl- (8CI);Methylenedibenzene;Toluene, .alpha.-phenyl-;Toluene, alpha-phenyl-;alpha-phenyltoluene</common:synonyms>
+      <common:synonyms xml:lang="en">diphenylmethane;1,1'-methylenedibenzene;benzylbenzene;diphenylmethan;phenylmethylbenzene;(phenylmethyl)benzene;1,1'-Dimethylenebis(benzene);1,1'-METHYLENEBISBENZENE;1,1'-methylenedibenzene;AC1L1P34;AC1O5E2T;AKOS000120567;Benzene, (phenylmethyl)-;Benzene, 1,1'-methylenebis-;Benzene, benzyl-;Benzyl benzene;Benzylbenzene;Benzylphenyl;Diphenyl methane;Diphenylmethan;Diphenylmethyl;Ditan;Ditane;I14-4537;LTBB002310;Methane, diphenyl-;Methane, diphenyl- (8CI);Methylenedibenzene;Toluene, .alpha.-phenyl-;Toluene, alpha-phenyl-;alpha-phenyltoluene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

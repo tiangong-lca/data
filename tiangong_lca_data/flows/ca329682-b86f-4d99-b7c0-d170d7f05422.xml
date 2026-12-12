@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ethane-1,2-diylbis(oxyethane-2,1-diyl) bis(2-methylacrylate)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,2&amp;#039;-ethylenedioxydiethyldimethacrylate;1,2-bis[2-(methacryloyloxy)ethoxy]ethane;2-methyl-2-propenoicacid1,2-ethanediylbis(oxy-2,1-ethanediyl)ester;2-propenoicacid,2-methyl-,1,2-ethanediylbis(oxy-2,1-ethanediyl)ester;acryester3ed(3edma).;bisomertegdma;dimetacrilatode2,2&amp;#039;-etilendioxidietilo(spanish);dimethacrylatede2,2&amp;#039;-ethylenedioxydiethyle(french);ethylenebis(oxyethylene)methacrylate;methacrylicacid,diesterwithtriethyleneglycol;methacrylicacid,ethylenebis(oxyethylene)ester;miramer233;tegdma;triethylenedimethacrylate;triethyleneglycoldimethacrylate</common:synonyms>
+      <common:synonyms xml:lang="en">2,2'-ethylenedioxydiethyldimethacrylate;1,2-bis[2-(methacryloyloxy)ethoxy]ethane;2-methyl-2-propenoicacid1,2-ethanediylbis(oxy-2,1-ethanediyl)ester;2-propenoicacid,2-methyl-,1,2-ethanediylbis(oxy-2,1-ethanediyl)ester;acryester3ed(3edma).;bisomertegdma;dimetacrilatode2,2'-etilendioxidietilo(spanish);dimethacrylatede2,2'-ethylenedioxydiethyle(french);ethylenebis(oxyethylene)methacrylate;methacrylicacid,diesterwithtriethyleneglycol;methacrylicacid,ethylenebis(oxyethylene)ester;miramer233;tegdma;triethylenedimethacrylate;triethyleneglycoldimethacrylate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

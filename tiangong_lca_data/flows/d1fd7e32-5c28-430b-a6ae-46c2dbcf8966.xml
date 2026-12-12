@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-isopropenyl-5-methylcyclohexanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;5-methyl-2-(1-methylvinyl)cyclohexan-1-ol;rac-isopulegol</common:synonyms>
+      <common:synonyms xml:lang="en">5-methyl-2-(1-methylvinyl)cyclohexan-1-ol;rac-isopulegol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

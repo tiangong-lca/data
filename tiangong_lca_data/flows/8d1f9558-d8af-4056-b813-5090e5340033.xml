@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">triphenylphosphine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;triphenylphosphine;phosphine,triphenyl-(7ci,8ci,9ci);phosphortriphenyl;tpp;triphenylphosphan;triphenylphosphane;triphenylphosphide;triphenylphosphin;triphenylphosphorus</common:synonyms>
+      <common:synonyms xml:lang="en">triphenylphosphine;phosphine,triphenyl-(7ci,8ci,9ci);phosphortriphenyl;tpp;triphenylphosphan;triphenylphosphane;triphenylphosphide;triphenylphosphin;triphenylphosphorus</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">6-fluoro-11,21-dihydroxy-16-methylpregna-1,4-diene-3,20-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fluocortolone;zk10445</common:synonyms>
+      <common:synonyms xml:lang="en">fluocortolone;zk10445</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

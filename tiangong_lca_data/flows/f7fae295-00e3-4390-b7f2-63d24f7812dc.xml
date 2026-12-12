@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tolbutamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tolbutamide</common:synonyms>
+      <common:synonyms xml:lang="en">tolbutamide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

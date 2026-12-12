@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,5,8,11-tetraoxadodecane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,2-bis(2-methoxyethoxy)ethane;1,2-bis(2-methoxyethoxy)ethane(tegdme,triglyme);tegdme;triethyleneglycoldimethylether;triglymeothernamestegdme;triglyme</common:synonyms>
+      <common:synonyms xml:lang="en">1,2-bis(2-methoxyethoxy)ethane;1,2-bis(2-methoxyethoxy)ethane(tegdme,triglyme);tegdme;triethyleneglycoldimethylether;triglymeothernamestegdme;triglyme</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

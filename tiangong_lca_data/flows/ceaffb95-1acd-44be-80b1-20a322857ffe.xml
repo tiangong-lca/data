@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(r)-1-phenylpropylamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzenemethanamine,î±-ethyl-,(î±r)-othernames(r)-(+)-1-phenylpropylamine</common:synonyms>
+      <common:synonyms xml:lang="en">benzenemethanamine,î±-ethyl-,(î±r)-othernames(r)-(+)-1-phenylpropylamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

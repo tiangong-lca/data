@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alkanes, c12-14-iso-</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alkanes,c12-14-iso-</common:synonyms>
+      <common:synonyms xml:lang="en">alkanes,c12-14-iso-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

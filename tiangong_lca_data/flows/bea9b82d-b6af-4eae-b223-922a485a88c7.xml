@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">potassium hydrogen oxalate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;potassiumhydrogenoxalate;ethanedioiacid,monopotassiumsalt;potassiumbinoxalte</common:synonyms>
+      <common:synonyms xml:lang="en">potassiumhydrogenoxalate;ethanedioiacid,monopotassiumsalt;potassiumbinoxalte</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

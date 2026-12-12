@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c16-18 and c18-unsatd., me esters, distn. residues</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c16-18andc18-unsatd.,meesters,distn.residues;fattyacids,c16-18andc18-unsatd.,meesters,distn.residuesthecomplexresiduumfromthedistillationofthemethylesterofc16-18andc18-unsatd.fattyacids.itconsistsprimarilyoftrialkylglyceridesandundistilledmethylesterofthefattyacids.;radia3313</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c16-18andc18-unsatd.,meesters,distn.residues;fattyacids,c16-18andc18-unsatd.,meesters,distn.residuesthecomplexresiduumfromthedistillationofthemethylesterofc16-18andc18-unsatd.fattyacids.itconsistsprimarilyoftrialkylglyceridesandundistilledmethylesterofthefattyacids.;radia3313</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

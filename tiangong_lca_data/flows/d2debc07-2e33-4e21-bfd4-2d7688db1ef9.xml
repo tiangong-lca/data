@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>d2debc07-2e33-4e21-bfd4-2d7688db1ef9</common:UUID>
       <name>
-        <baseName xml:lang="en">/ncobalt(2+) sulfide</baseName>
+        <baseName xml:lang="en">cobalt(2+) sulfide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;cobaltsulfide;cobaltsulphide</common:synonyms>
+      <common:synonyms xml:lang="en">cobaltsulfide;cobaltsulphide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

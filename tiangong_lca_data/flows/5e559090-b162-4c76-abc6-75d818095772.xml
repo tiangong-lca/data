@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-methylhydrazinecarbothioamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-methylthiosemicarbazide;1-methyl-2-thiosemicarbazide;4-methyl-3-thiosemicarbazide;4-methylhydrazinecarbothioamide;ekalandmtsc;hydrazinecarbothioamide,n-methyl-;methylthiosemicarbazide;n-methylhydrazinecarbothioamide;n-methylthiosemicarbazide;semicarbazide,4-methyl-3-thio-</common:synonyms>
+      <common:synonyms xml:lang="en">4-methylthiosemicarbazide;1-methyl-2-thiosemicarbazide;4-methyl-3-thiosemicarbazide;4-methylhydrazinecarbothioamide;ekalandmtsc;hydrazinecarbothioamide,n-methyl-;methylthiosemicarbazide;n-methylhydrazinecarbothioamide;n-methylthiosemicarbazide;semicarbazide,4-methyl-3-thio-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

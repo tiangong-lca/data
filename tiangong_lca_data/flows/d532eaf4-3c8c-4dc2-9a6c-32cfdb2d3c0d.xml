@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-cyclopropyl-2-[2-(methylsulfonyl)-4-(trifluoromethyl)benzoyl]-3-oxopropanenitrile</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

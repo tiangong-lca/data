@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">10h-phenothiazine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phenothiazine</common:synonyms>
+      <common:synonyms xml:lang="en">phenothiazine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

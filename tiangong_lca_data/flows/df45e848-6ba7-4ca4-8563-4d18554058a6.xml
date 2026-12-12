@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 1,2,4-triazol-1-ide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1h-1,2,4-triazole,sodiumsalt;seldesodiumdutriazole-1,2,4</common:synonyms>
+      <common:synonyms xml:lang="en">1h-1,2,4-triazole,sodiumsalt;seldesodiumdutriazole-1,2,4</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

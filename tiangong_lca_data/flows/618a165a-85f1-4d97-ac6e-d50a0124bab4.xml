@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trisodium [3-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1h pyrazol-4-yl)azo]-2-hydroxy-5-nitrobenzenesulphonato(3-)][2hydroxy-3-[(2-hydroxy-1-naphthyl)azo]-5-nitrobenzenesulphonato(3-)]chromate(3-)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;trisodium[3-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1h-pyrazol-4-yl)azo]-2-hydroxy-5-nitrobenzenesulphonato(3-)][2-hydroxy-3-[(2-hydroxy-1-naphthyl)azo]-5-nitrobenzenesulphonato(3-)]chromate(3-)</common:synonyms>
+      <common:synonyms xml:lang="en">trisodium[3-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1h-pyrazol-4-yl)azo]-2-hydroxy-5-nitrobenzenesulphonato(3-)][2-hydroxy-3-[(2-hydroxy-1-naphthyl)azo]-5-nitrobenzenesulphonato(3-)]chromate(3-)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

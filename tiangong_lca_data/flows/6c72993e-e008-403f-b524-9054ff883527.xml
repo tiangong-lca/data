@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-cyclohexene-1-carboxylic acid, 4-(acetylamino)-5-azido-3-(1-ethylpropoxy)-, ethyl ester, (3r,4r,5s)-</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;eec-azid</common:synonyms>
+      <common:synonyms xml:lang="en">eec-azid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

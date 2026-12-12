@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methylacrylic anhydride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methacrylicanhydride;2-methyl-2-propenoicacidanhydride;2-methyl-propenoicacidanhydride;2-propenoicacid,2-methyl-,anhydride;anhidridometacrilico(spanish);anhydridemethacrylique(french);methacrylicacidanhydride;methacryloylanhydride;methacrylsã¤ureanhydrid(german)</common:synonyms>
+      <common:synonyms xml:lang="en">methacrylicanhydride;2-methyl-2-propenoicacidanhydride;2-methyl-propenoicacidanhydride;2-propenoicacid,2-methyl-,anhydride;anhidridometacrilico(spanish);anhydridemethacrylique(french);methacrylicacidanhydride;methacryloylanhydride;methacrylsã¤ureanhydrid(german)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

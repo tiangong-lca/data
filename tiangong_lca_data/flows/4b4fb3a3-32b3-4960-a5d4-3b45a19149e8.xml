@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">pyrazinamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;pyrazinamide</common:synonyms>
+      <common:synonyms xml:lang="en">pyrazinamide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">molybdenum disulfide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;molybdenumsulfide</common:synonyms>
+      <common:synonyms xml:lang="en">molybdenumsulfide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

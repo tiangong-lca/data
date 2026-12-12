@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl (r)-2-(4-(3-chloro-5-trifluoromethyl-2-pyridyloxy)phenoxy)propionate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;haloxyfop-p-methylester(haloxyfop-rcas:95977-29-0);methyl(r)-2-(4-(3-chloro-5-trifluoromethyl-2-pyridyloxy)phenoxy)propionate</common:synonyms>
+      <common:synonyms xml:lang="en">haloxyfop-p-methylester(haloxyfop-rcas:95977-29-0);methyl(r)-2-(4-(3-chloro-5-trifluoromethyl-2-pyridyloxy)phenoxy)propionate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ezetimibe intermediate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ave5530eva-ket;eva-ket</common:synonyms>
+      <common:synonyms xml:lang="en">ave5530eva-ket;eva-ket</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

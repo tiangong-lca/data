@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">morpholine-4-carbaldehyde</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-morpholinecarbaldehyde;4-formylmorpholine;4-morpholinecarboxaldehyde(6ci,7ci,8ci,9ci);morpholine,4-formyl-;n-formylmorpholin;n-formylmorpholine</common:synonyms>
+      <common:synonyms xml:lang="en">4-morpholinecarbaldehyde;4-formylmorpholine;4-morpholinecarboxaldehyde(6ci,7ci,8ci,9ci);morpholine,4-formyl-;n-formylmorpholin;n-formylmorpholine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

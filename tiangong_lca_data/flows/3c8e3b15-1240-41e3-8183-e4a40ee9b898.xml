@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">propane-1,2,3-triyl trisoctadec-9-enoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,2,3-propanetriyltrioleate;priolube1435</common:synonyms>
+      <common:synonyms xml:lang="en">1,2,3-propanetriyltrioleate;priolube1435</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n,n-dimethyl-1-adamantanamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tricyclo[3.3.1.13,7]decan-1-amine,n,n-dimethyl-;1-adamantyldimethylaminothernamesn,n-dimethyladamantylamin</common:synonyms>
+      <common:synonyms xml:lang="en">tricyclo[3.3.1.13,7]decan-1-amine,n,n-dimethyl-;1-adamantyldimethylaminothernamesn,n-dimethyladamantylamin</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

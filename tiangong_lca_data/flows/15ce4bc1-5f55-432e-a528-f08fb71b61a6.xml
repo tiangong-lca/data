@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">lithium 2,2'-methylenebis(4,6-di-tert-butylphenyl)phosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;t-71</common:synonyms>
+      <common:synonyms xml:lang="en">t-71</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

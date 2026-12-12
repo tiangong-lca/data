@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>422fd657-ea49-4320-bb16-441e77ced8f6</common:UUID>
       <name>
-        <baseName xml:lang="en">benzene, dibromoethyl/nbenzene, ethenyl-, ar-bromo derivs.</baseName>
+        <baseName xml:lang="en">benzene, dibromoethyl; benzene, ethenyl-, ar-bromo derivs.</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzene,ethenyl-,ar-bromoderivs.othernamesethenylbenzenear-bromoderivs</common:synonyms>
+      <common:synonyms xml:lang="en">benzene,ethenyl-,ar-bromoderivs.othernamesethenylbenzenear-bromoderivs</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

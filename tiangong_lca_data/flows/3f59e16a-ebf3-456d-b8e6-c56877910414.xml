@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,5-dimethyl-4-(methylsulfanyl)phenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-(methylthio)-3,5-xylenol</common:synonyms>
+      <common:synonyms xml:lang="en">4-(methylthio)-3,5-xylenol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

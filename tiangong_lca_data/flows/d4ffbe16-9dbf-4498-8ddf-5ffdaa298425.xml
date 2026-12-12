@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cadusafos</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cadusafos;phosphorodithioicacid,o-ethyls,s-bis(1-methylpropyl)ester</common:synonyms>
+      <common:synonyms xml:lang="en">cadusafos;phosphorodithioicacid,o-ethyls,s-bis(1-methylpropyl)ester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

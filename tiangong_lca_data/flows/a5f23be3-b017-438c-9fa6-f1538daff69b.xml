@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tris(2-hydroxyethyl)ammonium acetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tris(2-hydroxyethyl)ammoniumacetate;cloterf5903</common:synonyms>
+      <common:synonyms xml:lang="en">tris(2-hydroxyethyl)ammoniumacetate;cloterf5903</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

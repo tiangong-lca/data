@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>fe20bd9c-5cb5-45fa-995f-2974ee1ba023</common:UUID>
       <name>
-        <baseName xml:lang="en">(6r,7r)-3-[(acetyloxy)methyl)]-7-amino-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid</baseName>
+        <baseName xml:lang="en">(6r,7r)-3-[(acetyloxy)methyl]-7-amino-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3-acetoxymethylen-7-amino-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylicacid;7-aca;7-acs;7-aminocefalosporansã¤ã¼re;7-aminocephalosporanicacid</common:synonyms>
+      <common:synonyms xml:lang="en">3-acetoxymethylen-7-amino-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylicacid;7-aca;7-acs;7-aminocefalosporansã¤ã¼re;7-aminocephalosporanicacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,4,6-triiodophenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">2,4,6-triiodophenol;notknown;2,4,6-TIP;2,4,6-Trijodfenol;AC1L1YB0;AC1Q78DJ;Bobel 24;Bobel-24;Phenol, 2,4,6-triiodo-;ST51052043;T0452</common:synonyms>
+      <common:synonyms xml:lang="en">2,4,6-triiodophenol;2,4,6-TIP;2,4,6-Trijodfenol;AC1L1YB0;AC1Q78DJ;Bobel 24;Bobel-24;Phenol, 2,4,6-triiodo-;ST51052043;T0452</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

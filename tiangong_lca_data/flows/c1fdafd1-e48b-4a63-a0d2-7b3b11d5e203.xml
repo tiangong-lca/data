@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids c-20-22 (even numbered), c18-22 (even numbered)-alkyl esters</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;docosyldocosanoate;behenylbehenate;docoyldocosanoate;soldocbb</common:synonyms>
+      <common:synonyms xml:lang="en">docosyldocosanoate;behenylbehenate;docoyldocosanoate;soldocbb</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

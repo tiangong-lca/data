@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ethane-1,2-diylbis(oxyethane-2,1-diyl) bis[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propanoate]</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethylenebis(oxyethylene)bis[3-(5-tert-butyl-4-hydroxy-m-tolyl)propionate];benzenepropanoicacid,3-(1,1-dimethylethyl)-4-hydroxy-5-methyl-,1,2-ethanediylbis(oxy-2,1-ethanediyl)ester(9ci);songnox2450;triethyleneglycolbis[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propionate]</common:synonyms>
+      <common:synonyms xml:lang="en">ethylenebis(oxyethylene)bis[3-(5-tert-butyl-4-hydroxy-m-tolyl)propionate];benzenepropanoicacid,3-(1,1-dimethylethyl)-4-hydroxy-5-methyl-,1,2-ethanediylbis(oxy-2,1-ethanediyl)ester(9ci);songnox2450;triethyleneglycolbis[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propionate]</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

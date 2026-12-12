@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tripropan-2-ylsilyl 2-methylprop-2-enoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;s-tpma;tipsma;tis-m</common:synonyms>
+      <common:synonyms xml:lang="en">s-tpma;tipsma;tis-m</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

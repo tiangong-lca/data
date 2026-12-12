@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-[5-(4-methylphenyl)-3-(trifluoromethyl)-1h-pyrazol-1-yl]benzene-1-sulfonamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

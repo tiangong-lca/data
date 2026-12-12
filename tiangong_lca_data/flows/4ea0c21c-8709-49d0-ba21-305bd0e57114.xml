@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>4ea0c21c-8709-49d0-ba21-305bd0e57114</common:UUID>
       <name>
-        <baseName xml:lang="en">2-(2-dimethylaminoethyloxy)-n,n-dimethylethanamine/n/n</baseName>
+        <baseName xml:lang="en">2-(2-dimethylaminoethyloxy)-n,n-dimethylethanamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n,n&amp;#039;,n&amp;#039;-tetramethyl-2,2&amp;#039;-oxybis(ethylamine);niaxa-99</common:synonyms>
+      <common:synonyms xml:lang="en">n,n,n',n'-tetramethyl-2,2'-oxybis(ethylamine);niaxa-99</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

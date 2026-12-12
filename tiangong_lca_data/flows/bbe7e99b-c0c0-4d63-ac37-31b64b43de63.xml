@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-chloro-2,5-dimethoxy-4-nitrobenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1-chloro-2,5-dimethoxy-4-nitrobenzene;1-chlor-2,5-dimethoxy-4-nitrobenzoltf;1-chloro-2,5-dimethoxy-4-nitrobenzenetf;2,5-dimethoxy-4-nitro-chlorobenzene;4-chloro-2,5-dimethoxynitrobenzene;ncme;nitro-cme</common:synonyms>
+      <common:synonyms xml:lang="en">1-chloro-2,5-dimethoxy-4-nitrobenzene;1-chlor-2,5-dimethoxy-4-nitrobenzoltf;1-chloro-2,5-dimethoxy-4-nitrobenzenetf;2,5-dimethoxy-4-nitro-chlorobenzene;4-chloro-2,5-dimethoxynitrobenzene;ncme;nitro-cme</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

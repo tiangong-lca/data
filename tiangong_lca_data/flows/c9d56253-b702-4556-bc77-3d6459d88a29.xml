@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-butanediol, reaction product with 1-chloro-2,3-epoxypropane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,4-bis(2,3epoxypropoxy)butane;1,4-bis(2,3-epoxypropoxy)butane;butanedioldiglycidylether;bddge;d.e.r.*731epoxydiluent;epiloxp13-21;epotecrd103;epotecrd103sp;xy622</common:synonyms>
+      <common:synonyms xml:lang="en">1,4-bis(2,3epoxypropoxy)butane;1,4-bis(2,3-epoxypropoxy)butane;butanedioldiglycidylether;bddge;d.e.r.*731epoxydiluent;epiloxp13-21;epotecrd103;epotecrd103sp;xy622</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(1r,5r)-2,6,6-trimethylbicyclo[3.1.1]hept-2-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(+)-pin-2(3)-ene</common:synonyms>
+      <common:synonyms xml:lang="en">(+)-pin-2(3)-ene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

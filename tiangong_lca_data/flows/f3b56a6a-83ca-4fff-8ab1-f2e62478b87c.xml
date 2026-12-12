@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-anhydro-6-o-dodecanoyl-d-glucitol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sorbitanlaurate;kosteran-l/1;mosselmansorbitanmonolaurate;radiamulssorb2125k;radiasurf7124;radiasurf7125;sabofogml;sabonolml;sabosorbml</common:synonyms>
+      <common:synonyms xml:lang="en">sorbitanlaurate;kosteran-l/1;mosselmansorbitanmonolaurate;radiamulssorb2125k;radiasurf7124;radiasurf7125;sabofogml;sabonolml;sabosorbml</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

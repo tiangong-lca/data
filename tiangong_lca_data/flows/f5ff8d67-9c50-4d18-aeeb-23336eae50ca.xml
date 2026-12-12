@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">terphenyl</baseName>
 </name>
-      <common:synonyms xml:lang="en">terphenyl;santowaxr;therminol75;1,1&amp;#039;:4&amp;#039;,1&amp;#039;&amp;#039;-terphenyl;1,2-diphenylbenzene;1,3-diphenylbenzene;1,4-diphenylbenzene;terphenyl/difenylbenzens;1,1'-Biphenyl, 4-phenyl-;1,1':4',1''-TERPHENYL;1,4-Diphenylbenzene;4',1'']Terphenyl;4-Phenylbiphenyl;4-Phenyldiphenyl;AB-131/40897106;AC-18695;AC1L1O1J;AC1Q1H0A;AKOS005111366;Biphenyl, 4-phenyl-;I14-2799;KST-1B9587;PTP;Pyrogallol tannin;STL069547;Santowax P;T0020;Tannin from pyrogallol;[1,1';nchem.862-comp3ja;p-DIPHENYLBENZENE, SCINT;p-Diphenylbenzene;p-Terphenyl;p-Triphenyl</common:synonyms>
+      <common:synonyms xml:lang="en">terphenyl;santowaxr;therminol75;1,1':4',1''-terphenyl;1,2-diphenylbenzene;1,3-diphenylbenzene;1,4-diphenylbenzene;terphenyl/difenylbenzens;1,1'-Biphenyl, 4-phenyl-;1,1':4',1''-TERPHENYL;1,4-Diphenylbenzene;4',1'']Terphenyl;4-Phenylbiphenyl;4-Phenyldiphenyl;AB-131/40897106;AC-18695;AC1L1O1J;AC1Q1H0A;AKOS005111366;Biphenyl, 4-phenyl-;I14-2799;KST-1B9587;PTP;Pyrogallol tannin;STL069547;Santowax P;T0020;Tannin from pyrogallol;[1,1';nchem.862-comp3ja;p-DIPHENYLBENZENE, SCINT;p-Diphenylbenzene;p-Terphenyl;p-Triphenyl</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-propenoic acid, 2-methyl-, c12-c15 branched and linear alkyl esters</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-propenoicacid,2-methyl-,c12-15-branchedandlinearalkylesters;2-propenoicacid,2-methyl-,c12-c15branchedandlinearalkylesters</common:synonyms>
+      <common:synonyms xml:lang="en">2-propenoicacid,2-methyl-,c12-15-branchedandlinearalkylesters;2-propenoicacid,2-methyl-,c12-c15branchedandlinearalkylesters</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

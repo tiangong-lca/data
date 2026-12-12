@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">distillates (petroleum), straight-run middle</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;distillates(petroleum),straight-runmiddle;distillates(petroleum),straight-runmiddleacomplexcombinationofhydrocarbonsproducedbythedistillationofcrudeoil.itconsistsofhydrocarbonshavingcarbonnumberspredominantlyintherangeofc11throughc20andboilingintherangeof205â°cto345â°c(401â°fto653â°f).;diesel;gasoil0.1%;lightgasoil;straightrungasoil</common:synonyms>
+      <common:synonyms xml:lang="en">distillates(petroleum),straight-runmiddle;distillates(petroleum),straight-runmiddleacomplexcombinationofhydrocarbonsproducedbythedistillationofcrudeoil.itconsistsofhydrocarbonshavingcarbonnumberspredominantlyintherangeofc11throughc20andboilingintherangeof205â°cto345â°c(401â°fto653â°f).;diesel;gasoil0.1%;lightgasoil;straightrungasoil</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

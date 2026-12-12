@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">disodium 1-amino-9,10-dioxo-4-[(3-{[2-(sulfonatooxy)ethyl]sulfonyl}phenyl)amino]-9,10-dihydroanthracene-2-sulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

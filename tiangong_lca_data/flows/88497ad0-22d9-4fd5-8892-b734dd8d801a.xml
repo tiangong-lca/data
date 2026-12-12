@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>88497ad0-22d9-4fd5-8892-b734dd8d801a</common:UUID>
       <name>
-        <baseName xml:lang="en">tetradecyl octadec-9-enoate/nfatty acids, c16, c18 and c18-unsaturated tetradecyl esters</baseName>
+        <baseName xml:lang="en">tetradecyl octadec-9-enoate; fatty acids, c16, c18 and c18-unsaturated tetradecyl esters</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetradecyloleate</common:synonyms>
+      <common:synonyms xml:lang="en">tetradecyloleate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

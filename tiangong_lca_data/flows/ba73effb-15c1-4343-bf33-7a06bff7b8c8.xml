@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">amides, tall-oil fatty, n,n-di-me</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;amides,tall-oilfatty,n,n-di-me;dmato</common:synonyms>
+      <common:synonyms xml:lang="en">amides,tall-oilfatty,n,n-di-me;dmato</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

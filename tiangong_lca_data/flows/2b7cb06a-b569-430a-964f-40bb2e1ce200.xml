@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n,n-dibutyldodecanamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ks22;dblam</common:synonyms>
+      <common:synonyms xml:lang="en">ks22;dblam</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

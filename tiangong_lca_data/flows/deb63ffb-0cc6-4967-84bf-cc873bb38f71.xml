@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methylpropanoic acid, (2-methyl-1-oxopropyl) ester</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isobutyricanhydride</common:synonyms>
+      <common:synonyms xml:lang="en">isobutyricanhydride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

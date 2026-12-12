@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(2s)-{[(benzyloxy)carbonyl]amino}(cyclohexyl)acetic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;vrt-126016</common:synonyms>
+      <common:synonyms xml:lang="en">vrt-126016</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

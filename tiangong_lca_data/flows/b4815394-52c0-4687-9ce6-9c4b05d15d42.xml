@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,6-bis(beta-cyanoethylamino)hexane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hmdcompound;modflexibiliser</common:synonyms>
+      <common:synonyms xml:lang="en">hmdcompound;modflexibiliser</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

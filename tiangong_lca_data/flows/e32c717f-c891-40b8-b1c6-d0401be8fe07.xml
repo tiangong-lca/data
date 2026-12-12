@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c18-unsatd., trimers</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c18-unsatd.,trimers;pripol1040;radiacid0980</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c18-unsatd.,trimers;pripol1040;radiacid0980</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

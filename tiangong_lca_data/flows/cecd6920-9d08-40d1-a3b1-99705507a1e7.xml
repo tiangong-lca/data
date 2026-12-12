@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">terphenyl, hydrogenated</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;terphenyl,hydrogenated;hb40/00;partiallyhydrogenatedterphenyls;therminol66</common:synonyms>
+      <common:synonyms xml:lang="en">terphenyl,hydrogenated;hb40/00;partiallyhydrogenatedterphenyls;therminol66</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

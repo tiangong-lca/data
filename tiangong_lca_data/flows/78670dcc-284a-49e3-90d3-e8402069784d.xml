@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methotrexate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methotrexate</common:synonyms>
+      <common:synonyms xml:lang="en">methotrexate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butene, homopolymer (products derived from butene)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;butene,homopolymer(productsderivedfromeither/orbut-1-ene/but-2-ene)</common:synonyms>
+      <common:synonyms xml:lang="en">butene,homopolymer(productsderivedfromeither/orbut-1-ene/but-2-ene)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

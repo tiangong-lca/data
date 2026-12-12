@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">zirconium dioxide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;zirconiumdioxide;95zc;cfextra;cfplus;cfpremium;cfsuper;cf-maxima;dioxozirconium;ef/sfextra;ef/sfpremium;ep-extra;y13,8,...;z100,99,...;z99;zco;zirconiumconcerntratedore;zirconiumdioxidetypez;zirconiumdioxidetypezc;zirconiumoxide</common:synonyms>
+      <common:synonyms xml:lang="en">zirconiumdioxide;95zc;cfextra;cfplus;cfpremium;cfsuper;cf-maxima;dioxozirconium;ef/sfextra;ef/sfpremium;ep-extra;y13,8,...;z100,99,...;z99;zco;zirconiumconcerntratedore;zirconiumdioxidetypez;zirconiumdioxidetypezc;zirconiumoxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

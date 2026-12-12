@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">pent-2-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hydrocarbons,c5-unsatd.</common:synonyms>
+      <common:synonyms xml:lang="en">hydrocarbons,c5-unsatd.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

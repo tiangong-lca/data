@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tert-butyl 3,5,5-tris(methylperoxy)hexanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tert-butyl3,5,5-trimethylperoxyhexanoate;3,5,5-trimethylhexaneperoxoicacid1,1-dimethylethylester;hexaneperoxoicacid,3,5,5-trimethyl-,1,1-dimethylethylester;tbpin;tert-butylperisononanoate;tert-butylperoxy-3,5,5-trimethylhexanoat;trigonox42s</common:synonyms>
+      <common:synonyms xml:lang="en">tert-butyl3,5,5-trimethylperoxyhexanoate;3,5,5-trimethylhexaneperoxoicacid1,1-dimethylethylester;hexaneperoxoicacid,3,5,5-trimethyl-,1,1-dimethylethylester;tbpin;tert-butylperisononanoate;tert-butylperoxy-3,5,5-trimethylhexanoat;trigonox42s</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

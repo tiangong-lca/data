@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alkenes, c9-11, c10-rich</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;alkenes,c9-11,c10-rich</common:synonyms>
+      <common:synonyms xml:lang="en">alkenes,c9-11,c10-rich</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

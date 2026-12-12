@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methyl-4,6-bis(octylsulfanylmethyl)phenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4,6-bis(octylthiomethyl)-o-cresol;atlen1520;irganox1520;irganox1520l;irganox520;irgastabcablekv10;k-nox1520;kumanox-3020;songnox1520;songnox1520lq;synonym:tk12229;thanox1520</common:synonyms>
+      <common:synonyms xml:lang="en">4,6-bis(octylthiomethyl)-o-cresol;atlen1520;irganox1520;irganox1520l;irganox520;irgastabcablekv10;k-nox1520;kumanox-3020;songnox1520;songnox1520lq;synonym:tk12229;thanox1520</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

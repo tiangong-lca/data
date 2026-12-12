@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetrahydro-4-methyl-2-(2-methylprop-1-enyl)pyran</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetrahydro-4-methyl-2-(2-methylprop-1-enyl)pyran;roseoxide</common:synonyms>
+      <common:synonyms xml:lang="en">tetrahydro-4-methyl-2-(2-methylprop-1-enyl)pyran;roseoxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

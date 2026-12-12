@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">diazene-1,2-dicarboxamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;c,c&amp;#039;-azodi(formamide);diazene-1,2-dicarboxamide(c,c&amp;#039;-azodi(formamide))(adca);adc-130,adcfc1,mikrofinez14a,adcz25,adc-21,adc-se,adc-t,mikrofine2a12ss/2a11ss,mikrofineadcf1/f2/f3/h2/l2/l5,azdccba1/adc3202/adc3072/mikrofine2a26ss/mikrofine2a22ss/mikrofine2a30ss/mikrofine2a3m/adc2a12m/adcz40/adc4075,adc3838;azodicarbonamide;cellcom-ac5000;cellcom-ac7000f;cellcom-oac/e;mikrofineadc3202othernamesadca</common:synonyms>
+      <common:synonyms xml:lang="en">c,c'-azodi(formamide);diazene-1,2-dicarboxamide(c,c'-azodi(formamide))(adca);adc-130,adcfc1,mikrofinez14a,adcz25,adc-21,adc-se,adc-t,mikrofine2a12ss/2a11ss,mikrofineadcf1/f2/f3/h2/l2/l5,azdccba1/adc3202/adc3072/mikrofine2a26ss/mikrofine2a22ss/mikrofine2a30ss/mikrofine2a3m/adc2a12m/adcz40/adc4075,adc3838;azodicarbonamide;cellcom-ac5000;cellcom-ac7000f;cellcom-oac/e;mikrofineadc3202othernamesadca</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

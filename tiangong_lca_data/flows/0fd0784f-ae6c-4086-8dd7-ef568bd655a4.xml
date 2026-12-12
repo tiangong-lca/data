@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-(butoxymethyl)-2-methoxyphenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hotact-vbe</common:synonyms>
+      <common:synonyms xml:lang="en">hotact-vbe</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

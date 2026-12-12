@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 4-aminonaphthalene-1-sulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodium4-aminonaphthalene-1-sulphonate</common:synonyms>
+      <common:synonyms xml:lang="en">sodium4-aminonaphthalene-1-sulphonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

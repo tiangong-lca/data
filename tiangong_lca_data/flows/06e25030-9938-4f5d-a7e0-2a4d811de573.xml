@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>06e25030-9938-4f5d-a7e0-2a4d811de573</common:UUID>
       <name>
-        <baseName xml:lang="en">2,4-dihydro-4-(4-(4-(4-hydroxyphenyl)-1-piperazinyl)phenyl)-2-(1-methylpropyl-3h-1,2,4-triazol-3-one</baseName>
+        <baseName xml:lang="en">2,4-dihydro-4-(4-(4-(4-hydroxyphenyl)-1-piperazinyl)phenyl)-2-(1-methylpropyl)-3h-1,2,4-triazol-3-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,4-dihydro-4-(4-(4-(4-hydroxyphenyl)-1-piperazinyl)phenyl)-2-(1-methylpropyl)-3h-1,2,4-triazol-3-one;t001330</common:synonyms>
+      <common:synonyms xml:lang="en">2,4-dihydro-4-(4-(4-(4-hydroxyphenyl)-1-piperazinyl)phenyl)-2-(1-methylpropyl)-3h-1,2,4-triazol-3-one;t001330</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

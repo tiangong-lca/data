@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of cis-cyclohexane, 1,4-bis(ethoxymethyl) and trans-cyclohexane, 1,4-bis(ethoxymethyl)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

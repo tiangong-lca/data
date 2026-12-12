@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n,n'-hexane-1,6-diylbis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propanamide]</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n&amp;#039;-hexane-1,6-diylbis[3-(3,5-di-tert-butyl-4-hydroxyphenylpropionamide];1,6-bis(3,5-di-tert-butyl-4-hydroxyhydrocinnamido)hexane;1,6-bis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionamido]hexane;1,6-bis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionylamino]hexane;benzenepropanamide,n,n&amp;#039;-1,6-hexanediylbis[3,5-bis(1,1-dimethylethyl)-4-hydroxy-(9ci);hydrocinnamamide,n,n&amp;#039;-hexamethylenebis[3,5-di-tert-butyl-4-hydroxy-(8ci);luna-nox1098;n,n&amp;#039;-hexamethylenebis(3,5-di-tert-butyl-4-hydroxyhydrocinnamamide);n,n&amp;#039;-hexamethylenebis(3,5-di-tert-butyl-4-hydroxyhydrocinnamide);n,n&amp;#039;-hexamethylenebis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionamide];thanox1098</common:synonyms>
+      <common:synonyms xml:lang="en">n,n'-hexane-1,6-diylbis[3-(3,5-di-tert-butyl-4-hydroxyphenylpropionamide];1,6-bis(3,5-di-tert-butyl-4-hydroxyhydrocinnamido)hexane;1,6-bis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionamido]hexane;1,6-bis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionylamino]hexane;benzenepropanamide,n,n'-1,6-hexanediylbis[3,5-bis(1,1-dimethylethyl)-4-hydroxy-(9ci);hydrocinnamamide,n,n'-hexamethylenebis[3,5-di-tert-butyl-4-hydroxy-(8ci);luna-nox1098;n,n'-hexamethylenebis(3,5-di-tert-butyl-4-hydroxyhydrocinnamamide);n,n'-hexamethylenebis(3,5-di-tert-butyl-4-hydroxyhydrocinnamide);n,n'-hexamethylenebis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionamide];thanox1098</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

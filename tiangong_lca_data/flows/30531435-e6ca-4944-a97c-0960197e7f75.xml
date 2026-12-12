@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-hexyldecan-1-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-hexyldecan-1-ol;chint:gueac16;isofol16;phaseireachkandidat</common:synonyms>
+      <common:synonyms xml:lang="en">2-hexyldecan-1-ol;chint:gueac16;isofol16</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

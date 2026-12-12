@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tall oil, potassium salt</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;talloil,potassiumsalt</common:synonyms>
+      <common:synonyms xml:lang="en">talloil,potassiumsalt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

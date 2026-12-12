@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-methyl-1-(naphthalene-1-yl)methanamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n-methylnaphthalene-1-methylamine;n-methylnaphthalene-1-methylamineothernamesn-methyl-1-naphthyl-methylamine;n-methyl-1-naphthylmethylamine</common:synonyms>
+      <common:synonyms xml:lang="en">n-methylnaphthalene-1-methylamine;n-methylnaphthalene-1-methylamineothernamesn-methyl-1-naphthyl-methylamine;n-methyl-1-naphthylmethylamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">c16-22-(even numbered)-alkyl-1-amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;amines,c16-22-alkyl;amines,c16-22-alkylthissubstanceisidentifiedbysdasubstancename:c16-c22alkylamineandsdareportingnumber:21-029-00.;noram;rofaminr;rofaminrd</common:synonyms>
+      <common:synonyms xml:lang="en">amines,c16-22-alkyl;amines,c16-22-alkylthissubstanceisidentifiedbysdasubstancename:c16-c22alkylamineandsdareportingnumber:21-029-00.;noram;rofaminr;rofaminrd</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

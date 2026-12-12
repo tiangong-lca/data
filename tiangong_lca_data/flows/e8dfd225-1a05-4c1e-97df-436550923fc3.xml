@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dimethyl 2,5-dioxocyclohexane-1,4-dicarboxylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dimethyl2,5-dioxocyclohexane-1,4-dicarboxylate;3,6-dihydro-2,5-dihydroxyterephthalicaciddimethylester;dimethyl-2,5-dioxo-1,4-cyclohexanedicarboxylate;dimethylsuccinosuccinate;dimethylsuccinylsuccinate;dmss</common:synonyms>
+      <common:synonyms xml:lang="en">dimethyl2,5-dioxocyclohexane-1,4-dicarboxylate;3,6-dihydro-2,5-dihydroxyterephthalicaciddimethylester;dimethyl-2,5-dioxo-1,4-cyclohexanedicarboxylate;dimethylsuccinosuccinate;dimethylsuccinylsuccinate;dmss</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

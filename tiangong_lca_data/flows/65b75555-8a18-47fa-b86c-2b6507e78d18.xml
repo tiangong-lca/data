@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">icosan-1-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;icosan-1-ol;alkonat1618c30;alkonat1618c30p;alkonat1618c50;alkonat1618c50p;alkonat1898;alkonat1898p;chint:fac20;nacol20;nafol1822othernames1-eicosanol</common:synonyms>
+      <common:synonyms xml:lang="en">icosan-1-ol;alkonat1618c30;alkonat1618c30p;alkonat1618c50;alkonat1618c50p;alkonat1898;alkonat1898p;chint:fac20;nacol20;nafol1822othernames1-eicosanol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

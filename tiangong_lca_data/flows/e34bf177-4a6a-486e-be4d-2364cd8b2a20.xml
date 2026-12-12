@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">disodium sulfite</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumsulphite;anhydroussodiumsulfite;disodiumsulfite;disodiumsulfite(na2so3);natriumsulfit;siarczynsodu;sodiumsulfite;sodiumsulfite(na2so3);sodiumsulfiteanhydrous;sulfurousacid,disodiumsalt(8ci,9ci)</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumsulphite;anhydroussodiumsulfite;disodiumsulfite;disodiumsulfite(na2so3);natriumsulfit;siarczynsodu;sodiumsulfite;sodiumsulfite(na2so3);sodiumsulfiteanhydrous;sulfurousacid,disodiumsalt(8ci,9ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

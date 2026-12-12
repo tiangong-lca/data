@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">lithium chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;lithiumchloride;chloridelithiumanhydrous</common:synonyms>
+      <common:synonyms xml:lang="en">lithiumchloride;chloridelithiumanhydrous</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

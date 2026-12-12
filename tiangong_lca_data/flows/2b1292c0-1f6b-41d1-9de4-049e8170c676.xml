@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">phosphorous acid, diisodecyl phenyl ester</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;diisodecylphenylphosphite;westonpddp</common:synonyms>
+      <common:synonyms xml:lang="en">diisodecylphenylphosphite;westonpddp</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

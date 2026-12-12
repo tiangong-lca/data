@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">propane-1,2,3-triyl tris(3,5,5-trimethylhexanoate)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;propane-1,2,3-triyl3,5,5-trimethylhexanoate;crodamoltinn;waglinol3/929</common:synonyms>
+      <common:synonyms xml:lang="en">propane-1,2,3-triyl3,5,5-trimethylhexanoate;crodamoltinn;waglinol3/929</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

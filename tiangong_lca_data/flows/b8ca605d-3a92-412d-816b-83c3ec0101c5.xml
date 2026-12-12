@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzoic acid, 5-[2-chloro-4-(trifluoromethyl)phenoxy]-2-nitro-, carboxymethyl ester</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzoicacid,5-[2-chloro-4-(trifluoromethyl)phenoxy]-2-nitro-,carboxymethylesterothernamesfluoroglycofen</common:synonyms>
+      <common:synonyms xml:lang="en">benzoicacid,5-[2-chloro-4-(trifluoromethyl)phenoxy]-2-nitro-,carboxymethylesterothernamesfluoroglycofen</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

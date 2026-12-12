@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium dihydrogen phosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumdihydrogenorthophosphate;abs-p69;agentfg10;fmc;fosforanjednosodubezwodny;fosforanjednosodudwuwodny;hemc;hpmc;kalipol;magplonpk11-24;mono;monosodiumphosphate32%;mononatriumphosphat;monosodiumphosphate;monosodiumphosphateanhydrous;monosodiumphosphatecrystalline;monosodiumphosphatedihydrate;msp;prayphosmspfggr;prayphosmsptg;prayphosmsp2tg;sodiumdi-hydrogenorthophosphate32%;sodiumdihydrogenphosphate</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumdihydrogenorthophosphate;abs-p69;agentfg10;fmc;fosforanjednosodubezwodny;fosforanjednosodudwuwodny;hemc;hpmc;kalipol;magplonpk11-24;mono;monosodiumphosphate32%;mononatriumphosphat;monosodiumphosphate;monosodiumphosphateanhydrous;monosodiumphosphatecrystalline;monosodiumphosphatedihydrate;msp;prayphosmspfggr;prayphosmsptg;prayphosmsp2tg;sodiumdi-hydrogenorthophosphate32%;sodiumdihydrogenphosphate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

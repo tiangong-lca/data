@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-chloro-4-(trichloromethyl)benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;p-chlorobenzotrichloride;î±,î±,î±,4-tetrachlorotoluene;4-chlorobenzotrichloride;p-chlorbenzotrichlorid;pcbtc</common:synonyms>
+      <common:synonyms xml:lang="en">p-chlorobenzotrichloride;î±,î±,î±,4-tetrachlorotoluene;4-chlorobenzotrichloride;p-chlorbenzotrichlorid;pcbtc</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

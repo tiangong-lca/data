@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-chloroacetamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-chloracetamide;2-chloroacetamide;.alpha.-chloroacetamide;acetamide,2-chloro-;chloracetamid;chloracetamide;chloroacetamide;chloroacetamide(mcam);chloroacetamidefl(mcam-fl);km101;mergalaf(r);microcide</common:synonyms>
+      <common:synonyms xml:lang="en">2-chloracetamide;2-chloroacetamide;.alpha.-chloroacetamide;acetamide,2-chloro-;chloracetamid;chloracetamide;chloroacetamide;chloroacetamide(mcam);chloroacetamidefl(mcam-fl);km101;mergalaf(r);microcide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

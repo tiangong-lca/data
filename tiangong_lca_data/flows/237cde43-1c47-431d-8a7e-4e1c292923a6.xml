@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 4,4-dimethyl-2,5-dioxoimidazolidin-1-ide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;equinox-stabilizer15;notyetdetermined</common:synonyms>
+      <common:synonyms xml:lang="en">equinox-stabilizer15;notyetdetermined</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

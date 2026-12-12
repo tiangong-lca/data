@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c18 unsatd.</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c18-unsatd.;palmac850;palmac950;radiacid0214;radiacid0219;radiacid0255;radiacid0257;radiacid0260;radiacid0261;radiacid0266;radiacid0267</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c18-unsatd.;palmac850;palmac950;radiacid0214;radiacid0219;radiacid0255;radiacid0257;radiacid0260;radiacid0261;radiacid0266;radiacid0267</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

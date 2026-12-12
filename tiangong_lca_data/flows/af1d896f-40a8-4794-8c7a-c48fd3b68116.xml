@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium thiocyanate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumthiocyanate;natriumrhodanid;natriumthiocyanat;reostinla;sodiumsulfocyanate;sodiumsulfocyanide;sodiumthiocyanide;thiocyanicacid,sodiumsalt</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumthiocyanate;natriumrhodanid;natriumthiocyanat;reostinla;sodiumsulfocyanate;sodiumsulfocyanide;sodiumthiocyanide;thiocyanicacid,sodiumsalt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

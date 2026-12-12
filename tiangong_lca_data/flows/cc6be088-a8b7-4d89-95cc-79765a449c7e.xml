@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>cc6be088-a8b7-4d89-95cc-79765a449c7e</common:UUID>
       <name>
-        <baseName xml:lang="en">fatty acids, c14-18 ( even numbered), c14-18 (even numbered) -alkyl esters</baseName>
+        <baseName xml:lang="en">fatty acids, c14-18 (even numbered), c14-18 (even numbered)-alkyl esters</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c14-18,c14-18-alkylesters;crodamolss</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c14-18,c14-18-alkylesters;crodamolss</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trichloro(octyl)stannane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;trichlorooctylstannane;mono-n-octyl-zinn-trichlorid[german];mono-n-octyltintrichloride;motc;motcl;n-octyltintrichloride;n-octyltrichlorostannane;octyltintrichloride;octyltrichlorostannane;octyltrichlorotin;stannane,octyltrichloro-;stannane,trichlorooctyl;tin,octyl-,trichloride;trichloro-n-octylstannane</common:synonyms>
+      <common:synonyms xml:lang="en">trichlorooctylstannane;mono-n-octyl-zinn-trichlorid[german];mono-n-octyltintrichloride;motc;motcl;n-octyltintrichloride;n-octyltrichlorostannane;octyltintrichloride;octyltrichlorostannane;octyltrichlorotin;stannane,octyltrichloro-;stannane,trichlorooctyl;tin,octyl-,trichloride;trichloro-n-octylstannane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

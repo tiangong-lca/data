@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tall oil, compd. with diethanolamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;talloil,compd.withdiethanolamine</common:synonyms>
+      <common:synonyms xml:lang="en">talloil,compd.withdiethanolamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

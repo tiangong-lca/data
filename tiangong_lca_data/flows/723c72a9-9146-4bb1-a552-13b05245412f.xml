@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">aluminium phosphide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;aluminiumphosphide;aluminiumphosphidereleasingphosphine</common:synonyms>
+      <common:synonyms xml:lang="en">aluminiumphosphide;aluminiumphosphidereleasingphosphine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

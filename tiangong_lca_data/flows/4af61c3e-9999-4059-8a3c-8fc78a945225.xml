@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2,4(or 2,4,4)-trimethylhexane-1,6-diisocyanate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;reactionmassof2,2,4-trimethylhexa-1,6-diyldiisocyanateand2,4,4-trimethylhexa-1,6-diyldiisocyanate;vestanattmdi</common:synonyms>
+      <common:synonyms xml:lang="en">reactionmassof2,2,4-trimethylhexa-1,6-diyldiisocyanateand2,4,4-trimethylhexa-1,6-diyldiisocyanate;vestanattmdi</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

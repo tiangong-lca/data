@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">8-ethylidene-tetracyclo[4.4.0.1(2,5).1(7,10)]dodeca-3-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;zn-1</common:synonyms>
+      <common:synonyms xml:lang="en">zn-1</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

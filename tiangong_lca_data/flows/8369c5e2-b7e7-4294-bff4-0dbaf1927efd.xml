@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">amisulbrom (iso); 3-(3-bromo-6-fluoro-2-methylindol-1-ylsulfonyl)-n,n-dimethyl-1h-1,2,4-triazole-1-sulfonamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

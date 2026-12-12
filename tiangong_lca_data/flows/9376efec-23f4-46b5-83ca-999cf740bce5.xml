@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">petroleum, mono-c16-24 linear saturated alkaryl derivatised benzenesulfonic acids</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;benzenesulfonicacid,c16-24-alkylderivs.</common:synonyms>
+      <common:synonyms xml:lang="en">benzenesulfonicacid,c16-24-alkylderivs.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

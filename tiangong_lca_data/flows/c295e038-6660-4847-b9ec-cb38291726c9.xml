@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium metaphosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiummetaphosphate;agentt202;natriumhexametaphosphat</common:synonyms>
+      <common:synonyms xml:lang="en">sodiummetaphosphate;agentt202;natriumhexametaphosphat</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

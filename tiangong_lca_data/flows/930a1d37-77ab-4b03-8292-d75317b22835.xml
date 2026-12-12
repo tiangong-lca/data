@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">5-isopropenyl-2-methylcyclohex-2-en-1-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(5r)-2-methyl-5-(prop-1-en-2-yl)cyclohex-2-en-1-one;l-carvone;l-p-mentha-1(6),8-dien-2-one</common:synonyms>
+      <common:synonyms xml:lang="en">(5r)-2-methyl-5-(prop-1-en-2-yl)cyclohex-2-en-1-one;l-carvone;l-p-mentha-1(6),8-dien-2-one</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

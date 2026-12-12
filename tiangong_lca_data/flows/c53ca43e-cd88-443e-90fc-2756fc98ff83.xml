@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">non-4-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alkenes,c8-10,c9-rich</common:synonyms>
+      <common:synonyms xml:lang="en">alkenes,c8-10,c9-rich</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

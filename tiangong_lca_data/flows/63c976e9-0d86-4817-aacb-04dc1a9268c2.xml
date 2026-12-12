@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl 2-hydroxybenzoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methylsalicylate;2-hydroxybenzoatedemethyle;2-hydroxybenzoicacidmethylester;benzoicacid,2-hydroxy-,methylester;hydroxy-2benzoatedemethyle;methyl2-hydroxybenzoate;salicylatedemethyle;salicylicacid,methylester;wintergreenoil</common:synonyms>
+      <common:synonyms xml:lang="en">methylsalicylate;2-hydroxybenzoatedemethyle;2-hydroxybenzoicacidmethylester;benzoicacid,2-hydroxy-,methylester;hydroxy-2benzoatedemethyle;methyl2-hydroxybenzoate;salicylatedemethyle;salicylicacid,methylester;wintergreenoil</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

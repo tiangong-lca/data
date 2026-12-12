@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">telluroxocadmium</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;cadmiumtelluride</common:synonyms>
+      <common:synonyms xml:lang="en">cadmiumtelluride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

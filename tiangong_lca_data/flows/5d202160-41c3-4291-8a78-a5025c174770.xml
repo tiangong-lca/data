@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,4-dihydroxybenzophenone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;v183958</common:synonyms>
+      <common:synonyms xml:lang="en">v183958</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

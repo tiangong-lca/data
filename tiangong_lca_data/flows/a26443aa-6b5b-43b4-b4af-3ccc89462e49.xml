@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cis-cyclooctene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(z)-cyclooctene</common:synonyms>
+      <common:synonyms xml:lang="en">(z)-cyclooctene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

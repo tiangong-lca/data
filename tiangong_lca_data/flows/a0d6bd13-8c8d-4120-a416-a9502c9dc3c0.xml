@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">difluoroacetic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;difluoroaceticacid</common:synonyms>
+      <common:synonyms xml:lang="en">difluoroaceticacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

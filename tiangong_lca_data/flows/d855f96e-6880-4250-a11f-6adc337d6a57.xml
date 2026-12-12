@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dichloro(methyl)(3,3,3-trifluoropropyl)silane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;dichloromethyl(3,3,3-trifluoropropyl)silane;dowcorning(r)1-2212int(f3prmesicl2);dowcorning(r)1-6384chlorosilane</common:synonyms>
+      <common:synonyms xml:lang="en">dichloromethyl(3,3,3-trifluoropropyl)silane;dowcorning(r)1-2212int(f3prmesicl2);dowcorning(r)1-6384chlorosilane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

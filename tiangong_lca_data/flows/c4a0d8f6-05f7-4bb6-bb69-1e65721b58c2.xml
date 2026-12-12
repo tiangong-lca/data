@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">propanenitrile, 3-[[4-[2-(4-nitrophenyl)diazenyl]phenyl](phenylmethyl)amino]-</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;t-9601;t-9601disperseorange</common:synonyms>
+      <common:synonyms xml:lang="en">t-9601;t-9601disperseorange</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

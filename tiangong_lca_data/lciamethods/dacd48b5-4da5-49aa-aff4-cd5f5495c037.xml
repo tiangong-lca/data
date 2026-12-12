@@ -695,7 +695,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="67fdbd0c-8dba-43bc-9ac1-d9f18e304f64" type="flow data set" uri="../flows/67fdbd0c-8dba-43bc-9ac1-d9f18e304f64.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -2155,7 +2155,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="e8e5fe84-82fa-46ef-b270-26fcc67804bc" type="flow data set" uri="../flows/e8e5fe84-82fa-46ef-b270-26fcc67804bc.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -7175,7 +7175,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="74746716-3c77-469a-9163-c34534b376ce" type="flow data set" uri="../flows/74746716-3c77-469a-9163-c34534b376ce.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -7445,7 +7445,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="02dbca7a-f01d-46fe-a8d1-fa49605d093a" type="flow data set" uri="../flows/02dbca7a-f01d-46fe-a8d1-fa49605d093a.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -9125,7 +9125,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="d266c101-a898-417d-83c6-f10fc8b3aa55" type="flow data set" uri="../flows/d266c101-a898-417d-83c6-f10fc8b3aa55.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -9445,7 +9445,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="af07410f-bc46-4f90-8346-9e3027825b6b" type="flow data set" uri="../flows/af07410f-bc46-4f90-8346-9e3027825b6b.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -10465,7 +10465,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="a50d43cd-4022-42ad-9aee-c92187340b79" type="flow data set" uri="../flows/a50d43cd-4022-42ad-9aee-c92187340b79.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -11005,7 +11005,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="5851f768-5013-444e-8da7-588c89247409" type="flow data set" uri="../flows/5851f768-5013-444e-8da7-588c89247409.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -11445,7 +11445,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="dedc39a1-391c-4a94-bd5c-b82ccd1f4a1b" type="flow data set" uri="../flows/dedc39a1-391c-4a94-bd5c-b82ccd1f4a1b.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -12645,7 +12645,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="bc303ac0-f71d-4377-81a4-19f6e28581e6" type="flow data set" uri="../flows/bc303ac0-f71d-4377-81a4-19f6e28581e6.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -14245,7 +14245,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="394a2eff-4a24-4700-9cd0-52a413a5e7f2" type="flow data set" uri="../flows/394a2eff-4a24-4700-9cd0-52a413a5e7f2.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -15205,7 +15205,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="75e127ef-2a34-4dfa-a477-4740473975a5" type="flow data set" uri="../flows/75e127ef-2a34-4dfa-a477-4740473975a5.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to fresh water)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to fresh water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -15755,7 +15755,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="ee8167ef-0561-4c00-b42f-3af2263e37f5" type="flow data set" uri="../flows/ee8167ef-0561-4c00-b42f-3af2263e37f5.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -16015,7 +16015,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="03186ede-11fd-4336-84f2-9073a08c6431" type="flow data set" uri="../flows/03186ede-11fd-4336-84f2-9073a08c6431.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -16035,7 +16035,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="75a52487-e7e6-44f2-b217-ab48e4664a63" type="flow data set" uri="../flows/75a52487-e7e6-44f2-b217-ab48e4664a63.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -18165,7 +18165,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8c424826-fc0c-49ac-a350-2adcc783365a" type="flow data set" uri="../flows/8c424826-fc0c-49ac-a350-2adcc783365a.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -18415,7 +18415,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="4ce284b7-21df-4e10-983c-11e7e098400d" type="flow data set" uri="../flows/4ce284b7-21df-4e10-983c-11e7e098400d.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -19485,7 +19485,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="b37db7d6-740d-4361-8c5e-b9ad539596c2" type="flow data set" uri="../flows/b37db7d6-740d-4361-8c5e-b9ad539596c2.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -21585,7 +21585,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="aa018216-f855-4504-970c-7abed2e7c0a1" type="flow data set" uri="../flows/aa018216-f855-4504-970c-7abed2e7c0a1.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -27435,7 +27435,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="380713d4-fdb2-4227-bf24-8e310be3ae70" type="flow data set" uri="../flows/380713d4-fdb2-4227-bf24-8e310be3ae70.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -28795,7 +28795,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7ea660db-9563-4813-9072-655426db64ea" type="flow data set" uri="../flows/7ea660db-9563-4813-9072-655426db64ea.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to sea water)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to sea water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -29225,7 +29225,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="d2debc07-2e33-4e21-bfd4-2d7688db1ef9" type="flow data set" uri="../flows/d2debc07-2e33-4e21-bfd4-2d7688db1ef9.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -30245,7 +30245,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="997c1822-fd2e-4fc0-b7dc-063aee4dc2de" type="flow data set" uri="../flows/997c1822-fd2e-4fc0-b7dc-063aee4dc2de.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -33415,7 +33415,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="be0d487f-427a-4f9a-90d9-512a8183b7cb" type="flow data set" uri="../flows/be0d487f-427a-4f9a-90d9-512a8183b7cb.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to fresh water)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to fresh water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -35995,7 +35995,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="d62c9910-081e-4eeb-ad25-49634405d987" type="flow data set" uri="../flows/d62c9910-081e-4eeb-ad25-49634405d987.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -40035,7 +40035,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="810934df-e39e-4963-873a-1238bbad72fc" type="flow data set" uri="../flows/810934df-e39e-4963-873a-1238bbad72fc.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -42645,7 +42645,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="64e61c00-91d3-4b5b-8fe5-6d3aeba0b818" type="flow data set" uri="../flows/64e61c00-91d3-4b5b-8fe5-6d3aeba0b818.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -44085,7 +44085,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="47c5fae1-a339-41b2-b391-b0df5c13dcce" type="flow data set" uri="../flows/47c5fae1-a339-41b2-b391-b0df5c13dcce.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -44395,7 +44395,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="fd9c6f50-4eae-4c8a-9066-bbf4c71c892c" type="flow data set" uri="../flows/fd9c6f50-4eae-4c8a-9066-bbf4c71c892c.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -45945,7 +45945,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="d16d0346-82fa-4189-9f8b-d966aad3ab52" type="flow data set" uri="../flows/d16d0346-82fa-4189-9f8b-d966aad3ab52.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -46035,7 +46035,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="0d384793-c32e-4adf-89e4-f407485483b3" type="flow data set" uri="../flows/0d384793-c32e-4adf-89e4-f407485483b3.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -50815,7 +50815,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="19763130-69a8-4b74-8597-bfde6ed45ab3" type="flow data set" uri="../flows/19763130-69a8-4b74-8597-bfde6ed45ab3.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -51185,7 +51185,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="b12fb4aa-949c-4176-87e2-231d60212ead" type="flow data set" uri="../flows/b12fb4aa-949c-4176-87e2-231d60212ead.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -53635,7 +53635,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="64f31748-86ec-4c57-aff5-dcf869c2bea6" type="flow data set" uri="../flows/64f31748-86ec-4c57-aff5-dcf869c2bea6.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -53975,7 +53975,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="3b3462a5-9bc8-408d-a3b4-9db806622ade" type="flow data set" uri="../flows/3b3462a5-9bc8-408d-a3b4-9db806622ade.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to sea water)</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to sea water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -55685,7 +55685,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="19986998-5a2a-428d-a2df-266561dfc90a" type="flow data set" uri="../flows/19986998-5a2a-428d-a2df-266561dfc90a.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n (Mass, kg, Emissions to fresh water)</common:shortDescription>
+<common:shortDescription xml:lang="en">2-ethylhexanoic acid, molybdenum salt (Mass, kg, Emissions to fresh water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -56715,7 +56715,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="c6ca498e-d9de-40b6-a407-a6ebb3aa0a20" type="flow data set" uri="../flows/c6ca498e-d9de-40b6-a407-a6ebb3aa0a20.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -60565,7 +60565,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="552a2f0f-6ed2-4142-b630-4409d1d2e32b" type="flow data set" uri="../flows/552a2f0f-6ed2-4142-b630-4409d1d2e32b.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">/ncobalt(2+) sulfide (Mass, kg, Emissions to sea water)</common:shortDescription>
+<common:shortDescription xml:lang="en">cobalt(2+) sulfide (Mass, kg, Emissions to sea water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -60985,7 +60985,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="68a99ee0-79a3-4779-a673-75f0171262c0" type="flow data set" uri="../flows/68a99ee0-79a3-4779-a673-75f0171262c0.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate/n (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">lithium tetrahydridoaluminate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">molybdenum trioxide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;molybdenumtrioxide;acn*;actisorbg1;c49;famax*;g-78a;hdmax-series;olemax(806/807);pmo;poc;pos;pos-u;puremolybdicoxide;pureoxide;puresublimedmolybdicoxide-undensified(pos-u);pusublimedpuremolybdicoxide-undensified(pos-u);seesection3.4fortradenameonthemixturescontainingthesubstance;shiftmax820;styromax-series;sublimedpuremolybdicoxide;thesubstanceonlyplacedonthemarketasapartofthechemicalmatrixofaninorganiccatalyst(i.e.regardedasapreparationaccordingtoguidanceonsubstanceidentification).thereforetradenameforthesubstancedoesnotexist.</common:synonyms>
+      <common:synonyms xml:lang="en">molybdenumtrioxide;acn*;actisorbg1;c49;famax*;g-78a;hdmax-series;olemax(806/807);pmo;poc;pos;pos-u;puremolybdicoxide;pureoxide;puresublimedmolybdicoxide-undensified(pos-u);pusublimedpuremolybdicoxide-undensified(pos-u);shiftmax820;styromax-series;sublimedpuremolybdicoxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

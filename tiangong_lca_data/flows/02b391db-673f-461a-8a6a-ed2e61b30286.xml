@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzenesulfonic acid, mono-c10-13-alkyl derivs., compds. with ethanolamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzenesulfonicacid,mono-c10-13-alkylderivs.,compds.withethanolamine;meadodecylbenzenesulfonate</common:synonyms>
+      <common:synonyms xml:lang="en">benzenesulfonicacid,mono-c10-13-alkylderivs.,compds.withethanolamine;meadodecylbenzenesulfonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

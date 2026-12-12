@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl 5-(dimethylamino)-2-methyl-5-oxopentanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;rhodiasolvpolarclean</common:synonyms>
+      <common:synonyms xml:lang="en">rhodiasolvpolarclean</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

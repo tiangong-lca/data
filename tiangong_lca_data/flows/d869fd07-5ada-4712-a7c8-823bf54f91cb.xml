@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alkanes, c14-17, chloro</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alkanes,c14-17,chloro;alkanes,c14-17,chloro(mccp,mediumchainedchlorinatedparaffins);chlorinatedparaffins,c14-17;cereclor;chlorinatedparaffin;chlorinatedparaffinliquid;chlorinatedparaffin,gradexp-470(liquid);chlorinatedparaffin,gradeð¥ð -52(liquid);chlorinatedparaffinscp-470;chlorinatedparaffinscp-52;chloroparaffin;chloroparaffinsliquid;chlorparafin;essechlor;hordaflex;hordalub</common:synonyms>
+      <common:synonyms xml:lang="en">alkanes,c14-17,chloro;alkanes,c14-17,chloro(mccp,mediumchainedchlorinatedparaffins);chlorinatedparaffins,c14-17;cereclor;chlorinatedparaffin;chlorinatedparaffinliquid;chlorinatedparaffin,gradexp-470(liquid);chlorinatedparaffin,gradeð¥ð -52(liquid);chlorinatedparaffinscp-470;chlorinatedparaffinscp-52;chloroparaffin;chloroparaffinsliquid;chlorparafin;essechlor;hordaflex;hordalub</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

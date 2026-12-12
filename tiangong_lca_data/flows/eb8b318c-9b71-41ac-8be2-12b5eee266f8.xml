@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>eb8b318c-9b71-41ac-8be2-12b5eee266f8</common:UUID>
       <name>
-        <baseName xml:lang="en">reaction products of hexane-1,6-diol with 2-(chloromethyl)oxirane (1:2)/n</baseName>
+        <baseName xml:lang="en">reaction products of hexane-1,6-diol with 2-(chloromethyl)oxirane (1:2)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,6-hexanediol,reactionproductswithepichlorohydrin;aralditeâ®dy-h/ch;aralditeâ®gy764ch;d.e.r.734epoxydiluent;epiloxp13-20;epotecrd107;grilonitrv1812;hexanedioldiglycidyletherothernames1,6-hexanediol,reactionproductswithchloromethyloxirane</common:synonyms>
+      <common:synonyms xml:lang="en">1,6-hexanediol,reactionproductswithepichlorohydrin;aralditeâ®dy-h/ch;aralditeâ®gy764ch;d.e.r.734epoxydiluent;epiloxp13-20;epotecrd107;grilonitrv1812;hexanedioldiglycidyletherothernames1,6-hexanediol,reactionproductswithchloromethyloxirane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

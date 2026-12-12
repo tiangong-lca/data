@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>f7b8408c-1195-4b02-9afd-4471f2eb4e73</common:UUID>
       <name>
-        <baseName xml:lang="en">reaction products of 1-decene,  hydrogenated</baseName>
+        <baseName xml:lang="en">reaction products of 1-decene, hydrogenated</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1-decene,tetramer,mixedwith1-decenetrimer,hydrogenated;spectrasyn3-6othernamespoly-alpha-olefin</common:synonyms>
+      <common:synonyms xml:lang="en">1-decene,tetramer,mixedwith1-decenetrimer,hydrogenated;spectrasyn3-6othernamespoly-alpha-olefin</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

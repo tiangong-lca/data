@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2'-[(phosphonomethyl)imino]diacetic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n-(carboxymethyl)-n-(phosphonomethyl)glycine;phosphonomethyliminodieddikesyre;pmie</common:synonyms>
+      <common:synonyms xml:lang="en">n-(carboxymethyl)-n-(phosphonomethyl)glycine;phosphonomethyliminodieddikesyre;pmie</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

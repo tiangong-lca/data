@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-(but-2-enyl)-2-methyl-4-oxocyclopent-2-enyl2,2-dimethyl-3-(3-methoxy-2-methyl-3-oxoprop-1-enyl)cyclopropanecarboxylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n,n-dimethylpropan-2-amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n-dimethylisopropylamine</common:synonyms>
+      <common:synonyms xml:lang="en">n,n-dimethylisopropylamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

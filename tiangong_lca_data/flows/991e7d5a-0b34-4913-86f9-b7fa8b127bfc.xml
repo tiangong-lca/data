@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">naphtha (petroleum), arom</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;lowboilingpointnaphtha-unspecified;naphtha(petroleum),arom;naphtha(petroleum),arom.-contg.</common:synonyms>
+      <common:synonyms xml:lang="en">lowboilingpointnaphtha-unspecified;naphtha(petroleum),arom;naphtha(petroleum),arom.-contg.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

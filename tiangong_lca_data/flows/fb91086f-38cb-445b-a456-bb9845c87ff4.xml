@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">[phosphato(3-)-kappa~3~o,o',o'']aluminum</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;aluminiumorthophosphate;phosphinalpz04</common:synonyms>
+      <common:synonyms xml:lang="en">aluminiumorthophosphate;phosphinalpz04</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

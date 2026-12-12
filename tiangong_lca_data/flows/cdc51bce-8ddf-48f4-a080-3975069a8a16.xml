@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">potassium sodium tartarate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;potassiumsodiumtartrate;butanedioicacid,2,3-dihydroxy-,[r-(r*,r*)]-,monopotassiummonosodiumsalt;rochellsalt;rochellesalt;seignettesalt</common:synonyms>
+      <common:synonyms xml:lang="en">potassiumsodiumtartrate;butanedioicacid,2,3-dihydroxy-,[r-(r*,r*)]-,monopotassiummonosodiumsalt;rochellsalt;rochellesalt;seignettesalt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

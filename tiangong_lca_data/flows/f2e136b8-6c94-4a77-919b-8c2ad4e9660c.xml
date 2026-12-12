@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-(methylamino)ethanol - oxosulfane oxide (1:1)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-(methylamino)ethanol,compoundwithsulphurdioxide;2-methylaminoethanol-sulfurdioxidecompd.;ethanol,2-(methylamino)-,compd.withsulfurdioxide(8ci,9ci);sulfurdioxide,compd.with2-(methylamino)ethanol(8ci,9ci)</common:synonyms>
+      <common:synonyms xml:lang="en">2-(methylamino)ethanol,compoundwithsulphurdioxide;2-methylaminoethanol-sulfurdioxidecompd.;ethanol,2-(methylamino)-,compd.withsulfurdioxide(8ci,9ci);sulfurdioxide,compd.with2-(methylamino)ethanol(8ci,9ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

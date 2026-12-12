@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">glycerol, propoxylated, esters with acrylic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glycerol,propoxylated,esterswithacrylicacid;glycerol,propoxylated,esterswithacrylicacid1-6.5molespropoxylated;agisyn2837;chemspec:3,8-po;chint:acrylic(glycerol+3,8po)trie;etermer2384;etermer2384tf;etermer2387;etermer2387-tf;laromergpta;miramerm320;phaseireachkandidat;qualicuregm63x00(gpta)</common:synonyms>
+      <common:synonyms xml:lang="en">glycerol,propoxylated,esterswithacrylicacid;glycerol,propoxylated,esterswithacrylicacid1-6.5molespropoxylated;agisyn2837;chemspec:3,8-po;chint:acrylic(glycerol+3,8po)trie;etermer2384;etermer2384tf;etermer2387;etermer2387-tf;laromergpta;miramerm320;qualicuregm63x00(gpta)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

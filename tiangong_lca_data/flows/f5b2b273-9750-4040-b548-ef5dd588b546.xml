@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>f5b2b273-9750-4040-b548-ef5dd588b546</common:UUID>
       <name>
-        <baseName xml:lang="en">a complex combination of tall oil rosin and fatty acids derived from acidulation of crude tall oil soap and including that which is further refined.  contains at least 10% rosin.</baseName>
+        <baseName xml:lang="en">a complex combination of tall oil rosin and fatty acids derived from acidulation of crude tall oil soap and including that which is further refined. contains at least 10% rosin.</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

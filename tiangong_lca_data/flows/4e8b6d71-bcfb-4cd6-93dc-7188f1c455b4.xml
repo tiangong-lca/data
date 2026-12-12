@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-amino-2-ethyl-1,3-propanediol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-amino-2-ethylpropanediol;aepd(tm)2-amino-2-ethyl-1,3-propanediol;aepd(tm)852-amino-2-ethyl-1,3-propanediol;aepd(tm)vox1000neutralizingamine</common:synonyms>
+      <common:synonyms xml:lang="en">2-amino-2-ethylpropanediol;aepd(tm)2-amino-2-ethyl-1,3-propanediol;aepd(tm)852-amino-2-ethyl-1,3-propanediol;aepd(tm)vox1000neutralizingamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

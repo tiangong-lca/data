@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">glycerides, c16-18</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glycerides,c16-18;glycerides,c16-18thissubstanceisidentifiedbysdasubstancename:c16-c18trialkylglycerideandsdareportingnumber:19-001-00.;oils,palm,stearins,hydrogenated;palmwaxe;softisan154</common:synonyms>
+      <common:synonyms xml:lang="en">glycerides,c16-18;glycerides,c16-18thissubstanceisidentifiedbysdasubstancename:c16-c18trialkylglycerideandsdareportingnumber:19-001-00.;oils,palm,stearins,hydrogenated;palmwaxe;softisan154</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

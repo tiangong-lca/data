@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzene, ethylenated residues</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;benzene,ethylenated,residues;benzene,ethylenated,residuesthecomplexresiduumfromthedistillationofethylbenzene.itconsistsprimarilyofpolyethylbenzenesandethyldiphenylethaneswithvarioussmallamountsofdiethylbenzenesandbutylbenzenes.;koregradeb</common:synonyms>
+      <common:synonyms xml:lang="en">benzene,ethylenated,residues;benzene,ethylenated,residuesthecomplexresiduumfromthedistillationofethylbenzene.itconsistsprimarilyofpolyethylbenzenesandethyldiphenylethaneswithvarioussmallamountsofdiethylbenzenesandbutylbenzenes.;koregradeb</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

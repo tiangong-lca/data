@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methyl-p-phenylenediamine sulphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-hydroxypropanoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(r)-lacticacid;2-hydroxy-propionicacid</common:synonyms>
+      <common:synonyms xml:lang="en">(r)-lacticacid;2-hydroxy-propionicacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

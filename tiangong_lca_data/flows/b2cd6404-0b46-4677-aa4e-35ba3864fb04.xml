@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">chlorfenethol</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,1-bis(4-chlorophenyl)ethanol;chlorfenethol;chlorfenethol(iso);1,1-bis(4-chlorophenyl)ethan-1-ol;4,4&amp;#039;-dichloro-alpha-methylbenzhydrol;1,1-Bis(4-chlorophenyl)ethanol;BCPE;DCPC;DCPE;Dimit;Micasin;Mikazene;Qikron;Quickron</common:synonyms>
+      <common:synonyms xml:lang="en">1,1-bis(4-chlorophenyl)ethanol;chlorfenethol;chlorfenethol(iso);1,1-bis(4-chlorophenyl)ethan-1-ol;4,4'-dichloro-alpha-methylbenzhydrol;1,1-Bis(4-chlorophenyl)ethanol;BCPE;DCPC;DCPE;Dimit;Micasin;Mikazene;Qikron;Quickron</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

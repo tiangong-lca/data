@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cyclohexane-1,4-dicarboxylic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyclohexane-1,4-dicarboxylicacid;1,4-chda;chda</common:synonyms>
+      <common:synonyms xml:lang="en">cyclohexane-1,4-dicarboxylicacid;1,4-chda;chda</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

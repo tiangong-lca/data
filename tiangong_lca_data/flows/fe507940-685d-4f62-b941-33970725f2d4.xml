@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cimetidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cimetidine</common:synonyms>
+      <common:synonyms xml:lang="en">cimetidine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

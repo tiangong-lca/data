@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cyclopentanamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyclopentylamine;aminocyclopentane;cyclopentanamine(9ci);cyclopentylamine(6ci,7ci,8ci)</common:synonyms>
+      <common:synonyms xml:lang="en">cyclopentylamine;aminocyclopentane;cyclopentanamine(9ci);cyclopentylamine(6ci,7ci,8ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

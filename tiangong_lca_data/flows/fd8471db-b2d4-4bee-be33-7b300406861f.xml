@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-(difluoromethyl)-1-methyl-n-[11-(propan-2-yl)tricyclo[6.2.1.0²,⁷]undeca-2(7),3,5-trien-3-yl]-1h-pyrazole-4-carboxamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

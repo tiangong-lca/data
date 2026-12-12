@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">isocyanatobenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phenylisocyanate;benzene,isocyanato-;isocyanatobenzene;isocyanicacid,phenylester;isocyansaeurephenylester;phenylcarbonimide;phenylcarbimide;phenylisocyanat</common:synonyms>
+      <common:synonyms xml:lang="en">phenylisocyanate;benzene,isocyanato-;isocyanatobenzene;isocyanicacid,phenylester;isocyansaeurephenylester;phenylcarbonimide;phenylcarbimide;phenylisocyanat</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

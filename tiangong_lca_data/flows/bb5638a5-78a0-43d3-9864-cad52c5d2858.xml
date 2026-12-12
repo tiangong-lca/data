@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>bb5638a5-78a0-43d3-9864-cad52c5d2858</common:UUID>
       <name>
-        <baseName xml:lang="en">2,2'-(c12-18 evennumbered alkyl imino) diethanol/n/n/n</baseName>
+        <baseName xml:lang="en">2,2'-(c12-18 evennumbered alkyl imino) diethanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethanol,2,2&amp;#039;-iminobis-,n-c12-18-alkylderivs.;armostat400-xn,400-xp,400-xs;noramox</common:synonyms>
+      <common:synonyms xml:lang="en">ethanol,2,2'-iminobis-,n-c12-18-alkylderivs.;armostat400-xn,400-xp,400-xs;noramox</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

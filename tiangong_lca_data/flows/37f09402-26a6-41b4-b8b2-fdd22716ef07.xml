@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzene, c10-c13 alkyl derivs.</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzene,c10-13-alkylderivs.;c11h;c11l;faralab;hyblene;lab;linearalkylbenzene;petrelab;sasolab;sirene;wibarcan</common:synonyms>
+      <common:synonyms xml:lang="en">benzene,c10-13-alkylderivs.;c11h;c11l;faralab;hyblene;lab;linearalkylbenzene;petrelab;sasolab;sirene;wibarcan</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

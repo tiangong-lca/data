@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, lanolin, esters with pentaerythritol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,lanolin,esterswithpentaerythritol;pentalan1</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,lanolin,esterswithpentaerythritol;pentalan1</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

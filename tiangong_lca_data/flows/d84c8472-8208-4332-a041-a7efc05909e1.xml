@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hex-3-en-1-yl salicylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(z)-3-hexenylsalicylate</common:synonyms>
+      <common:synonyms xml:lang="en">(z)-3-hexenylsalicylate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

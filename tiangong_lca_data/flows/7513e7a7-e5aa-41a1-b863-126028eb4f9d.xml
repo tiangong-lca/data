@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>7513e7a7-e5aa-41a1-b863-126028eb4f9d</common:UUID>
       <name>
-        <baseName xml:lang="en">tricarbonyl(methyl-η5- cyclopentadienyl)manganese</baseName>
+        <baseName xml:lang="en">tricarbonyl(methyl-η5-cyclopentadienyl)manganese</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;tricarbonyl(methylcyclopentadienyl)manganese</common:synonyms>
+      <common:synonyms xml:lang="en">tricarbonyl(methylcyclopentadienyl)manganese</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

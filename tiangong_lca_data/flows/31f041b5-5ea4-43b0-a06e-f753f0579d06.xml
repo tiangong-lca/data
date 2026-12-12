@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>31f041b5-5ea4-43b0-a06e-f753f0579d06</common:UUID>
       <name>
-        <baseName xml:lang="en">naphthenic acids, consisting of an acidic (naphthenic) fraction (70-95%) composed mainly of c8-c20 and 0-3 rings and a non-acidic (petroleum) fraction (5-30%), composed mainly of c12-c22, &lt;10% aromatics, with a boiling range of  approximately 160-350°c.</baseName>
+        <baseName xml:lang="en">naphthenic acids, consisting of an acidic (naphthenic) fraction (70-95%) composed mainly of c8-c20 and 0-3 rings and a non-acidic (petroleum) fraction (5-30%), composed mainly of c12-c22, &lt;10% aromatics, with a boiling range of approximately 160-350°c.</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;naphthenicacids;crudenaphthenicacids;purified(distilled)naphthenicacids</common:synonyms>
+      <common:synonyms xml:lang="en">naphthenicacids;crudenaphthenicacids;purified(distilled)naphthenicacids</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

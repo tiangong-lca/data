@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>19986998-5a2a-428d-a2df-266561dfc90a</common:UUID>
       <name>
-        <baseName xml:lang="en">2-ethylhexanoic acid, molybdenum salt/n</baseName>
+        <baseName xml:lang="en">2-ethylhexanoic acid, molybdenum salt</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;2-ethylhexanoicacid,molybdenumsalt;octmo150e;octmo155e</common:synonyms>
+      <common:synonyms xml:lang="en">2-ethylhexanoicacid,molybdenumsalt;octmo150e;octmo155e</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

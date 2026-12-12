@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dimethyl sebacate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dimethylsebacate</common:synonyms>
+      <common:synonyms xml:lang="en">dimethylsebacate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,5-dimethyl-3a,4,7,7a-tetrahydro-1h-4,7-methanoindene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

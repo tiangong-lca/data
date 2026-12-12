@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">chlormephos</baseName>
 </name>
-      <common:synonyms xml:lang="en">chlormephos;chlormephos(iso);s-chloromethylo,o-diethylphosphorodithioate;diethyl[(chloromethyl)sulfanyl](sulfanylidene)phosphonite;dithiophosphoricacids-chloromethylestero,o&amp;#039;-diethylester;AC1L1OBO;Chlormefos;Chlormephos [BSI:ISO];Chlormethylfos;Dotan;MC 2188;Phosphorodithioic acid, S-(chloromethyl) O,O-diethyl ester;S-(Chloromethy) O,O-diethyl phosphorodithioate;S-(Chloromethyl) O,O-diethylphosphorodithioate;S-(Chloromethyl) o,o-diethyl dithiophosphate;S-(chloromethyl) O,O-diethyl phosphorodithioate;S-Chloromethyl O,O-diethyl phosphorodithioate;S-Chloromethyl-O,O-diethylphosphorothiolothionate;chloromethylsulfanyl-diethoxy-sulfanylidene-</common:synonyms>
+      <common:synonyms xml:lang="en">chlormephos;chlormephos(iso);s-chloromethylo,o-diethylphosphorodithioate;diethyl[(chloromethyl)sulfanyl](sulfanylidene)phosphonite;dithiophosphoricacids-chloromethylestero,o'-diethylester;AC1L1OBO;Chlormefos;Chlormephos [BSI:ISO];Chlormethylfos;Dotan;MC 2188;Phosphorodithioic acid, S-(chloromethyl) O,O-diethyl ester;S-(Chloromethy) O,O-diethyl phosphorodithioate;S-(Chloromethyl) O,O-diethylphosphorodithioate;S-(Chloromethyl) o,o-diethyl dithiophosphate;S-(chloromethyl) O,O-diethyl phosphorodithioate;S-Chloromethyl O,O-diethyl phosphorodithioate;S-Chloromethyl-O,O-diethylphosphorothiolothionate;chloromethylsulfanyl-diethoxy-sulfanylidene-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

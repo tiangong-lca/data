@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hexadecyl acrylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hexadecylacrylate;2-propenoicacid,hexadecylester(9ci);acrylicacid,hexadecylester(6ci,7ci,8ci);stearylacrylate</common:synonyms>
+      <common:synonyms xml:lang="en">hexadecylacrylate;2-propenoicacid,hexadecylester(9ci);acrylicacid,hexadecylester(6ci,7ci,8ci);stearylacrylate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

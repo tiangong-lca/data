@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>a09a864a-f51d-4add-a85e-53f27fce3185</common:UUID>
       <name>
-        <baseName xml:lang="en">5-(benzoylamino)-4-hydroxy-3-((1-sulpho-6-((2-(sulphooxy)ethyl)sulphonyl)-2-naphthyl)azo)naphthalene-2,7-disulphonic acid, sodium salt /n/n</baseName>
+        <baseName xml:lang="en">5-(benzoylamino)-4-hydroxy-3-((1-sulpho-6-((2-(sulphooxy)ethyl)sulphonyl)-2-naphthyl)azo)naphthalene-2,7-disulphonic acid, sodium salt</baseName>
 </name>
-      <common:synonyms xml:lang="en">5-(benzoylamino)-4-hydroxy-3-[[1-sulpho-6-[[2-(sulphooxy)ethyl]sulphonyl]-2-naphthyl]azo]naphthalene-2,7-disulphonicacid,sodiumsalt;5-(benzoylamino)-4-hydroxy-3-((1-sulpho-6-((2-(sulphooxy)ethyl)sulphonyl)-2-naphthyl)azo)naphthalene-2,7-disulphonicacid,sodiumsalt;5-(benzoylamino)-4-hydroxy-3-[[1-sulfo-6-[[2-(sulfooxy)ethyl]sulfonyl]-2-naphthyl]azo]naphthalene-2,7-disulfonicacid,sodiumsalt;reactivered180;5-(benzoylamino)-4-hydroxy-3-((1-sulpho-6-((2-(sulphooxy)ethyl)sulphonyl)-2-naphthyl)azo)naphthalene-2,7-disulphonic acid, sodium salt /n/n</common:synonyms>
+      <common:synonyms xml:lang="en">5-(benzoylamino)-4-hydroxy-3-[[1-sulpho-6-[[2-(sulphooxy)ethyl]sulphonyl]-2-naphthyl]azo]naphthalene-2,7-disulphonicacid,sodiumsalt;5-(benzoylamino)-4-hydroxy-3-((1-sulpho-6-((2-(sulphooxy)ethyl)sulphonyl)-2-naphthyl)azo)naphthalene-2,7-disulphonicacid,sodiumsalt;5-(benzoylamino)-4-hydroxy-3-[[1-sulfo-6-[[2-(sulfooxy)ethyl]sulfonyl]-2-naphthyl]azo]naphthalene-2,7-disulfonicacid,sodiumsalt;reactivered180;5-(benzoylamino)-4-hydroxy-3-((1-sulpho-6-((2-(sulphooxy)ethyl)sulphonyl)-2-naphthyl)azo)naphthalene-2,7-disulphonic acid, sodium salt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3a,4,7,7a-tetrahydromethyl-4,7-methano-2-benzofuran-1,3-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,2,3,6-tetrahydromethyl-3,6-methanophthalicanhydride;epicurenma;meth;meth-e;meth-es;mhac;mna</common:synonyms>
+      <common:synonyms xml:lang="en">1,2,3,6-tetrahydromethyl-3,6-methanophthalicanhydride;epicurenma;meth;meth-e;meth-es;mhac;mna</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

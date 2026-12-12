@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-methylbutan-1-amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isopentylamine;1-amino-3-methylbutane;1-aminoisopentane;1-butanamine,3-methyl-;3-methyl-1-butanamine;3-methylbutylamine;3,3-dimethylpropylamine;propylamine,3,3-dimethyl-;isopentylamine;isoamylamine;isobutylcarbylamine;isovalerylamine;leucamine</common:synonyms>
+      <common:synonyms xml:lang="en">isopentylamine;1-amino-3-methylbutane;1-aminoisopentane;1-butanamine,3-methyl-;3-methyl-1-butanamine;3-methylbutylamine;3,3-dimethylpropylamine;propylamine,3,3-dimethyl-;isopentylamine;isoamylamine;isobutylcarbylamine;isovalerylamine;leucamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-hydroxyethanoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glycolicacid;glycollicacid;glycosbasic57;glycosbasic70;glycosclassic70;glycosclear70;glycoscrystal;glytechbasic57;glytechbasic70</common:synonyms>
+      <common:synonyms xml:lang="en">glycolicacid;glycollicacid;glycosbasic57;glycosbasic70;glycosclassic70;glycosclear70;glycoscrystal;glytechbasic57;glytechbasic70</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

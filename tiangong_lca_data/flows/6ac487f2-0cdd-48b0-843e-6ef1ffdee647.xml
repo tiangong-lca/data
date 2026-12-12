@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,3'-[butane-1,4-diylbis(oxy)]dipropan-1-amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3,3&amp;#039;-[butane-1,4-diylbis(oxy)]bispropanamine</common:synonyms>
+      <common:synonyms xml:lang="en">3,3'-[butane-1,4-diylbis(oxy)]bispropanamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

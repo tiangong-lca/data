@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-(3-aminopropyl)propane-1,3-diamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3,3&amp;#039;-iminodi(propylamine);dipropylenetriamine</common:synonyms>
+      <common:synonyms xml:lang="en">3,3'-iminodi(propylamine);dipropylenetriamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,5-dimethylhexane-2,5-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,5-dimethylhexane-2,5-diol;1,1,4,4-tetramethyl-1,4-butanediol;2,5-dihydroxy-2,5-dimethylhexane;2,5-dimethyl-2,5-hexandiol;2,5-dimethyl-2,5-hexanediol;2,5-hexanediol,2,5-dimethyl-(6ci,7ci,8ci,9ci)</common:synonyms>
+      <common:synonyms xml:lang="en">2,5-dimethylhexane-2,5-diol;1,1,4,4-tetramethyl-1,4-butanediol;2,5-dihydroxy-2,5-dimethylhexane;2,5-dimethyl-2,5-hexandiol;2,5-dimethyl-2,5-hexanediol;2,5-hexanediol,2,5-dimethyl-(6ci,7ci,8ci,9ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

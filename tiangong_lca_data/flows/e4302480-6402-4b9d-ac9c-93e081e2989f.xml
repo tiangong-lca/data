@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>e4302480-6402-4b9d-ac9c-93e081e2989f</common:UUID>
       <name>
-        <baseName xml:lang="en">n-c12-c18(even numbered)-alkyl-n,n-dimethyl-c12-c18(even numbered)-alkyl-1-aminium chloride/n</baseName>
+        <baseName xml:lang="en">n-c12-c18(even numbered)-alkyl-n,n-dimethyl-c12-c18(even numbered)-alkyl-1-aminium chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;quaternaryammoniumcompounds,di-c12-18-alkyldimethyl,chlorides;quaternaryammoniumcompounds,di-c12-18-alkyldimethyl,chloridesthissubstanceisidentifiedbysdasubstancename:c12-c18dialkyldimethylammoniumchlorideandsdareportingnumber:16-047-00.</common:synonyms>
+      <common:synonyms xml:lang="en">quaternaryammoniumcompounds,di-c12-18-alkyldimethyl,chlorides;quaternaryammoniumcompounds,di-c12-18-alkyldimethyl,chloridesthissubstanceisidentifiedbysdasubstancename:c12-c18dialkyldimethylammoniumchlorideandsdareportingnumber:16-047-00.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

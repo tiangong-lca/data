@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">piperidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;piperidine;azacyclohexane;cyclopentimine;hexahydropyridine;hexazane;pentamethylenimine;perhydropyridine;pyridine,hexahydro-</common:synonyms>
+      <common:synonyms xml:lang="en">piperidine;azacyclohexane;cyclopentimine;hexahydropyridine;hexazane;pentamethylenimine;perhydropyridine;pyridine,hexahydro-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

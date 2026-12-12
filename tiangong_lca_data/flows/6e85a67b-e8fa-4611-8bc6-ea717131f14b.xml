@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1,2,3,3,3-hexafluoroprop-1-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hexafluoropropene;hexafluoropropylene;hexafluoropropene(hfp);k-1216</common:synonyms>
+      <common:synonyms xml:lang="en">hexafluoropropene;hexafluoropropylene;hexafluoropropene(hfp);k-1216</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

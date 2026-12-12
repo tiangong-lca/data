@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">disodium; 4-amino-3-{4-[4-(2,4-diamino-phenylazo)-benzenesulfonylamino]-phenylazo}-5-hydroxy-6-phenylazo-naphthalene-2,7-disulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,7-naphthalenedisulfonicacid,4-amino-3-[2-[4-[[[4-[2-(2,4-diaminophenyl)diazenyl]phenyl]sulfonyl]amino]phenyl]diazenyl]-5-hydroxy-6-(2-phenyldiazenyl)-,sodiumsalt(1:2)othernames2,7-naphthalenedisulfonicacid,4-amino-3-[2-[4-[[[4-[2-(2,4-diaminophenyl)diazenyl]phenyl]sulfonyl]amino]phenyl]diazenyl]-5-hydroxy-6-(2-phenyldiazenyl-,sodiumsalt1:2);4-amino-3-[2-[4-[[[4-[2-(2,4-diaminophenyl)diazenyl]phenyl]sulfonyl]amino]phenyl]diazenyl]-5-hydroxy-6-(2-phenyldiazenyl)-2,7-naphthalenedisulfonicacidsodiumsalt;acidblack234;acidblack234,acidblackbf</common:synonyms>
+      <common:synonyms xml:lang="en">2,7-naphthalenedisulfonicacid,4-amino-3-[2-[4-[[[4-[2-(2,4-diaminophenyl)diazenyl]phenyl]sulfonyl]amino]phenyl]diazenyl]-5-hydroxy-6-(2-phenyldiazenyl)-,sodiumsalt(1:2)othernames2,7-naphthalenedisulfonicacid,4-amino-3-[2-[4-[[[4-[2-(2,4-diaminophenyl)diazenyl]phenyl]sulfonyl]amino]phenyl]diazenyl]-5-hydroxy-6-(2-phenyldiazenyl-,sodiumsalt1:2);4-amino-3-[2-[4-[[[4-[2-(2,4-diaminophenyl)diazenyl]phenyl]sulfonyl]amino]phenyl]diazenyl]-5-hydroxy-6-(2-phenyldiazenyl)-2,7-naphthalenedisulfonicacidsodiumsalt;acidblack234;acidblack234,acidblackbf</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzoic acid, c12-15-alkyl esters</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzoicacid,c12-15-alkylesters;chint:benzoic(fac12-15)e;cosmacolebi;cosmacolebl;dubb1215;finsolvtn(ref.09-tn-041);lincolbas;phaseiireachkandidat;sabodermab;tegosofttn</common:synonyms>
+      <common:synonyms xml:lang="en">benzoicacid,c12-15-alkylesters;chint:benzoic(fac12-15)e;cosmacolebi;cosmacolebl;dubb1215;finsolvtn(ref.09-tn-041);lincolbas;sabodermab;tegosofttn</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">octadecyl acrylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;octadecylacrylate;2-propenoicacid,octadecylester(9ci);acrylicacid,octaadecylester(6ci,7ci,8ci);behenylacrylate;miramerm180;stearylacrylate</common:synonyms>
+      <common:synonyms xml:lang="en">octadecylacrylate;2-propenoicacid,octadecylester(9ci);acrylicacid,octaadecylester(6ci,7ci,8ci);behenylacrylate;miramerm180;stearylacrylate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

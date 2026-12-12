@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">chloralose</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(r)-1,2-o-(2,2,2-trichloroethylidene)-î±-d-glucofuranose;alphachloralose;anhydroglucochloral;chloralose;chloralose(inn);glucochloralose</common:synonyms>
+      <common:synonyms xml:lang="en">(r)-1,2-o-(2,2,2-trichloroethylidene)-î±-d-glucofuranose;alphachloralose;anhydroglucochloral;chloralose;chloralose(inn);glucochloralose</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

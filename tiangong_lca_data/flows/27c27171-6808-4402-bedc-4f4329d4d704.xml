@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-anhydro-5,6-di-o-oleoyl-d-glucitol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sorbitan,(z)-9-octadecenoate(2:3);span83</common:synonyms>
+      <common:synonyms xml:lang="en">sorbitan,(z)-9-octadecenoate(2:3);span83</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

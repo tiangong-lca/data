@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">glycerides, c8-18 (even numbered)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glycerides,c8-18;softisan378</common:synonyms>
+      <common:synonyms xml:lang="en">glycerides,c8-18;softisan378</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

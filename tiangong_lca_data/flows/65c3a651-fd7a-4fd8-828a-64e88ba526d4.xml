@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c8-18 (even numbered) and c18-unsatd.</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c8-18andc18-unsatd.;fattyacids,c8-18andc18-unsatd.thissubstanceisidentifiedbysdasubstancename:c8-c18andc18unsaturatedalkylcarboxylicacidandsdareportingnumber:01-005-00.;coconutoil,split;facn0818;fapk0818;mmfa1012(destilledcoconutfa);radiacid0623kf;radiacid0624;radiacid0625;radiacid0626;radiacid0628;radiacide0114;sinarfapk1218(toppedpalmkernelfattyacid)</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c8-18andc18-unsatd.;fattyacids,c8-18andc18-unsatd.thissubstanceisidentifiedbysdasubstancename:c8-c18andc18unsaturatedalkylcarboxylicacidandsdareportingnumber:01-005-00.;coconutoil,split;facn0818;fapk0818;mmfa1012(destilledcoconutfa);radiacid0623kf;radiacid0624;radiacid0625;radiacid0626;radiacid0628;radiacide0114;sinarfapk1218(toppedpalmkernelfattyacid)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sulfanylidenecadmium</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;cadmiumsulphide</common:synonyms>
+      <common:synonyms xml:lang="en">cadmiumsulphide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

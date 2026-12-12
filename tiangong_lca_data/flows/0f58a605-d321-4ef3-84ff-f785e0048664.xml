@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">s-allyl 5-amino-2,3-dihydro-2-isopropyl-3-oxo-4-(o-tolyl)pyrazole-1-carbothioate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fenpyrazamine(iso);s-allyl5-amino-2,3-dihydro-2-isopropyl-3-oxo-4-(o-tolyl)pyrazole-1-carbothioate;s-allyl5-amino-2-isopropyl-4-(2-methylphenyl)-3-oxo-2,3-dihydropyrazole-1-carbothioate</common:synonyms>
+      <common:synonyms xml:lang="en">fenpyrazamine(iso);s-allyl5-amino-2,3-dihydro-2-isopropyl-3-oxo-4-(o-tolyl)pyrazole-1-carbothioate;s-allyl5-amino-2-isopropyl-4-(2-methylphenyl)-3-oxo-2,3-dihydropyrazole-1-carbothioate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

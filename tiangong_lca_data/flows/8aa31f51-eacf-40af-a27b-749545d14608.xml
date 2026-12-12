@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">nitroethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;nitroethane</common:synonyms>
+      <common:synonyms xml:lang="en">nitroethane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

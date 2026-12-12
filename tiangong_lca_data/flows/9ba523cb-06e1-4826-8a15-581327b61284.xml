@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">residues (petroleum), vacuum</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;residues(petroleum),vacuum;residues(petroleum),vacuumacomplexresiduumfromthevacuumdistillationoftheresiduumfromatmosphericdistillationofcrudeoil.itconsistsofhydrocarbonshavingcarbonnumberspredominantlygreaterthanc34andboilingaboveapproximately495â°c(923â°f).;cokerfeed;fueloil;longresidu;shortresidu;shortresidue;vactar;vacuumresid;vacuumresid,pdufeed;vacuumresidue;vacuumresidue,shortresidue,longresidue,vacuumresid;vacuumtar;vakuumrã¼ckstand</common:synonyms>
+      <common:synonyms xml:lang="en">residues(petroleum),vacuum;residues(petroleum),vacuumacomplexresiduumfromthevacuumdistillationoftheresiduumfromatmosphericdistillationofcrudeoil.itconsistsofhydrocarbonshavingcarbonnumberspredominantlygreaterthanc34andboilingaboveapproximately495â°c(923â°f).;cokerfeed;fueloil;longresidu;shortresidu;shortresidue;vactar;vacuumresid;vacuumresid,pdufeed;vacuumresidue;vacuumresidue,shortresidue,longresidue,vacuumresid;vacuumtar;vakuumrã¼ckstand</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

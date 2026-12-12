@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alclofenac</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alclofenac</common:synonyms>
+      <common:synonyms xml:lang="en">alclofenac</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

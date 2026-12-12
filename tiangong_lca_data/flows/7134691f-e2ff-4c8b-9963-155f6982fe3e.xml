@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,5-bis(tert-butylperoxy)-2,5-dimethylhexane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;di-tert-butyl1,1,4,4-tetramethyltetramethylenediperoxide;trigonox101</common:synonyms>
+      <common:synonyms xml:lang="en">di-tert-butyl1,1,4,4-tetramethyltetramethylenediperoxide;trigonox101</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

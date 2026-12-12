@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dexamethasone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dexamethasone</common:synonyms>
+      <common:synonyms xml:lang="en">dexamethasone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

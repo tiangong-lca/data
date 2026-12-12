@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butanoyl chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;butyrylchloride;butanoylchloride(9ci);butyricacidchloride;butyricchloride;butyrylchloride(6ci,7ci,8ci);n-butanoylchloride;n-buttersaeurechlorid;n-butyrylchloride</common:synonyms>
+      <common:synonyms xml:lang="en">butyrylchloride;butanoylchloride(9ci);butyricacidchloride;butyricchloride;butyrylchloride(6ci,7ci,8ci);n-butanoylchloride;n-buttersaeurechlorid;n-butyrylchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzyl salicylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzylsalicylate;benzyl2-hydroxybenzoate;benzylo-hydroxybenzoate;phenylmethyl2-hydroxybenzoate;salicylicacid,benzylester</common:synonyms>
+      <common:synonyms xml:lang="en">benzylsalicylate;benzyl2-hydroxybenzoate;benzylo-hydroxybenzoate;phenylmethyl2-hydroxybenzoate;salicylicacid,benzylester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

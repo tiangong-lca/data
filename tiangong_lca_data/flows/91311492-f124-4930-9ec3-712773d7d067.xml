@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,2-bis(pentabromophenyl) ethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,1&amp;#039;-(ethane-1,2-diyl)bis[pentabromobenzene];dbdpe;dbdpe/rdt-3;ecoflameb-971;firemaster2100r;saytex4010flameretardant;saytex4010zd;saytex402flameretardant(nolongermarketed);saytex8010;saytex8010flameretardant;saytex8010zd;slfr-2;ycfr-03</common:synonyms>
+      <common:synonyms xml:lang="en">1,1'-(ethane-1,2-diyl)bis[pentabromobenzene];dbdpe;dbdpe/rdt-3;ecoflameb-971;firemaster2100r;saytex4010flameretardant;saytex4010zd;saytex402flameretardant(nolongermarketed);saytex8010;saytex8010flameretardant;saytex8010zd;slfr-2;ycfr-03</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

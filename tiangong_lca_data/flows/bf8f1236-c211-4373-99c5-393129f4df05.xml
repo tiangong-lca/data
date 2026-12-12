@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-methyl-n-{2-methyl-1-[2-methyl-4-(propan-2-yloxy)phenyl]-1-oxopropan-2-yl}thiophene-2-carboxamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

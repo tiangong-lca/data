@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-chloro-2-(trichloromethyl)benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;î±,î±,î±,2-tetrachlorotoluene;2-chlorobenzotrichloride;o-chlorbenzotrichlorid;o-chlorobenzotrichloride</common:synonyms>
+      <common:synonyms xml:lang="en">î±,î±,î±,2-tetrachlorotoluene;2-chlorobenzotrichloride;o-chlorbenzotrichlorid;o-chlorobenzotrichloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

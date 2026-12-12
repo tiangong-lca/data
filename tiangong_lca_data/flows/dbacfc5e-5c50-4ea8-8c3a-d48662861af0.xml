@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">mixture of isomers</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethoxypropoxypropanol;ethyldiproxitol</common:synonyms>
+      <common:synonyms xml:lang="en">ethoxypropoxypropanol;ethyldiproxitol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

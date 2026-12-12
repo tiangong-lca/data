@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,8-octanediamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;octamethylenediamine;.alpha.,.omega.-octanediamine;1,8-diamino-n-octane;1,8-diaminooctane;1,8-octamethylenediamine;1,8-octanediamine(6ci,8ci,9ci);1,8-octylenediamine</common:synonyms>
+      <common:synonyms xml:lang="en">octamethylenediamine;.alpha.,.omega.-octanediamine;1,8-diamino-n-octane;1,8-diaminooctane;1,8-octamethylenediamine;1,8-octanediamine(6ci,8ci,9ci);1,8-octylenediamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

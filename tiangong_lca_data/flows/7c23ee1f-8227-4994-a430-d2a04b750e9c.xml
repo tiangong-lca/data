@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">5-amino-[2s-di(methylphenyl)amino]-1,6-diphenyl-4z-hexen-3-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

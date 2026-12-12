@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetramethylsilane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;tetramethylsilane;dowcorning(r)z4mscvdprecursor</common:synonyms>
+      <common:synonyms xml:lang="en">tetramethylsilane;dowcorning(r)z4mscvdprecursor</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

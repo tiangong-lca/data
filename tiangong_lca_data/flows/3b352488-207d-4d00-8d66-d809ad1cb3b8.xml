@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">menthol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;menthol</common:synonyms>
+      <common:synonyms xml:lang="en">menthol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

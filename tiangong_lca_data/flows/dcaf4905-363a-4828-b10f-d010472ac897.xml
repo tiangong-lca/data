@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dl-methionine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dl-methionine</common:synonyms>
+      <common:synonyms xml:lang="en">dl-methionine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

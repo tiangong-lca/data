@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dl-tryptophan</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dl-tryptophan</common:synonyms>
+      <common:synonyms xml:lang="en">dl-tryptophan</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

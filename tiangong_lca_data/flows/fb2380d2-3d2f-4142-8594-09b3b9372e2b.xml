@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,5-diisocyanatonaphthalene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,5-naphthylenediisocyanate;1,5-diisocyanatonaphthalene;1,5-naphthalenediisocyanate;desmodur15;isocyanicacid,1,5-naphthyleneester;naphthalene,1,5-diisocyanato-;naphthylendiisocyanat-1,5;ndi</common:synonyms>
+      <common:synonyms xml:lang="en">1,5-naphthylenediisocyanate;1,5-diisocyanatonaphthalene;1,5-naphthalenediisocyanate;desmodur15;isocyanicacid,1,5-naphthyleneester;naphthalene,1,5-diisocyanato-;naphthylendiisocyanat-1,5;ndi</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

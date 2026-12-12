@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">octene, reaction product of butene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isooctene;di-n-buten;isoocten;isooctene(7ci,8ci,9ci);isookten</common:synonyms>
+      <common:synonyms xml:lang="en">isooctene;di-n-buten;isoocten;isooctene(7ci,8ci,9ci);isookten</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

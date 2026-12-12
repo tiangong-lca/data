@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c18-unsatd., dimers distillation product</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c18-unsatd.,dimers;pripol1013;pripol1017;pripol1029;pripol1998;radiacid0950;radiacid0951;radiacid0955;radiacid0957;radiacid0958;radiacid0962;radiacid0970;radiacid0971;radiacid0972;tradenamesincludebutarenotlimitedtoallthenameslistedabove.itmayalsoincludeunidyme&amp;#034;n&amp;#034;,[where&amp;#034;n&amp;#034;=anynumberorlettercombinationcode,i.e.therearemultipleoftradenames];unidyme10;unidyme14;unidyme18;unidyme22;unidyme29;unidyme30;unidyme35;unidyme40;unidyme41</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c18-unsatd.,dimers;pripol1013;pripol1017;pripol1029;pripol1998;radiacid0950;radiacid0951;radiacid0955;radiacid0957;radiacid0958;radiacid0962;radiacid0970;radiacid0971;radiacid0972;unidyme10;unidyme14;unidyme18;unidyme22;unidyme29;unidyme30;unidyme35;unidyme40;unidyme41</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">((3-(sec-butyl)-4-(decyloxy)phenyl)methanetriyl)tribenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;accutraces-10;accutraces4-10</common:synonyms>
+      <common:synonyms xml:lang="en">accutraces-10;accutraces4-10</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

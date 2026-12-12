@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-ethoxyethylamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-ethoxyethylamine;2-aminoethylethylether;2-ethoxyethylamin;eea;ethanolamineethylether</common:synonyms>
+      <common:synonyms xml:lang="en">2-ethoxyethylamine;2-aminoethylethylether;2-ethoxyethylamin;eea;ethanolamineethylether</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,5-dimethylhexane-2,5-diyl bis[2-(ethylperoxy)hexanoate]</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,1,4,4-tetramethylbutane-1,4-diylbis(2-ethylperoxyhexanoate);trigonox141</common:synonyms>
+      <common:synonyms xml:lang="en">1,1,4,4-tetramethylbutane-1,4-diylbis(2-ethylperoxyhexanoate);trigonox141</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

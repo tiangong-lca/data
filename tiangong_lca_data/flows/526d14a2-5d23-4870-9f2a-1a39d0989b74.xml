@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">octadec-9-en-1-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(z)-octadec-9-enol;rofanol50/55v;rofanol60/65v;rofanol70/75v;rofanol80/85v;rofanol90/95v</common:synonyms>
+      <common:synonyms xml:lang="en">(z)-octadec-9-enol;rofanol50/55v;rofanol60/65v;rofanol70/75v;rofanol80/85v;rofanol90/95v</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

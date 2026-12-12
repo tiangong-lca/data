@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2'-dioxybis(2-methylpropane)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;di-tert-butylperoxide;dtbp;trigonoxb</common:synonyms>
+      <common:synonyms xml:lang="en">di-tert-butylperoxide;dtbp;trigonoxb</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

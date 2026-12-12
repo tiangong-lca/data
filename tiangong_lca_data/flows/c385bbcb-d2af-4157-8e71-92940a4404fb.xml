@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">acetic acid, 2-mercapto-, calcium salt (1:1)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;calciumsulphidoacetate;calciumthioglycolatehydroxide;calciumthioglycolatetrihyrate;calciumthioglycolate,catg</common:synonyms>
+      <common:synonyms xml:lang="en">calciumsulphidoacetate;calciumthioglycolatehydroxide;calciumthioglycolatetrihyrate;calciumthioglycolate,catg</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

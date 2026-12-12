@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">blancolen® hp</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;aceticacid,2-hydroxy-2-sulfo-,sodiumsalt(1:2);blancolenhpothernamesaceticacid,hydroxysulfo-,disodiumsalt</common:synonyms>
+      <common:synonyms xml:lang="en">aceticacid,2-hydroxy-2-sulfo-,sodiumsalt(1:2);blancolenhpothernamesaceticacid,hydroxysulfo-,disodiumsalt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 2,4-dihyroxy-3,3-dimethylbutanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;butanoicacid,2,4-dihydroxy-3,3-dimethyl-,monosodiumsalt</common:synonyms>
+      <common:synonyms xml:lang="en">butanoicacid,2,4-dihydroxy-3,3-dimethyl-,monosodiumsalt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

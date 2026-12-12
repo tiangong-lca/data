@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzoic acid, 2-hydroxy-, mono-c14-18-alkyl derivs., calcium salts (2:1)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

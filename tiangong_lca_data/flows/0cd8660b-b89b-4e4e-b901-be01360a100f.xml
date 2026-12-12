@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">di(propan-2-yl)benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;diisopropylbenzene;benzene,bis(1-methylethyl)-;diisopropylbenzene(mixture);diisopropylbenzene,allisomers</common:synonyms>
+      <common:synonyms xml:lang="en">diisopropylbenzene;benzene,bis(1-methylethyl)-;diisopropylbenzene(mixture);diisopropylbenzene,allisomers</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">propane-1,2,3-triyl trioctadecanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glyceroltristearate;softenol3118</common:synonyms>
+      <common:synonyms xml:lang="en">glyceroltristearate;softenol3118</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

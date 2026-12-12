@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(3s,3ar,6r,6ar)-2,3,3a,5,6,6a-hexahydrofuro[5,4-d]furan-3,6-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,4:3,6-dianhydro-d-glucitol;lab3085;polysorblp;polysorblpb;polysorbmpb;polysorbp;polysorbpb;polysorbpc;polysorbps;sorbon;sorbonp</common:synonyms>
+      <common:synonyms xml:lang="en">1,4:3,6-dianhydro-d-glucitol;lab3085;polysorblp;polysorblpb;polysorbmpb;polysorbp;polysorbpb;polysorbpc;polysorbps;sorbon;sorbonp</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

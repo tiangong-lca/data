@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methylbenzene-1,4-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-methylhydroquinone</common:synonyms>
+      <common:synonyms xml:lang="en">2-methylhydroquinone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

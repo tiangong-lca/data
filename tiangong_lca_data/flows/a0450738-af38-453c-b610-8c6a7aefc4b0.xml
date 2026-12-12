@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,5,5-trimethylhexanal</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3,5,5-trimethylhexanal;isononanal;isononylaldehyde;vandor</common:synonyms>
+      <common:synonyms xml:lang="en">3,5,5-trimethylhexanal;isononanal;isononylaldehyde;vandor</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dimethyl 2-acetylsuccinate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dimethylacetylsuccinate;dmas</common:synonyms>
+      <common:synonyms xml:lang="en">dimethylacetylsuccinate;dmas</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

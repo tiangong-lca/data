@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 3-{[6-(dodecyloxy)-3,4,5-trihydroxyoxan-2-yl]methoxy}-2-hydroxypropane-1-sulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;suganate160</common:synonyms>
+      <common:synonyms xml:lang="en">suganate160</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

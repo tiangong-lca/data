@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4,5,6,6a-tetrahydro-3ah-cyclopenta[c]pyrrole-1,3-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetrahydrocyclopenta[c]pyrrole-1,3(2h,3ah)-dione</common:synonyms>
+      <common:synonyms xml:lang="en">tetrahydrocyclopenta[c]pyrrole-1,3(2h,3ah)-dione</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

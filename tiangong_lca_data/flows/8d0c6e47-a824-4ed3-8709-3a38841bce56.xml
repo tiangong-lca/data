@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alpha, alpha’, alpha’’-1,2,3-propanetriyltris[w-hydroxypoly(oxy-methyl-1,2-ethanediyl)]</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glycerol,propoxylated;glycerol,propoxylated1-6.5molespropoxylated;adiansol;caradolet380-02;caradolmd630-06;glycerolpropoxylate;newpolgp-250;petol400-3;petol600-3;petol660-3;polyol355ucb;sannixgp-250;voranol*cp260polyol;voranol*cp450polyol</common:synonyms>
+      <common:synonyms xml:lang="en">glycerol,propoxylated;glycerol,propoxylated1-6.5molespropoxylated;adiansol;caradolet380-02;caradolmd630-06;glycerolpropoxylate;newpolgp-250;petol400-3;petol600-3;petol660-3;polyol355ucb;sannixgp-250;voranol*cp260polyol;voranol*cp450polyol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

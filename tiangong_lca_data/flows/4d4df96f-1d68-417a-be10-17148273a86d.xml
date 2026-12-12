@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>4d4df96f-1d68-417a-be10-17148273a86d</common:UUID>
       <name>
-        <baseName xml:lang="en">reaction mass of 1,3-bis[2-(terbutylperoxy)propan-2-yl]benzene and  1,4-bis[2-(terbutylperoxy)propan-2-yl]benzene</baseName>
+        <baseName xml:lang="en">reaction mass of 1,3-bis[2-(terbutylperoxy)propan-2-yl]benzene and 1,4-bis[2-(terbutylperoxy)propan-2-yl]benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[1,3(or1,4)-phenylenebis(1-methylethylidene)]bis[tert-butyl]peroxide;faridabipb;perkadox14;perkadox14-40;perkadox14-55</common:synonyms>
+      <common:synonyms xml:lang="en">[1,3(or1,4)-phenylenebis(1-methylethylidene)]bis[tert-butyl]peroxide;faridabipb;perkadox14;perkadox14-40;perkadox14-55</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

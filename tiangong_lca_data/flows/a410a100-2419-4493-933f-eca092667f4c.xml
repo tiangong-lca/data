@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">castor oil, hydrogenated</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;castoroil,hydrogenated;risocastda-h;risocastda-l</common:synonyms>
+      <common:synonyms xml:lang="en">castoroil,hydrogenated;risocastda-h;risocastda-l</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

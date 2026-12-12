@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">roxarsone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-hydroxy-3-nitrobenzenearsonic;roxarsone</common:synonyms>
+      <common:synonyms xml:lang="en">4-hydroxy-3-nitrobenzenearsonic;roxarsone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

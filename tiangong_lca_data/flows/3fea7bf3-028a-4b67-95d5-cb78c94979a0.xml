@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">phosphoric trichloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;phosphoryltrichloride;phosphonyltrichloride;phosphoricchloride;phosphorictrichloride(9ci);phosphoroxychloride;phosphoroxytrichloride;phosphoruschlorideoxide(pcl3o);phosphoruschlorideoxide(pocl3);phosphorusmonoxidetrichloride;phosphorusoxidetrichloride;phosphorusoxychloride;phosphorusoxytrichloride;phosphorustrichlorideoxide;phosphorylchloride(8ci);trichlorophosphineoxide;trichlorophosphorusoxide</common:synonyms>
+      <common:synonyms xml:lang="en">phosphoryltrichloride;phosphonyltrichloride;phosphoricchloride;phosphorictrichloride(9ci);phosphoroxychloride;phosphoroxytrichloride;phosphoruschlorideoxide(pcl3o);phosphoruschlorideoxide(pocl3);phosphorusmonoxidetrichloride;phosphorusoxidetrichloride;phosphorusoxychloride;phosphorusoxytrichloride;phosphorustrichlorideoxide;phosphorylchloride(8ci);trichlorophosphineoxide;trichlorophosphorusoxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

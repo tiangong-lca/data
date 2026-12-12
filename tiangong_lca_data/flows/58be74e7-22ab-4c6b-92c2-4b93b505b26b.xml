@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">7-oxa-3-oxiranylbicyclo[4.1.0]heptane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,2-epoxy-4-epoxyethylcyclohexane;4-vinylcyclohexenediepoxide;7-oxa-3-oxiranylbicyclo[4.1.0]heptane</common:synonyms>
+      <common:synonyms xml:lang="en">1,2-epoxy-4-epoxyethylcyclohexane;4-vinylcyclohexenediepoxide;7-oxa-3-oxiranylbicyclo[4.1.0]heptane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

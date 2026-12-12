@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">biphenyl-4,4'-diyl tetraphenyl bis(phosphate)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;t-1317f;t-1752f</common:synonyms>
+      <common:synonyms xml:lang="en">t-1317f;t-1752f</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

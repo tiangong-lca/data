@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1,1,3,5,5,5-heptamethyltrisiloxane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;1,1,1,3,5,5,5-heptamethyltrisiloxane;bluesilheptamethyltrisiloxane</common:synonyms>
+      <common:synonyms xml:lang="en">1,1,1,3,5,5,5-heptamethyltrisiloxane;bluesilheptamethyltrisiloxane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

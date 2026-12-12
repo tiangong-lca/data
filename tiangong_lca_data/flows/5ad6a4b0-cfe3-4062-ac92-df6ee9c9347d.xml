@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,4,5,2',5'-pentachlorobiphenyl</baseName>
 </name>
-      <common:synonyms xml:lang="en">2,2&amp;#039;,4,5,5&amp;#039;-pentachlorobiphenyl;1,2,4-trichloro-5-(2,5-dichlorophenyl)benzene;1,1'-Biphenyl, 2,2',4,5,5'-pentachloro-;2,2',4,5,5'-PENTACHLOROBIPHENYL;2,2',4,5,5'-pentachloro(13c12)biphenyl;2,2',4,5,5'Pentachlorobiphenyl;AC1L1YGZ;AC1Q1GXX;PCB 101;PCB101</common:synonyms>
+      <common:synonyms xml:lang="en">2,2',4,5,5'-pentachlorobiphenyl;1,2,4-trichloro-5-(2,5-dichlorophenyl)benzene;1,1'-Biphenyl, 2,2',4,5,5'-pentachloro-;2,2',4,5,5'-PENTACHLOROBIPHENYL;2,2',4,5,5'-pentachloro(13c12)biphenyl;2,2',4,5,5'Pentachlorobiphenyl;AC1L1YGZ;AC1Q1GXX;PCB 101;PCB101</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

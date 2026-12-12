@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl amino(4-hydroxyphenyl)acetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methyl(r)-amino(4-hydroxyphenyl)acetate;fghm;hpgm</common:synonyms>
+      <common:synonyms xml:lang="en">methyl(r)-amino(4-hydroxyphenyl)acetate;fghm;hpgm</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

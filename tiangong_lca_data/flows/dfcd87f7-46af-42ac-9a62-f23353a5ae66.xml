@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>dfcd87f7-46af-42ac-9a62-f23353a5ae66</common:UUID>
       <name>
-        <baseName xml:lang="en">1,1'-[ethane-1,2-diylbis(oxy)]dibenzene /n/n</baseName>
+        <baseName xml:lang="en">1,1'-[ethane-1,2-diylbis(oxy)]dibenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,2-diphenoxyethane</common:synonyms>
+      <common:synonyms xml:lang="en">1,2-diphenoxyethane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

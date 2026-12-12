@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">barium dichloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;bariumchloride</common:synonyms>
+      <common:synonyms xml:lang="en">bariumchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

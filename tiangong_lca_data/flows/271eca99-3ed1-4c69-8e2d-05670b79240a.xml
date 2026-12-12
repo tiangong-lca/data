@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">aluminium tris(2,4-pentanedionato-o,o')</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;aluminiumtris(2,4-pentanedionato-o,o&amp;#039;);aluminium2,4-pentanedionate;tris(2,4-pentanedionato)aluminium;tris(acetylacetonato)aluminium</common:synonyms>
+      <common:synonyms xml:lang="en">aluminiumtris(2,4-pentanedionato-o,o');aluminium2,4-pentanedionate;tris(2,4-pentanedionato)aluminium;tris(acetylacetonato)aluminium</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

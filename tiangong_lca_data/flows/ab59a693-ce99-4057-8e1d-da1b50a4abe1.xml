@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">nickel(2+) sulfate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;nickelsulfate;nickelsulphate;coarsedischarge;conc1;der;intermediatenickelcontainingproduct;nickalsulphatesolution;nickelsulfatesolution;nickelsulphateen;nickelsulphateheptahydrate;nickelsulphatehexahydrate;nickelsulphatesolution;nickelsulphatestd;nickel(ii)-sulfat-hexahydrat;nickelsulfat-lã¶sung(nickelsulphatesolution);reactionmasscontainingnickelsulphate;reducedsinter;roh-nickelsulfathk(nickelsulphate,crude,hk);rohnickelsulfat(nickelsulphate,crude);sulfatenickeleg;sulfatenickelpg</common:synonyms>
+      <common:synonyms xml:lang="en">nickelsulfate;nickelsulphate;coarsedischarge;conc1;der;intermediatenickelcontainingproduct;nickalsulphatesolution;nickelsulfatesolution;nickelsulphateen;nickelsulphateheptahydrate;nickelsulphatehexahydrate;nickelsulphatesolution;nickelsulphatestd;nickel(ii)-sulfat-hexahydrat;nickelsulfat-lã¶sung(nickelsulphatesolution);reactionmasscontainingnickelsulphate;reducedsinter;roh-nickelsulfathk(nickelsulphate,crude,hk);rohnickelsulfat(nickelsulphate,crude);sulfatenickeleg;sulfatenickelpg</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

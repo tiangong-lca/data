@@ -39,8 +39,8 @@ checkPaths:
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
 lastReviewedAt: 2026-12-12
-lastReviewedCommit: 4b837a1af3fe9a6ad94e1c76f5a5eac57945d43e
-lastReviewedNote: "Reviewed Data #57: surgically synced upstream linancn/EF-reference-package-3.1-Correction PR #10 (EF-13/14/15) and Track A PR #11 (EF-12A/12B/03A/03C/03D) across 3,681 flow XMLs and 5 LCIA method XMLs; validated all 3,686 changed XMLs offline via scripts/validate-changed-xml.py --require-xmllint (0 errors); validation tooling and governance rules remain unchanged."
+lastReviewedCommit: c9c4e724f85bb420357981c2e9800245864799ca
+lastReviewedNote: "Reviewed Data #59: surgically synced upstream linancn/EF-reference-package-3.1-Correction PR #13 (EF-17) across 46,187 flow XMLs and 10 LCIA method XMLs; validated all 46,197 changed XMLs offline via scripts/validate-changed-xml.py --require-xmllint (0 errors) and confirmed 100% field-level parity with ef@78846dc82 across all 49,385 flows and 11 LCIA methods; validation tooling and governance rules remain unchanged."
 related:
   - AGENTS.md
   - .docpact/config.yaml

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cyclohexane-1,2-diamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyclohex-1,2-ylenediamine;radah2</common:synonyms>
+      <common:synonyms xml:lang="en">cyclohex-1,2-ylenediamine;radah2</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

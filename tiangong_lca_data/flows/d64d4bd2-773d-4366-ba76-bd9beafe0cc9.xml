@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4(or5)-methyl-1h-1,2,3-benzotriazole</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methyl-1h-benzotriazole;cac-tt100;tolyltriazole</common:synonyms>
+      <common:synonyms xml:lang="en">methyl-1h-benzotriazole;cac-tt100;tolyltriazole</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

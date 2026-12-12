@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of isomers of methyl 2-ethylhexanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methyl2-ethylhexanoate</common:synonyms>
+      <common:synonyms xml:lang="en">methyl2-ethylhexanoate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

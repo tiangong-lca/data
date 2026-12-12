@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-amino-2-(hydroxymethyl)propane-1,3-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;trometamol;trisamino;trisbase;trizmabase;trometamol_m+n</common:synonyms>
+      <common:synonyms xml:lang="en">trometamol;trisamino;trisbase;trizmabase;trometamol_m+n</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

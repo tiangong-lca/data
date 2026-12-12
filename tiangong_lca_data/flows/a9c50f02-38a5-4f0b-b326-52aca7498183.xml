@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 1-amino-4-({3-[(2-hydroxyethyl)sulfamoyl]-4,5-dimethylphenyl}amino)-9,10-dioxo-9,10-dihydroanthracene-2-sulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodium1-amino-9,10-dihydro-4-[5-[(2-hydroxyethyl)sulphamoyl]-3,4-xylidino]-9,10-dioxoanthracene-2-sulphonate</common:synonyms>
+      <common:synonyms xml:lang="en">sodium1-amino-9,10-dihydro-4-[5-[(2-hydroxyethyl)sulphamoyl]-3,4-xylidino]-9,10-dioxoanthracene-2-sulphonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

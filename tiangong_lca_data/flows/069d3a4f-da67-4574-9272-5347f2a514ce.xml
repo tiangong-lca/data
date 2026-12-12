@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">isopropyl 2-bromoisobutyrate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isopropyl2-bromo-2-methylpropionate</common:synonyms>
+      <common:synonyms xml:lang="en">isopropyl2-bromo-2-methylpropionate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

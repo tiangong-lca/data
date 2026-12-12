@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">aspartame</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;aspartame</common:synonyms>
+      <common:synonyms xml:lang="en">aspartame</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

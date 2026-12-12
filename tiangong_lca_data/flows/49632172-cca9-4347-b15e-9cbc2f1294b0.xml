@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">flutianil (iso); (2z)-{[2-fluoro-5-(trifluoromethyl)phenyl]thio}[3-(2-methoxyphenyl)-1,3-thiazolidin-2-ylidene]acetonitrile</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

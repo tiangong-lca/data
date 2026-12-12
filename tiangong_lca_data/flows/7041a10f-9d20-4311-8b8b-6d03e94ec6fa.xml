@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">potassium sulfanylacetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;potassiummercaptoacetate;ktg;potassiumthioglycolate</common:synonyms>
+      <common:synonyms xml:lang="en">potassiummercaptoacetate;ktg;potassiumthioglycolate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

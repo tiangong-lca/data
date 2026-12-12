@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-hydroxy-2-methyl-1-phenylpropan-1-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

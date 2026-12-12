@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">beta,beta-carotene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;î²,î²-carotene;all-trans-b-carotin;betacarotin;provitamina</common:synonyms>
+      <common:synonyms xml:lang="en">î²,î²-carotene;all-trans-b-carotin;betacarotin;provitamina</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

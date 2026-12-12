@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>d6b2a151-7f78-4ec0-a5e3-2a28e4747428</common:UUID>
       <name>
-        <baseName xml:lang="en">2-tert -butyl-5-methylphenol</baseName>
+        <baseName xml:lang="en">2-tert-butyl-5-methylphenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;6-tert-butyl-m-cresol;1-tert-butyl-2-hydroxy-4-methylbenzene;2-(1.1-dimethylethyl)-5-methylphenol;2-tert-butyl-5-methylphenol;3-methyl-6-tert-butylphenol;4-tert-butyl-3-hydroxytoluene;m-cresol,monobutylated;mbm-k;o-tert-butyl-m-cresol</common:synonyms>
+      <common:synonyms xml:lang="en">6-tert-butyl-m-cresol;1-tert-butyl-2-hydroxy-4-methylbenzene;2-(1.1-dimethylethyl)-5-methylphenol;2-tert-butyl-5-methylphenol;3-methyl-6-tert-butylphenol;4-tert-butyl-3-hydroxytoluene;m-cresol,monobutylated;mbm-k;o-tert-butyl-m-cresol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

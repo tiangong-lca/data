@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butoxypolyglycol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;poly(oxy-1,2-ethanediyl),î±-butyl-ï?-hydroxy-;butoxypolyglycol;butoxypolyglycolbasic;butoxypolyglycolneutral;glycoletherhb</common:synonyms>
+      <common:synonyms xml:lang="en">poly(oxy-1,2-ethanediyl),î±-butyl-ï?-hydroxy-;butoxypolyglycol;butoxypolyglycolbasic;butoxypolyglycolneutral;glycoletherhb</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

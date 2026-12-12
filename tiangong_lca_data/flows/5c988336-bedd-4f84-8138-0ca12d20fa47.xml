@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl chlorocarbonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methylchloroformate;carbonochloridicacid,methylester;carbonochloridicacid,methylester(9ci);chlorameisensã¤ure-methylester;chlorocarbonicacidmethylester;chloroformate,methyl;chloroformicacidmethylester;formicacid,chloro-,methylester;formicacid,chloro-,methylester(6ci,8ci);methoxycarbonylchloride;methylcarbonochloridate;methylchlorocarbonate;methylchlorformiat;un1238</common:synonyms>
+      <common:synonyms xml:lang="en">methylchloroformate;carbonochloridicacid,methylester;carbonochloridicacid,methylester(9ci);chlorameisensã¤ure-methylester;chlorocarbonicacidmethylester;chloroformate,methyl;chloroformicacidmethylester;formicacid,chloro-,methylester;formicacid,chloro-,methylester(6ci,8ci);methoxycarbonylchloride;methylcarbonochloridate;methylchlorocarbonate;methylchlorformiat;un1238</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

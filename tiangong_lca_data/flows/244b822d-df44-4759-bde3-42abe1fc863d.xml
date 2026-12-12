@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,1&amp;#039;-biphenyl-4,4&amp;#039;-diamine;4,4&amp;#039;-diaminobiphenyl;benzidine;biphenyl-4,4&amp;#039;-ylenediamine;4-(4-aminophenyl)aniline;benzidine-</common:synonyms>
+      <common:synonyms xml:lang="en">1,1'-biphenyl-4,4'-diamine;4,4'-diaminobiphenyl;benzidine;biphenyl-4,4'-ylenediamine;4-(4-aminophenyl)aniline;benzidine-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

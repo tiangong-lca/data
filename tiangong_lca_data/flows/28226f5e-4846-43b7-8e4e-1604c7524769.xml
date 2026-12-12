@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">diphenyl(piperidin-4-yl)methanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;azacyclonol;alpha,alpha-diphenyl-4-piperidinemethanole</common:synonyms>
+      <common:synonyms xml:lang="en">azacyclonol;alpha,alpha-diphenyl-4-piperidinemethanole</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

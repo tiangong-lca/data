@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tin(ii) chloride (1:2)</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;tindichloride;fascat2004catalyst;stannouschloride;stannouschlorideanhydrous</common:synonyms>
+      <common:synonyms xml:lang="en">tindichloride;fascat2004catalyst;stannouschloride;stannouschlorideanhydrous</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

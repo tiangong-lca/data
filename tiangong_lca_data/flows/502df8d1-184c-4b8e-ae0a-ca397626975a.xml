@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ethanol, 2,2'-oxybis-, reaction products with ammonia, morpholine derivs. residues</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethanol,2,2&amp;#039;-oxybis-,reactionproductswithammonia,morpholinederivs.residues;ethanol,2,2&amp;#039;-oxybis-,reactionproductswithammonia,morpholinederivs.residuestheresiduumfromthereactionofdiethyleneglycolandammonia.itconsistspredominantlyofmorpholine-basedderivativessuchas[(aminoethoxy)ethyl]morpholine,[(hydroxyethoxy)ethyl]morpholine,3-morpholinone,and4,4&amp;#039;-(oxydi-2,1-ethanediyl)bis[morpholine].</common:synonyms>
+      <common:synonyms xml:lang="en">ethanol,2,2'-oxybis-,reactionproductswithammonia,morpholinederivs.residues;ethanol,2,2'-oxybis-,reactionproductswithammonia,morpholinederivs.residuestheresiduumfromthereactionofdiethyleneglycolandammonia.itconsistspredominantlyofmorpholine-basedderivativessuchas[(aminoethoxy)ethyl]morpholine,[(hydroxyethoxy)ethyl]morpholine,3-morpholinone,and4,4'-(oxydi-2,1-ethanediyl)bis[morpholine].</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

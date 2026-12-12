@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,9-bis(3,5-dimethylphenyl)isoquino[4',5',6':6,5,10]anthra[2,1,9-def]isoquinoline-1,3,8,10(2h,9h)-tetrone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,9-bis(3,5-dimethylphenyl)anthra[2,1,9-def:6,5,10-d&amp;#039;e&amp;#039;f&amp;#039;]diisoquinoline-1,3,8,10(2h,9h)-tetrone;3,4,9,10-perylenetetracarboxylic3,4:9,10-diimide,n,n&amp;#039;-di-3,5-xylyl-(6ci,7ci,8ci);anthra[2,1,9-def:6,5,10-d&amp;#039;e&amp;#039;f&amp;#039;]diisoquinoline-1,3,8,10(2h,9h)-tetrone,2,9-bis(3,5-dimethylphenyl)-(9ci);c.i.71137;c.i.pigmentred149;n,n&amp;#039;-bis(3&amp;#039;,5&amp;#039;-dimethylphenyl)perylene-3,4,9,10-dicarboimide;n,n&amp;#039;-bis(3,5-dimethylphenyl)-3,4:9,10-perylenebis(dicarboximide);n,n&amp;#039;-bis(3,5-dimethylphenyl)-3,4:9,10-perylenebis(dicarboxyimide);n,n&amp;#039;-di(3,5-xylyl)perylene-3,4:9,10-bis(dicarboximide);paliogenredk3580;pigmentred149</common:synonyms>
+      <common:synonyms xml:lang="en">2,9-bis(3,5-dimethylphenyl)anthra[2,1,9-def:6,5,10-d'e'f']diisoquinoline-1,3,8,10(2h,9h)-tetrone;3,4,9,10-perylenetetracarboxylic3,4:9,10-diimide,n,n'-di-3,5-xylyl-(6ci,7ci,8ci);anthra[2,1,9-def:6,5,10-d'e'f']diisoquinoline-1,3,8,10(2h,9h)-tetrone,2,9-bis(3,5-dimethylphenyl)-(9ci);c.i.71137;c.i.pigmentred149;n,n'-bis(3',5'-dimethylphenyl)perylene-3,4,9,10-dicarboimide;n,n'-bis(3,5-dimethylphenyl)-3,4:9,10-perylenebis(dicarboximide);n,n'-bis(3,5-dimethylphenyl)-3,4:9,10-perylenebis(dicarboxyimide);n,n'-di(3,5-xylyl)perylene-3,4:9,10-bis(dicarboximide);paliogenredk3580;pigmentred149</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,3,3,3-tetrafluoro-2-(trifluoromethyl)propanenitrile</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">gas oils (petroleum), hydrodesulfurized light vacuum</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;gasoils(petroleum),hydrodesulfurizedlightvacuum;gasoils(petroleum),hydrodesulfurizedlightvacuumacomplexcombinationofhydrocarbonsobtainedfromacatalytichydrodesulfurizationprocess.itconsistsofhydrocarbonshavingcarbonnumberspredominantlyintherangeofc13throughc30andboilingintherangeofapproximately230â°cto450â°c(446â°fto842â°f).</common:synonyms>
+      <common:synonyms xml:lang="en">gasoils(petroleum),hydrodesulfurizedlightvacuum;gasoils(petroleum),hydrodesulfurizedlightvacuumacomplexcombinationofhydrocarbonsobtainedfromacatalytichydrodesulfurizationprocess.itconsistsofhydrocarbonshavingcarbonnumberspredominantlyintherangeofc13throughc30andboilingintherangeofapproximately230â°cto450â°c(446â°fto842â°f).</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

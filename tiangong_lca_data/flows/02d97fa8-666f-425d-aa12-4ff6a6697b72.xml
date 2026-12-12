@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-acetylmorpholine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-acetylmorpholine;acetomorpholide;morpholine,4-acetyl-(6ci,7ci,8ci,9ci);n-acetylmorpholine</common:synonyms>
+      <common:synonyms xml:lang="en">4-acetylmorpholine;acetomorpholide;morpholine,4-acetyl-(6ci,7ci,8ci,9ci);n-acetylmorpholine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

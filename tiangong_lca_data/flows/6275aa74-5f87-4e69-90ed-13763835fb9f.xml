@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of 2h-pyran, tetrahydro-4-methyl-2-(2-methylpropyl)-, (2r,4r)-rel- and 2h-pyran, tetrahydro-4-methyl-2-(2-methylpropyl)-, (2r,4s)-rel-</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetrahydro-2-isobutyl-4-methyl-2h-pyran</common:synonyms>
+      <common:synonyms xml:lang="en">tetrahydro-2-isobutyl-4-methyl-2h-pyran</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

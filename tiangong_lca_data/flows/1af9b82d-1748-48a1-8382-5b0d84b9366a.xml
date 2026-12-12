@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ethylphenacemide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethylphenacemide</common:synonyms>
+      <common:synonyms xml:lang="en">ethylphenacemide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

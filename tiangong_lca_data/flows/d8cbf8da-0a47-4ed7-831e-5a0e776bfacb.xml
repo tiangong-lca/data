@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-[oxybis(ethane-2,1-diyloxy)]diethene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,1&amp;#039;-[oxybis(ethyleneoxy)]diethylene;1,1&amp;#039;-[oxybis(ethylenoxy)]diethylen;3,6,9-trioxaundeca-1,10-diene;bis[2-(vinyloxy)ethyl]ether;diaethylenglykol-divinylaether;diethyleneglycoldivinylether;divinylcarbitol;ethene,1,1&amp;#039;-[oxybis(2,1-ethanediyloxy)]bis-;ether,bis[2-(vinyloxy)ethyl];nsc6117;rapi-curedve2</common:synonyms>
+      <common:synonyms xml:lang="en">1,1'-[oxybis(ethyleneoxy)]diethylene;1,1'-[oxybis(ethylenoxy)]diethylen;3,6,9-trioxaundeca-1,10-diene;bis[2-(vinyloxy)ethyl]ether;diaethylenglykol-divinylaether;diethyleneglycoldivinylether;divinylcarbitol;ethene,1,1'-[oxybis(2,1-ethanediyloxy)]bis-;ether,bis[2-(vinyloxy)ethyl];nsc6117;rapi-curedve2</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

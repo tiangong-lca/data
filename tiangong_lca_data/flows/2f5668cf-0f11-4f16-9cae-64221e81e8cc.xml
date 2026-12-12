@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">5-amino-2-hydroxybenzoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;5-aminosalicylicacid;5-asa;mesalamine</common:synonyms>
+      <common:synonyms xml:lang="en">5-aminosalicylicacid;5-asa;mesalamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

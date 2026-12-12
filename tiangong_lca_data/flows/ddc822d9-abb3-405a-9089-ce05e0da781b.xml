@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-oxybis(3-methylbutane)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;diisopentylether;edia</common:synonyms>
+      <common:synonyms xml:lang="en">diisopentylether;edia</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,3-dimethylbutan-2-yl)({6-[(3,3-dimethylbutan-2-yl)amino]hexyl}amine)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethacure90;sd-10</common:synonyms>
+      <common:synonyms xml:lang="en">ethacure90;sd-10</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

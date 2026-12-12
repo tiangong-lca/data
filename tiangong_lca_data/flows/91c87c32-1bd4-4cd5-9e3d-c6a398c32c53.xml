@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>91c87c32-1bd4-4cd5-9e3d-c6a398c32c53</common:UUID>
       <name>
-        <baseName xml:lang="en">2-hexyl decanoic acid [4-(6-tert-butyl-7-chloro-1h- pyrazolo[1,5-b][1,2,4] triazol-2-yl) phenylcarbamoyl] methylester</baseName>
+        <baseName xml:lang="en">2-hexyl decanoic acid [4-(6-tert-butyl-7-chloro-1h-pyrazolo[1,5-b][1,2,4]triazol-2-yl) phenylcarbamoyl] methylester</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-hexyldecanoicacid[4-(6-tert-butyl-7-chloro-1h-pyrazolo[1,5-b][1,2,4]triazol-2-yl)phenylcarbamoyl]methylester;um-235</common:synonyms>
+      <common:synonyms xml:lang="en">2-hexyldecanoicacid[4-(6-tert-butyl-7-chloro-1h-pyrazolo[1,5-b][1,2,4]triazol-2-yl)phenylcarbamoyl]methylester;um-235</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1-dimethylpropyl hydroperoxide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tert-pentylhydroperoxide;trigonoxtahp</common:synonyms>
+      <common:synonyms xml:lang="en">tert-pentylhydroperoxide;trigonoxtahp</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

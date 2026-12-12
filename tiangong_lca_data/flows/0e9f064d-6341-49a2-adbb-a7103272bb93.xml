@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2-difluoro-benzo[1,3]dioxole-4-carbaldehyde</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;df-aldehyde;dfa</common:synonyms>
+      <common:synonyms xml:lang="en">df-aldehyde;dfa</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

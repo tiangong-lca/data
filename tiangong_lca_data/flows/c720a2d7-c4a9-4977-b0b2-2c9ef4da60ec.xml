@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl [3-(acetyloxy)-2-pentylcyclopent-2-en-1-yl]acetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-cyclopentene-1-aceticacid,3-hydroxy-2-pentyl-,methylesteracetate;pskast1</common:synonyms>
+      <common:synonyms xml:lang="en">2-cyclopentene-1-aceticacid,3-hydroxy-2-pentyl-,methylesteracetate;pskast1</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

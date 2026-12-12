@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dipotassium thiosulfate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;potassiumthiosulphate;dipotassiumthiosulfate;kaliumthiosulfat</common:synonyms>
+      <common:synonyms xml:lang="en">potassiumthiosulphate;dipotassiumthiosulfate;kaliumthiosulfat</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

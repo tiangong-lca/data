@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrocarbon waxes (petroleum), hydrotreated microcryst.</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;hydrocarbonwaxes(petroleum),hydrotreatedmicrocryst.;hydrocarbonwaxes(petroleum),hydrotreatedmicrocryst.acomplexcombinationofhydrocarbonsobtainedbytreatingapetroleummicrocrystallinewaxwithhydrogeninthepresenceofacatalyst.itconsistspredominantlyoflong,branchedchainhydrocarbonshavingcarbonnumberspredominantlyintherangeofc25throughc50.;sasolwax</common:synonyms>
+      <common:synonyms xml:lang="en">hydrocarbonwaxes(petroleum),hydrotreatedmicrocryst.;hydrocarbonwaxes(petroleum),hydrotreatedmicrocryst.acomplexcombinationofhydrocarbonsobtainedbytreatingapetroleummicrocrystallinewaxwithhydrogeninthepresenceofacatalyst.itconsistspredominantlyoflong,branchedchainhydrocarbonshavingcarbonnumberspredominantlyintherangeofc25throughc50.;sasolwax</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

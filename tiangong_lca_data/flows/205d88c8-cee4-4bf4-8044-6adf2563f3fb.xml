@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-(4-acetamidophenyl)-4-[(5-carbamoyl-2-chlorophenyl)diazenyl]-3-hydroxy-2-naphthamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n-[4-(acetylamino)phenyl]-4-[[5-(aminocarbonyl)-2-chlorophenyl]azo]-3-hydroxynaphthalene-2-carboxamide</common:synonyms>
+      <common:synonyms xml:lang="en">n-[4-(acetylamino)phenyl]-4-[[5-(aminocarbonyl)-2-chlorophenyl]azo]-3-hydroxynaphthalene-2-carboxamide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

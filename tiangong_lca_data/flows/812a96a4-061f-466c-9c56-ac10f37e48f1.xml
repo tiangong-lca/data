@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-heptylphenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phenol,heptylderivs.</common:synonyms>
+      <common:synonyms xml:lang="en">phenol,heptylderivs.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-aminobutanedioic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;acidd,l-aspart</common:synonyms>
+      <common:synonyms xml:lang="en">acidd,l-aspart</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

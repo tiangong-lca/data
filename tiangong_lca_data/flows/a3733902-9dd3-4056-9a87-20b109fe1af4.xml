@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">crude tall oil soap (tos)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;talloil,sodiumsalt;blackliquorsoap;crudetalloilsoap;crudetalloilsoap(ctos);talloilsoap;tallã¶lseife</common:synonyms>
+      <common:synonyms xml:lang="en">talloil,sodiumsalt;blackliquorsoap;crudetalloilsoap;crudetalloilsoap(ctos);talloilsoap;tallã¶lseife</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

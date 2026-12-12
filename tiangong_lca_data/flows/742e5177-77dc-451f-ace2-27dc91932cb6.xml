@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4,4'-propane-2,2-diyldiphenol, polymer with 2-methyloxirane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4,4&amp;#039;-isopropylidenediphenol,propoxylated;4,4&amp;#039;-isopropylidenediphenol,propoxylated1-4.5molespropoxylated;4,4&amp;#039;-propane-2,2-diyldiphenol,polymerwith2-methyloxirane1-4.5molespropoxylated;agodiol;bicom03po;dianol;simulsolothernamesphenol,4,4&amp;#039;-(1-methylethylidene)bis-,polymerwith2-methyloxirane;phenol,4,4&amp;#039;-(1-methylethylidene)bis-,polymerwithmethyloxirane;phenol,4-4(1-methylethylidene)bis-,polymerwithmethyloxirane;poly[oxy(methyl-1,2-ethanediyl)],î±,î±&amp;#039;-[(1-methylethylidene)di-4,1-phenylene]bis[ï?-hydroxy-</common:synonyms>
+      <common:synonyms xml:lang="en">4,4'-isopropylidenediphenol,propoxylated;4,4'-isopropylidenediphenol,propoxylated1-4.5molespropoxylated;4,4'-propane-2,2-diyldiphenol,polymerwith2-methyloxirane1-4.5molespropoxylated;agodiol;bicom03po;dianol;simulsolothernamesphenol,4,4'-(1-methylethylidene)bis-,polymerwith2-methyloxirane;phenol,4,4'-(1-methylethylidene)bis-,polymerwithmethyloxirane;phenol,4-4(1-methylethylidene)bis-,polymerwithmethyloxirane;poly[oxy(methyl-1,2-ethanediyl)],î±,î±'-[(1-methylethylidene)di-4,1-phenylene]bis[ï?-hydroxy-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

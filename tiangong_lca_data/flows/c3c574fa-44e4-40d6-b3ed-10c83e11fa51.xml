@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cyclohexane-1,4-diyldimethanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyclohex-1,4-ylenedimethanol;1,4-bis(hydroxymethyl)cyclohexane;1,4-cyclohexanedimethanol;1,4-dimethylolcyclohexane;ae-2030;ae-2130;ae-2150;ae-2230;chdm;cyclohexane-1,4-dimethanol;gc-0700;gc-0730;skychdm;skygreen</common:synonyms>
+      <common:synonyms xml:lang="en">cyclohex-1,4-ylenedimethanol;1,4-bis(hydroxymethyl)cyclohexane;1,4-cyclohexanedimethanol;1,4-dimethylolcyclohexane;ae-2030;ae-2130;ae-2150;ae-2230;chdm;cyclohexane-1,4-dimethanol;gc-0700;gc-0730;skychdm;skygreen</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

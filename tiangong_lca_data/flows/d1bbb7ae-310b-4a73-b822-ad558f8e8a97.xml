@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,20-dichloro-13,31-diethyl-4,22-dioxa-13,18,31,36-tetraazanonacyclo[19.15.0.0³,¹⁹.0⁵,¹⁷.0⁶,¹⁴.0⁷,¹².0²³,³⁵.0²⁴,³².0²⁵,³⁰]hexatriaconta-1(36),2,5,7(12),8,10,14,16,18,20,23(35),24(32),25,27,29,33-hexadecaene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;diindolo[2,3-c:2&amp;#039;,3&amp;#039;-n]triphenodioxazine,9,19-dichloro-5,15-diethyl-5,15-dihydro-;fastogensuperviolet;gafastvoilet23;pigmentviolet23;pigmentvoilet23;violet23othernamesc.i.pigmentviolet23</common:synonyms>
+      <common:synonyms xml:lang="en">diindolo[2,3-c:2',3'-n]triphenodioxazine,9,19-dichloro-5,15-diethyl-5,15-dihydro-;fastogensuperviolet;gafastvoilet23;pigmentviolet23;pigmentvoilet23;violet23othernamesc.i.pigmentviolet23</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

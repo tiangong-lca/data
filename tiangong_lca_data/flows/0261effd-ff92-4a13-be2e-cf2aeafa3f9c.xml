@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium;1,3,7,9-tetratert-butyl-11-oxido-5h-benzo[d][1,3,2]benzodioxaphosphocine 11-oxide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,4,8,10-tetra(tert-butyl)-6-hydroxy-12h-dibenzo[d,g][1,3,2]dioxaphosphocin6-oxide,sodiumsalt;adkstabna-11</common:synonyms>
+      <common:synonyms xml:lang="en">2,4,8,10-tetra(tert-butyl)-6-hydroxy-12h-dibenzo[d,g][1,3,2]dioxaphosphocin6-oxide,sodiumsalt;adkstabna-11</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

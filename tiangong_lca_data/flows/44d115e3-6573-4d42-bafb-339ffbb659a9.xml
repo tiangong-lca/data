@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-[(1z)-[(cyclopropylmethoxy)imino][2,3-difluoro-6-(trifluoromethyl)phenyl]methyl]-2-phenylacetamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzeneacetamide,n-[[(cyclopropylmethoxy)amino][2,3-difluoro-6-(trifluoromethyl)phenyl]methylene]-,[n(z)]-othernames(z)-n-[[(cyclopropylmethoxy)amino][2,3-difluoro-6-(trifluoromethyl)phenyl]methylene]benzeneacetamide;cyflufenamid</common:synonyms>
+      <common:synonyms xml:lang="en">benzeneacetamide,n-[[(cyclopropylmethoxy)amino][2,3-difluoro-6-(trifluoromethyl)phenyl]methylene]-,[n(z)]-othernames(z)-n-[[(cyclopropylmethoxy)amino][2,3-difluoro-6-(trifluoromethyl)phenyl]methylene]benzeneacetamide;cyflufenamid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

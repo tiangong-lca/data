@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sulfonic acids, c10-c21-alkane, ph-esters</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sulfonicacids,c10-21-alkane,phesters;asep;mesamoll;mesamollii</common:synonyms>
+      <common:synonyms xml:lang="en">sulfonicacids,c10-21-alkane,phesters;asep;mesamoll;mesamollii</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

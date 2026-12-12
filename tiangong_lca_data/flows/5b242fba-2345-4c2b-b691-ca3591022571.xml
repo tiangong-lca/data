@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">10,13-dimethyl-1,6,7,8,9,10,11,12,13,14,15,16-dodecahydro-3'h-spiro[cyclopenta[a]phenanthrene-17,2'-furan]-3,5'(2h,4'h)-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3-oxopregn-4-ene-21,17î±-carbolactone;zk57564</common:synonyms>
+      <common:synonyms xml:lang="en">3-oxopregn-4-ene-21,17î±-carbolactone;zk57564</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

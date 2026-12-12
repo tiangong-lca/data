@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hexadecyl chlorocarbonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hexadecylchloroformate;carbonochloridicacid,hexadecylester(9ci);cetylchloroformate;cetylchlorformiat;chloroformicacidcetylester;formicacid,chloro-,hexadecylester(6ci);n-hexadecylchloroformate;palmityloxycarbonylchloride</common:synonyms>
+      <common:synonyms xml:lang="en">hexadecylchloroformate;carbonochloridicacid,hexadecylester(9ci);cetylchloroformate;cetylchlorformiat;chloroformicacidcetylester;formicacid,chloro-,hexadecylester(6ci);n-hexadecylchloroformate;palmityloxycarbonylchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-tert-butyl-4-vinylbenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;p-tert-butylstyrene</common:synonyms>
+      <common:synonyms xml:lang="en">p-tert-butylstyrene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

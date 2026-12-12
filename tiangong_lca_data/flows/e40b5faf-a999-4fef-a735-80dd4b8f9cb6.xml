@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">aryl substituted aryl substituted aryl triazin</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phenol,2-[4-(4-ethoxyphenyl)-6-phenyl-1,3,5-triazin-2-yl]-;notyetknownothernames2-[4-(4-ethoxy-phenyl)-6-phenyl-[1,3,5]triazin-2-yl]-phenol</common:synonyms>
+      <common:synonyms xml:lang="en">phenol,2-[4-(4-ethoxyphenyl)-6-phenyl-1,3,5-triazin-2-yl]-;notyetknownothernames2-[4-(4-ethoxy-phenyl)-6-phenyl-[1,3,5]triazin-2-yl]-phenol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

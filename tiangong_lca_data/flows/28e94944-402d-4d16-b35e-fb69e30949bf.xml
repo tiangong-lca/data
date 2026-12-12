@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,5-dimethylthio-2,4-(or 2,6-)toluenediamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;6-methyl-2,4-bis(methylthio)phenylene-1,3-diamine;amixtureof:3,5-dimethylthio-2,4-toluenediamine;3,5-dimethylthio-2,6-toluenediamine;21az76;dm-c-tda;dmtda;ethacure(r)300curative</common:synonyms>
+      <common:synonyms xml:lang="en">6-methyl-2,4-bis(methylthio)phenylene-1,3-diamine;amixtureof:3,5-dimethylthio-2,4-toluenediamine;3,5-dimethylthio-2,6-toluenediamine;21az76;dm-c-tda;dmtda;ethacure(r)300curative</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-isocyanato-3-methylbenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;m-tolylisocyanate;3-methylphenylisocyanat</common:synonyms>
+      <common:synonyms xml:lang="en">m-tolylisocyanate;3-methylphenylisocyanat</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

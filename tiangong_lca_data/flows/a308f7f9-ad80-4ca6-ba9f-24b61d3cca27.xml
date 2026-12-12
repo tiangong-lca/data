@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(3-ethyloxetan-3-yl)methanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3-ethyloxetane-3-methanol;aronoxetaneoxt-101</common:synonyms>
+      <common:synonyms xml:lang="en">3-ethyloxetane-3-methanol;aronoxetaneoxt-101</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

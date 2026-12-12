@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">distillates (petroleum), hydrotreated light catalytic cracked</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;distillates(petroleum),hydrotreatedlightcatalyticcracked;distillates(petroleum),hydrotreatedlightcatalyticcrackedacomplexcombinationofhydrocarbonsobtainedbytreatingapetroleumfractionwithhydrogeninthepresenceofacatalyst.</common:synonyms>
+      <common:synonyms xml:lang="en">distillates(petroleum),hydrotreatedlightcatalyticcracked;distillates(petroleum),hydrotreatedlightcatalyticcrackedacomplexcombinationofhydrocarbonsobtainedbytreatingapetroleumfractionwithhydrogeninthepresenceofacatalyst.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

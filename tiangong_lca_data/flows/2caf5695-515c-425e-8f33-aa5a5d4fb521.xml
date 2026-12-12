@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>2caf5695-515c-425e-8f33-aa5a5d4fb521</common:UUID>
       <name>
-        <baseName xml:lang="en">dodecyl octadec-9-enoate/nfatty acids, c16, c18 and c18-unsaturated dodecyl esters</baseName>
+        <baseName xml:lang="en">dodecyl octadec-9-enoate; fatty acids, c16, c18 and c18-unsaturated dodecyl esters</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dodecyloleate;rofacerlo</common:synonyms>
+      <common:synonyms xml:lang="en">dodecyloleate;rofacerlo</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

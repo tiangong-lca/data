@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-(2,2-difluoroethoxy)-n-{5,8-dimethoxy-[1,2,4]triazolo[1,5-c]pyrimidin-2-yl}-6-(trifluoromethyl)benzene-1-sulfonamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzenesulfonamide,2-(2,2-difluoroethoxy)-n-(5,8-dimethoxy[1,2,4]triazolo[1,5-c]pyrimidin-2-yl)-6-(trifluoromethyl)-othernames2-(2,2-difluoroethoxy)-n-(5,8-dimethoxy[1,2,4]triazolo[1,5-c]pyrimidin-2-yl)-6-(trifluoromethyl)benzenesulfonamide;penoxsulam</common:synonyms>
+      <common:synonyms xml:lang="en">benzenesulfonamide,2-(2,2-difluoroethoxy)-n-(5,8-dimethoxy[1,2,4]triazolo[1,5-c]pyrimidin-2-yl)-6-(trifluoromethyl)-othernames2-(2,2-difluoroethoxy)-n-(5,8-dimethoxy[1,2,4]triazolo[1,5-c]pyrimidin-2-yl)-6-(trifluoromethyl)benzenesulfonamide;penoxsulam</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

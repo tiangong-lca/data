@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">propane-1,2,3-triyl triacetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;triacetin;1,2,3-propanetrioltriacetate;acetinetplxs51035;edenorgta;glyceryltriacetate;palmester;triacetinfcc;triacetinh;triacetinp;triacetinphep;triacetinphusp;triacetins</common:synonyms>
+      <common:synonyms xml:lang="en">triacetin;1,2,3-propanetrioltriacetate;acetinetplxs51035;edenorgta;glyceryltriacetate;palmester;triacetinfcc;triacetinh;triacetinp;triacetinphep;triacetinphusp;triacetins</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

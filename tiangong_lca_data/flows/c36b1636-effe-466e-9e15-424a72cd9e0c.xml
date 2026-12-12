@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">potassium bromide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;potassiumbromide</common:synonyms>
+      <common:synonyms xml:lang="en">potassiumbromide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

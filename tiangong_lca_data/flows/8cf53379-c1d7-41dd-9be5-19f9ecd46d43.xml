@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction product of oleic acid and 2-(2-aminoethylamino)ethanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-(2-heptadec-8-enyl-2-imidazolin-1-yl)ethanol;amineo</common:synonyms>
+      <common:synonyms xml:lang="en">2-(2-heptadec-8-enyl-2-imidazolin-1-yl)ethanol;amineo</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

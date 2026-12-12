@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">bicyclo[1.1.1]diboroxane</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;boricoxide;diborontrioxide;anhydrousboricacid;boriumoxide;boroglass;boronoxide;boropowder;seesection3.4fortradenameonthemixturescontainingthesubstance</common:synonyms>
+      <common:synonyms xml:lang="en">boricoxide;diborontrioxide;anhydrousboricacid;boriumoxide;boroglass;boronoxide;boropowder</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

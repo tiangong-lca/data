@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-(diethylamino)-6-methylpyrimidin-4-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-(diethylamino)-6-methyl-1h-pyrimidin-4-one;2-(diethylamino)-6-methyl-1h-pyrimidin-4-on;2-diethylamino-4-hydroxy-6-methyl-pyrimidin;pyrimidin</common:synonyms>
+      <common:synonyms xml:lang="en">2-(diethylamino)-6-methyl-1h-pyrimidin-4-one;2-(diethylamino)-6-methyl-1h-pyrimidin-4-on;2-diethylamino-4-hydroxy-6-methyl-pyrimidin;pyrimidin</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

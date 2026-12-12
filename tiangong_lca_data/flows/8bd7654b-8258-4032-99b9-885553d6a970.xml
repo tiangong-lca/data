@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">diphenyl disulphide</baseName>
 </name>
-      <common:synonyms xml:lang="en">diphenyldisulphide;(phenyldisulfanyl)benzene;1,1&amp;#039;-disulfanediyldibenzene;diphenyldisulfide;phenyldisulfide;(Phenyldisulfanyl)benzene;1,1'-dithiodibenzene;AC1L21Q3;AC1Q1HHW;AKOS000120953;Biphenyl disulfide;DIPHENYL DISULFIDE;Disulfide diphenyl;Disulfide, diphenyl;P0167;Phenyl disulfide;Phenyldithiobenzene;SBB061102;SMR000059177;USAF E-1;phenyl disulphide;phenyldisulfanyl-benzene</common:synonyms>
+      <common:synonyms xml:lang="en">diphenyldisulphide;(phenyldisulfanyl)benzene;1,1'-disulfanediyldibenzene;diphenyldisulfide;phenyldisulfide;(Phenyldisulfanyl)benzene;1,1'-dithiodibenzene;AC1L21Q3;AC1Q1HHW;AKOS000120953;Biphenyl disulfide;DIPHENYL DISULFIDE;Disulfide diphenyl;Disulfide, diphenyl;P0167;Phenyl disulfide;Phenyldithiobenzene;SBB061102;SMR000059177;USAF E-1;phenyl disulphide;phenyldisulfanyl-benzene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

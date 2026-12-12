@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">copper(ii) sulphide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;coppersulphide</common:synonyms>
+      <common:synonyms xml:lang="en">coppersulphide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

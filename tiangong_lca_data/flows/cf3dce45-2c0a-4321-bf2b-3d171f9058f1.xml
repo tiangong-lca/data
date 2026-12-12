@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(1,1-dimethylpropyl)benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tert-pentylbenzene</common:synonyms>
+      <common:synonyms xml:lang="en">tert-pentylbenzene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

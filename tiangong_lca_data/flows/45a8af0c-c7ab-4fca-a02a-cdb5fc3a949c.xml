@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">l-alanine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;l-alanine</common:synonyms>
+      <common:synonyms xml:lang="en">l-alanine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

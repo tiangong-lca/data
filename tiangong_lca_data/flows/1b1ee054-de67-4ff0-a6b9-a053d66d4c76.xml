@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>1b1ee054-de67-4ff0-a6b9-a053d66d4c76</common:UUID>
       <name>
-        <baseName xml:lang="en">benzoic acid, 4-[ (1-oxodecyl) oxy]-</baseName>
+        <baseName xml:lang="en">benzoic acid, 4-[(1-oxodecyl)oxy]-</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzoicacid,4-[(1-oxodecyl)oxy]-</common:synonyms>
+      <common:synonyms xml:lang="en">benzoicacid,4-[(1-oxodecyl)oxy]-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fuel gases, refinery</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;fuelgases,refinery;fuelgases,refineryacomplexcombinationoflightgasesconsistingofhydrogenandhydrocarbonshavingcarbonnumberspredominantlyintherangeofc1throughc5.</common:synonyms>
+      <common:synonyms xml:lang="en">fuelgases,refinery;fuelgases,refineryacomplexcombinationoflightgasesconsistingofhydrogenandhydrocarbonshavingcarbonnumberspredominantlyintherangeofc1throughc5.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

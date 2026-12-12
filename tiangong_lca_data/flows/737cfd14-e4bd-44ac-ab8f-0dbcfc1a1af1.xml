@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-(2,3-dimethylbutane-2,3-diyl)dibenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,1&amp;#039;-(1,1,2,2-tetramethylethylene)dibenzene;ccdfb</common:synonyms>
+      <common:synonyms xml:lang="en">1,1'-(1,1,2,2-tetramethylethylene)dibenzene;ccdfb</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

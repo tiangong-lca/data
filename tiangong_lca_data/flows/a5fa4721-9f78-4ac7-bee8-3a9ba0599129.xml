@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2',4,4'-tetrachlorobiphenyl</baseName>
 </name>
-      <common:synonyms xml:lang="en">2,2&amp;#039;,4,4&amp;#039;-tetrachlorobiphenyl;4,4&amp;#039;2,4-dichloro-1-(2,4-dichlorophenyl)benzene;1,1'-Biphenyl, 2,2',4,4'-tetrachloro-;2,2',4,4'-TeCB;2,2',4,4'-Tetrachloro-1,1'-biphenyl;2,2',4,4'-Tetrachlorodiphenyl;2,4,2',4'-TCB;2,4,2',4'-Tetrachlorobiphenyl;24-TCB;AC1L29AW;Biphenyl, 2,2',4,4'-tetrachloro-;Hexapotassium dihydrogen (hexane-1,6-diylbis(nitrilobis(methylene)))tetrakisphosphonate;PCB 47</common:synonyms>
+      <common:synonyms xml:lang="en">2,2',4,4'-tetrachlorobiphenyl;4,4'2,4-dichloro-1-(2,4-dichlorophenyl)benzene;1,1'-Biphenyl, 2,2',4,4'-tetrachloro-;2,2',4,4'-TeCB;2,2',4,4'-Tetrachloro-1,1'-biphenyl;2,2',4,4'-Tetrachlorodiphenyl;2,4,2',4'-TCB;2,4,2',4'-Tetrachlorobiphenyl;24-TCB;AC1L29AW;Biphenyl, 2,2',4,4'-tetrachloro-;Hexapotassium dihydrogen (hexane-1,6-diylbis(nitrilobis(methylene)))tetrakisphosphonate;PCB 47</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

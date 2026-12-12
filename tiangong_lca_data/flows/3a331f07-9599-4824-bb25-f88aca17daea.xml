@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dimoxystrobin (iso); (2e)-2-{2-[(2,5-dimethylphenoxy)methyl]phenyl}-2-(methoxyimino)-n-methylacetamide; (e)-2-(methoxyimino)-n-methyl-2-[a-(2,5-xylyloxy)-o-tolyl]acetamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

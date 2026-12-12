@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrocarbons, c4</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;hydrocarbons,c4;petroleumgas;butaan;butane;butanecommercial;butanehighbutadiene;butaneincorrect/offspec;butanelowbutadiene;buten;butylene;c4fraction;c4frakce;c4hydrocarbons;c4lpg;crackedbutane;crackedc4;crc4;gazdepã©troleliquã©fiã©;gazliquã©fiã©butane;hydrocarbons(chemicalcategory);hydrocarbons,c-4;hydrocarbons,c4andc4-unsatd.;kohlenwasserstoffe,c4-;lpg;lpg,gpl;mercaptanenrichedc4;olefin;raffinat2</common:synonyms>
+      <common:synonyms xml:lang="en">hydrocarbons,c4;petroleumgas;butaan;butane;butanecommercial;butanehighbutadiene;butaneincorrect/offspec;butanelowbutadiene;buten;butylene;c4fraction;c4frakce;c4hydrocarbons;c4lpg;crackedbutane;crackedc4;crc4;gazdepã©troleliquã©fiã©;gazliquã©fiã©butane;hydrocarbons(chemicalcategory);hydrocarbons,c-4;hydrocarbons,c4andc4-unsatd.;kohlenwasserstoffe,c4-;lpg;lpg,gpl;mercaptanenrichedc4;olefin;raffinat2</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

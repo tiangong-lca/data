@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-(methylsulfonyl)-2-nitrobenzoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzoicacid,4-(methylsulfonyl)-2-nitro-;2-nitro-4(methanesulfonyl)benzoicacid;meso-acid;nitro-mesulba;nmbsa;nmsbaothernames2-nitro-4-methylsulfonylbenzoicacid;nmsba</common:synonyms>
+      <common:synonyms xml:lang="en">benzoicacid,4-(methylsulfonyl)-2-nitro-;2-nitro-4(methanesulfonyl)benzoicacid;meso-acid;nitro-mesulba;nmbsa;nmsbaothernames2-nitro-4-methylsulfonylbenzoicacid;nmsba</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

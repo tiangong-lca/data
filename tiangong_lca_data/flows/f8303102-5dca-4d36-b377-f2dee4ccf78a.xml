@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ethane-1,2-diyl dinitrate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethylenedinitrate;ethyleneglycoldinitrate;1,2-ethanedioldinitrate;amonite;egdn;elexit;ethylenenitrate;gelatina;glycoldinitrate;nitroglycol;nitroglykol;riodin;rioseis;supergel;wetter</common:synonyms>
+      <common:synonyms xml:lang="en">ethylenedinitrate;ethyleneglycoldinitrate;1,2-ethanedioldinitrate;amonite;egdn;elexit;ethylenenitrate;gelatina;glycoldinitrate;nitroglycol;nitroglykol;riodin;rioseis;supergel;wetter</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

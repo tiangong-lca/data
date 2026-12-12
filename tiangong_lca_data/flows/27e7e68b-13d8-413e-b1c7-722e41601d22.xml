@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,3-dimethyloxirane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,3-epoxybutane</common:synonyms>
+      <common:synonyms xml:lang="en">2,3-epoxybutane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">mestranol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;mestranol</common:synonyms>
+      <common:synonyms xml:lang="en">mestranol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

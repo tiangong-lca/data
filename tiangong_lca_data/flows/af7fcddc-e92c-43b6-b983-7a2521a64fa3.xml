@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">daoda</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;daoda</common:synonyms>
+      <common:synonyms xml:lang="en">daoda</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

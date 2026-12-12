@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>2125a108-e0a6-457b-85e6-8f4e3cac1a46</common:UUID>
       <name>
-        <baseName xml:lang="en">benzyl-c12-14-alkyldimethylammonium chlorides /n</baseName>
+        <baseName xml:lang="en">benzyl-c12-14-alkyldimethylammonium chlorides</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;pr-1107a;pr-4951;pr-9010</common:synonyms>
+      <common:synonyms xml:lang="en">pr-1107a;pr-4951;pr-9010</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-[(3-aminopropyl)imino]diethanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n-(3-aminopropyl)iminodiethanol</common:synonyms>
+      <common:synonyms xml:lang="en">n-(3-aminopropyl)iminodiethanol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-paraffins с10-с20, wide fraction.</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;paraffins(petroleum),normalc&amp;gt;10;paraffins(petroleum),normalc&amp;gt;10acombinationofnormalparaffinshavingcarbonnumberspredominantlygreaterthanc10obtainedbyureaadductionormolecularsieveprocesses.;n-paraffinc10-c20</common:synonyms>
+      <common:synonyms xml:lang="en">paraffins(petroleum),normalc&gt;10;paraffins(petroleum),normalc&gt;10acombinationofnormalparaffinshavingcarbonnumberspredominantlygreaterthanc10obtainedbyureaadductionormolecularsieveprocesses.;n-paraffinc10-c20</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

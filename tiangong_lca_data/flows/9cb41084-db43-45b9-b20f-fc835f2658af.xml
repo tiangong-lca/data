@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium sulfanylacetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiummercaptoacetate;natg;rm155sodiumthioglycolate,bacteriologicalgrade;sodiumthioglycolate</common:synonyms>
+      <common:synonyms xml:lang="en">sodiummercaptoacetate;natg;rm155sodiumthioglycolate,bacteriologicalgrade;sodiumthioglycolate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

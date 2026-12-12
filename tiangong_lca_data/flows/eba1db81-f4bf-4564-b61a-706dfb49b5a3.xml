@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">syrups, hydrolyzed starch, hydrogenated</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;syrups,corn,hydrogenated;maltilite;maltitol55/75;maltitol72/75;maltitol75/75;merisorb;meritol;sorbitollgk;sorbitollgk-lc;sorbitollgk-m</common:synonyms>
+      <common:synonyms xml:lang="en">syrups,corn,hydrogenated;maltilite;maltitol55/75;maltitol72/75;maltitol75/75;merisorb;meritol;sorbitollgk;sorbitollgk-lc;sorbitollgk-m</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

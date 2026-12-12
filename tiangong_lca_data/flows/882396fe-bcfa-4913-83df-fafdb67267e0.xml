@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction product of 4-methylaniline and 2-methyloxirane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,1&amp;#039;-(p-tolylimino)dipropan-2-ol;2-propanol,1,1&amp;#039;-(p-tolylimino)di-(7ci);2-propanol,1,1&amp;#039;-[(4-methylphenyl)imino]bis-(9ci);diisopropanol-p-toluidine;n,n-bis(2-hydroxypropyl)-p-toluidine</common:synonyms>
+      <common:synonyms xml:lang="en">1,1'-(p-tolylimino)dipropan-2-ol;2-propanol,1,1'-(p-tolylimino)di-(7ci);2-propanol,1,1'-[(4-methylphenyl)imino]bis-(9ci);diisopropanol-p-toluidine;n,n-bis(2-hydroxypropyl)-p-toluidine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

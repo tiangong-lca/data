@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-aminobenzamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;p-aminobenzamide;p-aminobenzamid</common:synonyms>
+      <common:synonyms xml:lang="en">p-aminobenzamide;p-aminobenzamid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

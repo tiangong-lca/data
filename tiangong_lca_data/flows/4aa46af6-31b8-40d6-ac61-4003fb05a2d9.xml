@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>4aa46af6-31b8-40d6-ac61-4003fb05a2d9</common:UUID>
       <name>
-        <baseName xml:lang="en">nitriles c16, c18/n</baseName>
+        <baseName xml:lang="en">nitriles c16, c18</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;nitriles,c16-18;nitriles,c16-18thissubstanceisidentifiedbysdasubstancename:c16-c18alkylnitrileandsdareportingnumber:19-039-00.</common:synonyms>
+      <common:synonyms xml:lang="en">nitriles,c16-18;nitriles,c16-18thissubstanceisidentifiedbysdasubstancename:c16-c18alkylnitrileandsdareportingnumber:19-039-00.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methylene bis(thiocyanate)</baseName>
 </name>
-      <common:synonyms xml:lang="en">methylenedithiocyanate;methylenedithiocyanateothernamesmethylenedithiocyanate;thiocyanicacid,c,c&amp;#039;-methyleneester;dithiocyanatomethan;methylenebis(thiocyanate);{[(cyanosulfanyl)methyl]sulfanyl}carbonitrile;AC1L2L26;CP 17879;Dithiocyanatomethane;I14-5834;METHYLENE THIOCYANATE;Methane, dithiocyanato-;Methylendirhodanid;Methylendithiokyanat;Methylene Bisthiocyanate;Methylene dithiocyanate;Methylenebis(thiocyanate);Methylenedirhodanid;Methylenedirhodanide;Nalco D-1994;Nalfloc N 206;Proxel MB;SMR000778018;Thiocyanic acid, C,C'-methylene ester;Thiocyanic acid, methylene ester;V 709;thiocyanatomethyl thiocyanate</common:synonyms>
+      <common:synonyms xml:lang="en">methylenedithiocyanate;methylenedithiocyanateothernamesmethylenedithiocyanate;thiocyanicacid,c,c'-methyleneester;dithiocyanatomethan;methylenebis(thiocyanate);{[(cyanosulfanyl)methyl]sulfanyl}carbonitrile;AC1L2L26;CP 17879;Dithiocyanatomethane;I14-5834;METHYLENE THIOCYANATE;Methane, dithiocyanato-;Methylendirhodanid;Methylendithiokyanat;Methylene Bisthiocyanate;Methylene dithiocyanate;Methylenebis(thiocyanate);Methylenedirhodanid;Methylenedirhodanide;Nalco D-1994;Nalfloc N 206;Proxel MB;SMR000778018;Thiocyanic acid, C,C'-methylene ester;Thiocyanic acid, methylene ester;V 709;thiocyanatomethyl thiocyanate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

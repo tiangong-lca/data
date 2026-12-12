@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl 4-methylbenzoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methylp-toluate</common:synonyms>
+      <common:synonyms xml:lang="en">methylp-toluate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

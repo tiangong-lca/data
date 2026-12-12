@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>16e137fb-f73e-47ce-a85a-25a7569b3a20</common:UUID>
       <name>
-        <baseName xml:lang="en">7,7´-{propane-1,3-diylbis[imino(6-fluoro- heteromonocycldiyl)imino[2-substituted-4,1- phenylene]diazene-2,1-diyl]}dinaphthalene-polysulfonic acid, sodium salt</baseName>
+        <baseName xml:lang="en">7,7´-{propane-1,3-diylbis[imino(6-fluoro-heteromonocycldiyl)imino[2-substituted-4,1-phenylene]diazene-2,1-diyl]}dinaphthalene-polysulfonic acid, sodium salt</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fat41&amp;#039;018</common:synonyms>
+      <common:synonyms xml:lang="en">fat41'018</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-({[(tert-butylperoxy)carbonyl]oxy}methyl)heptane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;oo-tert-butylo-(2-ethylhexyl)peroxycarbonate;novipermc1;trigonox117</common:synonyms>
+      <common:synonyms xml:lang="en">oo-tert-butylo-(2-ethylhexyl)peroxycarbonate;novipermc1;trigonox117</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

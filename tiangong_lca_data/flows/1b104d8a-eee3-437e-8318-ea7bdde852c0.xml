@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dipentaerythritol hexaesters of 3,5,5-trimethylhexanoic, n-decanoic, n-heptanoic, and n-octanoic acids</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c5-10,esterswithdipentaerythritol</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c5-10,esterswithdipentaerythritol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

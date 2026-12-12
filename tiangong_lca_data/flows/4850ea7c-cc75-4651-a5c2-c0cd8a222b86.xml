@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">silver nitrate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;silvernitrate</common:synonyms>
+      <common:synonyms xml:lang="en">silvernitrate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

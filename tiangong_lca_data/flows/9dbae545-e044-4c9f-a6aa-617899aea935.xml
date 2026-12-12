@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">octadecanoyl chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;stearoylchloride;octadecanoylchloride(9ci);stearicacidchloride;stearicchloride;stearinsaeurechlorid;stearoylchloride(6ci,7ci,8ci);stearylchloride</common:synonyms>
+      <common:synonyms xml:lang="en">stearoylchloride;octadecanoylchloride(9ci);stearicacidchloride;stearicchloride;stearinsaeurechlorid;stearoylchloride(6ci,7ci,8ci);stearylchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

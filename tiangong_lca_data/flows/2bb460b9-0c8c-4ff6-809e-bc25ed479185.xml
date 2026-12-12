@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c14-18 (even numbered) and c16-18-unsatd.(even numbered)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c14-18andc16-18-unsatd.;fattyacids,c14-18andc16-18-unsatd.thissubstanceisidentifiedbysdasubstancename:c14-c18andc16-c18unsaturatedalkylcarboxylicacidandsdareportingnumber:04-005-00.;palmerac0822;palmerac1618;prichem7490;prifac;priplus7378;radiacid0404;radiacid0406;radiacid0433;radiacid0438;radiacid0439;radiacid0448;radiacid0449;radiacid0452;radiacid0456;radiacid0458;radiacid0459;radiacid0467;radiacid0504;radiaflot0110;tefacidpht;tefacidt20;tefacidthp;tefacidtht16-18w;tefacidthtnew</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c14-18andc16-18-unsatd.;fattyacids,c14-18andc16-18-unsatd.thissubstanceisidentifiedbysdasubstancename:c14-c18andc16-c18unsaturatedalkylcarboxylicacidandsdareportingnumber:04-005-00.;palmerac0822;palmerac1618;prichem7490;prifac;priplus7378;radiacid0404;radiacid0406;radiacid0433;radiacid0438;radiacid0439;radiacid0448;radiacid0449;radiacid0452;radiacid0456;radiacid0458;radiacid0459;radiacid0467;radiacid0504;radiaflot0110;tefacidpht;tefacidt20;tefacidthp;tefacidtht16-18w;tefacidthtnew</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

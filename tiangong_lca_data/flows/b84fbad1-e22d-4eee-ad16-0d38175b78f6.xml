@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dioxodistiboxane</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

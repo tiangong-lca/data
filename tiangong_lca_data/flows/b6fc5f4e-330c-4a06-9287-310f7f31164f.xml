@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">[(2e,4e,6e,8e)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraenyl] hexadecanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;retinylpalmitate;all-trans-retinolpalmitate;all-trans-retinylpalmitate;all-trans-vitaminapalmitate;aquapalm;aquasola;arovit;axerophtholpalmitate;dispatabstabs;myvak;myvax;palmiticacid,esterwithretinol;retinolpalmitate(6ci,7ci);retinol,hexadecanoate(9ci);retinol,palmitate,all-trans-(8ci);testavols;trans-retinolpalmitate;trans-retinylpalmitate;vitaminapalmitate;vitamin-a-palmitat;vitazymea</common:synonyms>
+      <common:synonyms xml:lang="en">retinylpalmitate;all-trans-retinolpalmitate;all-trans-retinylpalmitate;all-trans-vitaminapalmitate;aquapalm;aquasola;arovit;axerophtholpalmitate;dispatabstabs;myvak;myvax;palmiticacid,esterwithretinol;retinolpalmitate(6ci,7ci);retinol,hexadecanoate(9ci);retinol,palmitate,all-trans-(8ci);testavols;trans-retinolpalmitate;trans-retinylpalmitate;vitaminapalmitate;vitamin-a-palmitat;vitazymea</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

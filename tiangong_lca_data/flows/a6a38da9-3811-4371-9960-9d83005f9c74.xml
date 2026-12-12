@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4’-(2-propyl-4-methyl-6-(1-methylbenzimidazolyl-2-yl)-benzimidazol-1-ylmethyl)biphenyl-2-carbonitril</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

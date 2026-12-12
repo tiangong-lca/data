@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">manganese sulphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;manganesesulphate;techmangam</common:synonyms>
+      <common:synonyms xml:lang="en">manganesesulphate;techmangam</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>
