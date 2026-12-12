@@ -39,8 +39,8 @@ checkPaths:
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
 lastReviewedAt: 2026-12-12
-lastReviewedCommit: 9b45e864524069c799e327d3e3224bb54d0ecd90
-lastReviewedNote: "Reviewed Data #53: fixed Radioactivity flow property shortDescription (Mass -> Radioactivity on refObjectId 93a60a56-a3c8-17da-a746-0800200c9a66) in 3 local radioactive waste product-flow XMLs (8df3d2af, a60b91d7, f0aeeb00); validated all 3 changed XMLs offline with xmllint (0 errors); validation tooling and governance rules remain unchanged."
+lastReviewedCommit: 8ad34bd818c7189a3f8998de6d4f6a8b5429aecc
+lastReviewedNote: "Data #55 upgrades scripts/validate-changed-xml.py with schema-batched xmllint, strict TIDAS/CAS check-digit validation (with temp-copy normalization for verified valid unpadded/7-digit CAS values), temp-copy W3C-XSD default xml:lang='en' materialization for LCIA generalComment (libxml2 internal-error workaround), and diff-scoped relative URI regression checks (failing newly added/introduced/deleted gaps while warning transparently on pre-existing base gaps)."
 related:
   - AGENTS.md
   - .docpact/config.yaml
@@ -61,7 +61,7 @@ This repository is content-oriented and retains its historical dataset snapshot 
 
 ## Change-Scoped XML and Offline XSD Validation
 
-The read-only `.github/workflows/validate-xml.yml` job runs for main-target changes to dataset payloads, schemas, the validator, its tests or the workflow. It verifies the PR head, checks the positive and negative fixtures, then compares that head with its merge base against the event base SHA. Hosted runs require `xmllint` and the bundled offline schemas. A pre-existing error in a touched file still fails validation. Unchanged historical files remain available as reference targets and are never bulk validated. Deletions alone do not prove the absence of inbound links.
+The read-only `.github/workflows/validate-xml.yml` job runs for main-target changes to dataset payloads, schemas, the validator, its tests or the workflow. It verifies the PR head, checks the positive and negative fixtures, then compares that head with its merge base against the event base SHA. Hosted runs require `xmllint` and the bundled offline schemas. Unchanged historical files remain available as reference targets and are never bulk validated. Deletions alone do not prove the absence of inbound links.
 
 The checked-in historical dataset snapshot preserves legacy payloads as archived and contains known broken relative references and older schema/formatting quirks. Do not mass-edit historical dataset files; validate only touched XML files when making targeted changes:
 
@@ -72,9 +72,10 @@ scripts/validate-changed-xml.py --base origin/main
 The zero-dependency Python validator inspects added or modified `.xml` files (or explicitly passed file paths) and checks:
 
 1. XML well-formedness
-2. Existence of relative `uri` targets within the repository (rejecting missing targets and path traversal while ignoring external URLs)
+2. Relative `uri` target existence within the repository (always rejecting absolute local URIs, path traversal escapes, broken relative URIs in newly added files, and newly introduced or newly broken relative URIs in modified files while ignoring external URLs; in `--base` diff mode, pre-existing missing relative URIs already absent at `--base` are emitted transparently as warnings; explicit file-path invocations stay strict on all missing relative URIs)
 3. ILCD lowercase UUID format on `refObjectId` attributes and `<common:UUID>` elements
-4. Offline XSD conformance via `xmllint --nonet` when `xmllint` is installed on `PATH` (pass `--require-xmllint` to fail if `xmllint` is absent)
+4. Strict TIDAS/CAS `<CASNumber>` validation on `flowDataSet` files (`^[0-9]{2,7}-[0-9]{2}-[0-9]$` plus official CAS check-digit verification; malformed or invalid-check-digit values fail closed)
+5. Schema-batched offline XSD conformance via `xmllint --nonet` (500 files per invocation, falling back to per-file diagnostics only for failing files) when `xmllint` is installed on `PATH` (pass `--require-xmllint` to fail if `xmllint` is absent). Temporary validation copies normalize only (a) already-verified valid unpadded/7-digit `<CASNumber>` values to a 6-2-1 string to satisfy the obsolete 2010 ILCD `\d{6}-\d{2}-\d` facet without relaxing any other flow XSD rule, and (b) attribute-free `<generalComment>` elements in `LCIAMethodDataSet` files by materializing the W3C-XSD-declared `default="en"` `xml:lang` attribute to work around libxml2's `xmlSchemaVAttributesComplex` internal error (`rc=3`). Repository XML files are never mutated.
 
 Offline XSD validation uses the bundled checksum-verified W3C `schemas/xml.xsd` (`SHA-256: 61960fb3131e38022caad5360e2f33a3382578ab3c80cd58bd74320ede61b20c`) and static OASIS catalog `schemas/catalog.xml`, which maps `http://www.w3.org/2001/xml.xsd` to local `xml.xsd`. Direct offline invocation works out of the box:
 
