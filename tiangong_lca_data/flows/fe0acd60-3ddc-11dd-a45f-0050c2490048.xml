@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">mancozeb</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,2-Ethanedicarbamic acid, tetrathio-;AC1MHXEB;Dithane;N-[2-(sulfidocarbothioylamino)ethyl]carbamodithioate;ethylenebisdithiocarbamate manganese-zinc;manganese(2+);manganese(2+) ethane-1,2-diylbis(dithiocarbamate) zinc ethane-1,2-diylbis(dithiocarbamate);zinc</common:synonyms>
+      <common:synonyms xml:lang="en">1,2-Ethanedicarbamic acid, tetrathio-;AC1MHXEB;Dithane;N-[2-(sulfidocarbothioylamino)ethyl]carbamodithioate;ethylenebisdithiocarbamate manganese-zinc;manganese(2+);manganese(2+) ethane-1,2-diylbis(dithiocarbamate) zinc ethane-1,2-diylbis(dithiocarbamate)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">thiocyanic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">thiocyanicacid;sulfanylformonitrile;AB1003239;AC1L26DF;AMMONIUM THIOCYANATE;Ammonium isothiocyanate;Ammonium rhodanate;Ammonium sulfocyanate;Ammonium sulfocyanide;Ammoniumrhodanid;I14-7085;OR28845;Rhodanine, ammonium salt;Thiocyanic acid, ammonium salt;Thiocyanic acid, ammonium salt (1:1);Trans-aid;USAF EK-P-433;Weedazol tl;azanium thiocyanate</common:synonyms>
+      <common:synonyms xml:lang="en">thiocyanicacid;sulfanylformonitrile;AB1003239;AC1L26DF;Ammonium isothiocyanate;Ammonium rhodanate;Ammonium sulfocyanate;Ammonium sulfocyanide;Ammoniumrhodanid;I14-7085;OR28845;Rhodanine, ammonium salt;Thiocyanic acid, ammonium salt;Thiocyanic acid, ammonium salt (1:1);Trans-aid;USAF EK-P-433;Weedazol tl;azanium thiocyanate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

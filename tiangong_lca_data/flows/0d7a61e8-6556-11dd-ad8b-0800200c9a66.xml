@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">radium</baseName>
 </name>
-      <common:synonyms xml:lang="en">226Ra;88Ra;AC1O3H04;Actinium-X;RADIUM-226;Radium 226,228;Radium, isotope of mass 226;Radium, radioactive;Radium-226 and its decay products;Thorium-X;radio</common:synonyms>
+      <common:synonyms xml:lang="en">226Ra;88Ra;AC1O3H04;Actinium-X;Radium 226,228;Radium, isotope of mass 226;Radium, radioactive;Radium-226 and its decay products;Thorium-X;radio</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Resources</common:category>

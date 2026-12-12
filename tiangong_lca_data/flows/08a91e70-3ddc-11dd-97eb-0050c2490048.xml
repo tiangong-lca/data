@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">borax</baseName>
 </name>
-      <common:synonyms xml:lang="en">4-Octylbenzoic acid;4-n-Octylbenzoic acid;AC1L2DJI;AKOS004908305;BENZOIC ACID, p-OCTYL-;Benzoic acid, 4-octyl-;Maybridge1_001984;O0137;Para-octylbenzoic acid;SBB008601;SR-01000631680-1;p-Octylbenzoic acid;p-n-Octyl benzoic acid</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Resources</common:category>

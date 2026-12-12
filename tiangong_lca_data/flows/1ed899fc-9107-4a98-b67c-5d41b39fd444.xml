@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">bicyclohexyl</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,1'-BI(CYCLOHEXYL);1,1'-Bicyclohexyl;1,1'-Biphenyl, dodecahydro-;Bicyclohexane;Biphenyl;Cyclohexane, cyclohexyl-;Dicyclohexane;Dodecahydrobiphenyl;cyclohexylcyclohexane</common:synonyms>
+      <common:synonyms xml:lang="en">1,1'-BI(CYCLOHEXYL);1,1'-Bicyclohexyl;1,1'-Biphenyl, dodecahydro-;Bicyclohexane;Cyclohexane, cyclohexyl-;Dicyclohexane;Dodecahydrobiphenyl;cyclohexylcyclohexane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">phenylhydrazine hydrochloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">phenylhydraziniumchloride;1-phenylhydraziniumchloride;phenylhydrazinehydrochloride;1-Phenylhydrazine;AB1003540;AC1L1OXS;AC1Q5536;AKOS000268993;BB_SC-6741;Fenilidrazina;Fenylhydrazine;HYDRAZINE,PHENYL;Hydrazine, phenyl-;Hydrazine-benzene;Hydrazinobenzene;Monophenylhydrazine;P0183;PHENYLHYDRAZINE;PHZ;Phenyldiazane;Phenylhydrazin;Phenylhydrazine and its salts</common:synonyms>
+      <common:synonyms xml:lang="en">phenylhydraziniumchloride;1-phenylhydraziniumchloride;phenylhydrazinehydrochloride;1-Phenylhydrazine;AB1003540;AC1L1OXS;AC1Q5536;AKOS000268993;BB_SC-6741;Fenilidrazina;Fenylhydrazine;HYDRAZINE,PHENYL;Hydrazine, phenyl-;Hydrazine-benzene;Hydrazinobenzene;Monophenylhydrazine;P0183;PHZ;Phenyldiazane;Phenylhydrazin;Phenylhydrazine and its salts</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

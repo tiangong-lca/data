@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">guanidinium nitrate</baseName>
 </name>
-      <common:synonyms xml:lang="en">AC-13711;AC1L1VAM;AC1Q21VO;GUANIDINE, MONONITRATE;Guanidine mononitrate;Guanidine nitrate;Guanidine nitrate (1:1);Guanidine, nitrate;Guanidine, nitrate (1:1);I14-3218;guanidine;guanidine nitrate(1:1);nitric acid</common:synonyms>
+      <common:synonyms xml:lang="en">AC-13711;AC1L1VAM;AC1Q21VO;GUANIDINE, MONONITRATE;Guanidine mononitrate;Guanidine nitrate;Guanidine nitrate (1:1);Guanidine, nitrate;Guanidine, nitrate (1:1);I14-3218;guanidine;guanidine nitrate(1:1)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium decanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">sodiumdecanoate;1-Nonanecarboxylic acid;AC1L1EVN;AKOS000119623;Acid C10;CAPRIC ACID;CH3-[CH2]8-COOH;CRC;Caprinic acid;Caprynic acid;Decanoic acid;Decanoic acid, lead (2+) salt;Decoic acid;Decylic acid;Dekansaeure;Econosan Acid Sanitizer;Fatty acid(C10);Hexacid 1095;I04-1206;Jsp006130;Kaprinsaeure;METHYL NONANOATE (ESTER);NON;Neo-fat 10;SBB060022;SMR001252255;Versatic 10;Versatic 10 acid;n-Capric acid;n-Decanoic acid;n-Decoic acid;n-Decylic acid;nchembio.237-comp26;nchembio.364-comp9;tert-DECANOIC ACID</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumdecanoate;1-Nonanecarboxylic acid;AC1L1EVN;AKOS000119623;Acid C10;CAPRIC ACID;CH3-[CH2]8-COOH;CRC;Caprinic acid;Caprynic acid;Decanoic acid, lead (2+) salt;Decoic acid;Decylic acid;Dekansaeure;Econosan Acid Sanitizer;Fatty acid(C10);Hexacid 1095;I04-1206;Jsp006130;Kaprinsaeure;METHYL NONANOATE (ESTER);NON;Neo-fat 10;SBB060022;SMR001252255;Versatic 10;Versatic 10 acid;n-Capric acid;n-Decanoic acid;n-Decoic acid;n-Decylic acid;nchembio.237-comp26;nchembio.364-comp9;tert-DECANOIC ACID</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

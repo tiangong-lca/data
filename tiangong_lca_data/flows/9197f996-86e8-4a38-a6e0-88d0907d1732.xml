@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-methylnaphthalene</baseName>
 </name>
-      <common:synonyms xml:lang="en">1-methylnaphthalene;methylnaphthalene, 1-;naphthalene, 1-methyl-;naphthalene, methyl-;1-methylnaphtalene;1-methylnaphthalin;.alpha.-Methylnaphthalene;1-methylnaphthalen;AC1L1NS7;AC1Q1HTF;AC1Q2NWB;AKOS000120012;I14-6941;I14-6943;Methyl naphthalene;Naphthalene, 1-methyl-;Naphthalene, alpha-methyl-;Naphthalene, methyl-;Naphthalene, methyl-, homopolymer;Polymethylnaphthalene;SBB060401;SMR001216533;alpha-Methylnaphthalene;alpha-methyl naphthalenes</common:synonyms>
+      <common:synonyms xml:lang="en">1-methylnaphthalene;methylnaphthalene, 1-;naphthalene, 1-methyl-;naphthalene, methyl-;1-methylnaphtalene;1-methylnaphthalin;.alpha.-Methylnaphthalene;1-methylnaphthalen;AC1L1NS7;AC1Q1HTF;AC1Q2NWB;AKOS000120012;I14-6941;I14-6943;Naphthalene, 1-methyl-;Naphthalene, alpha-methyl-;Naphthalene, methyl-;Naphthalene, methyl-, homopolymer;Polymethylnaphthalene;SBB060401;SMR001216533;alpha-Methylnaphthalene;alpha-methyl naphthalenes</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

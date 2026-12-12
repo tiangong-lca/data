@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">octene</baseName>
 </name>
-      <common:synonyms xml:lang="en">(3E)-3-Octene;(3E)-oct-3-ene;(E)-3-Octene;(E)-Oct-3-ene;2-Octene (mixed cis and trans isomers);3-Octene;3-Octene, (E)-;3-octene, (3E)-;AC1LCVY9;O0134;Octene (all isomers);trans-3-Octene</common:synonyms>
+      <common:synonyms xml:lang="en">(3E)-3-Octene;(3E)-oct-3-ene;(E)-3-Octene;(E)-Oct-3-ene;2-Octene (mixed cis and trans isomers);3-Octene;3-Octene, (E)-;3-octene, (3E)-;AC1LCVY9;O0134;Octene (all isomers)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

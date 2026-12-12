@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,2,4-trichlorobenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,2,4-trichlorobenzene;trichlorobenzene;trichlorobenzene, 1,2,4-;benzene, 1,2,4-trichloro-;1,2,4-trichlorbenzene;1,2,4-trichlorbenzol;1,2,5-trichlorobenzene;1,3,4-trichlorobenzene;benzene,1,2,4-trichloro-;tcb-a;trichlorbenzola;trichlorbenzolasym.;trichlorbenzolh;unsym-trichlorobenzene;1.2.4-trichlorobenzene;1,2,4-TCB;1,2,4-Trichlorbenzol;1,2,4-Trichlorobenzol;1,2,5-Trichlorobenzene;1,3,4-Trichlorobenzene;124-TCB;AC1L18A4;AC1Q3M91;AKOS000120900;Benzene, 1,2,4-trichloro-;Hostetex L-pec;KST-1B0084;S0670;SBB060225;SMR001216523;T0376;Trichlorobenzene A;Trichlorobenzol;Trojchlorobenzen;as-trichlorobenzene;ghl.PD_Mitscher_leg0.137;unsym-Trichlorobenzene</common:synonyms>
+      <common:synonyms xml:lang="en">1,2,4-trichlorobenzene;trichlorobenzene, 1,2,4-;benzene, 1,2,4-trichloro-;1,2,4-trichlorbenzene;1,2,4-trichlorbenzol;1,2,5-trichlorobenzene;1,3,4-trichlorobenzene;benzene,1,2,4-trichloro-;tcb-a;trichlorbenzola;trichlorbenzolasym.;trichlorbenzolh;unsym-trichlorobenzene;1.2.4-trichlorobenzene;1,2,4-TCB;1,2,4-Trichlorbenzol;1,2,4-Trichlorobenzol;1,2,5-Trichlorobenzene;1,3,4-Trichlorobenzene;124-TCB;AC1L18A4;AC1Q3M91;AKOS000120900;Benzene, 1,2,4-trichloro-;Hostetex L-pec;KST-1B0084;S0670;SBB060225;SMR001216523;T0376;Trichlorobenzene A;Trichlorobenzol;Trojchlorobenzen;as-trichlorobenzene;ghl.PD_Mitscher_leg0.137;unsym-Trichlorobenzene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

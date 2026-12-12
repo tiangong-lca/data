@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrocarbon waxes (petroleum), oxidized, me esters, calcium salts</baseName>
 </name>
-      <common:synonyms xml:lang="en">hydrocarbonwaxes(petroleum),oxidized,meesters,calciumsalts;methanol;hydrocarbon waxes (petroleum), oxidized, me esters, calcium salts</common:synonyms>
+      <common:synonyms xml:lang="en">hydrocarbonwaxes(petroleum),oxidized,meesters,calciumsalts;hydrocarbon waxes (petroleum), oxidized, me esters, calcium salts</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

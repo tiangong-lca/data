@@ -6,8 +6,7 @@
       <name>
         <baseName xml:lang="en">di-n-butyl maleate</baseName>
 </name>
-      <common:synonyms xml:lang="en">2-Butenedioic acid (2E)-, 1,4-dibutyl ester;2-Butenedioic acid (2E)-, dibutyl ester;2-Butenedioic acid (E)-, dibutyl ester;2-Butenedioic acid (E)-, dibutyl ester (9CI);2-Butenedioic acid, dibutyl ester, (2E)-;2-Butenedioic acid, dibutyl ester, (E)-;AC1NRRHT;AC1Q66VG;Butyl fumarate;DIBUTYL FUMARATE;Dibutylester kyseliny fumarove;F0116;Fumaric Acid Dibutyl Ester;Fumaric acid di-n-butyl ester;Fumaric acid, di-n-butyl ester;Fumaric acid, dibutyl ester;Jsp000536;RC Comonomer DBF;ST50409366;Stafex DBF;Staflex DBF;dibutyl (2E)-but-2-enedioate;dibutyl (E)-but-2-enedioate;dibutyl but-2-enedioate</common:synonyms>
-      <common:synonyms xml:lang="cs">Dibutylester kyseliny fumarove</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">lithium</baseName>
 </name>
-      <common:synonyms xml:lang="en">lithium;lithium nitrate;lectromax300anodematerial;lectromax100anodematerial;lectromax400anodematerial;lithiummetal;lithium-;3Li;AB1003835;AC1MHL68;HSD690000;LITHIUM HYDRIDE;LTBB002851;Lithium compounds;Lithium hydride (LiH);Lithium monohydride;Lithium, elemental;Lithium, metallic;Lithium-6Li;Normothymin-E;Normothymin-E (TN);litio</common:synonyms>
+      <common:synonyms xml:lang="en">lithium;lectromax300anodematerial;lectromax100anodematerial;lectromax400anodematerial;lithiummetal;lithium-;3Li;AB1003835;AC1MHL68;HSD690000;LTBB002851;Lithium compounds;Lithium hydride (LiH);Lithium monohydride;Lithium, elemental;Lithium, metallic;Lithium-6Li;Normothymin-E;Normothymin-E (TN);litio</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

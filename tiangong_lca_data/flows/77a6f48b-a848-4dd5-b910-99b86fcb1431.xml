@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dichlorophenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">dichlorophenol;2,3-DICHLOROPHENOL;AC-10660;AC1L1X4V;AC1Q78BH;AKOS000120221;CPD-10864;Dichlorophenols, liquid;Dichlorophenols, solid;Phenol, 2,3-dichloro-;Phenol, dichloro-;SBB058909</common:synonyms>
+      <common:synonyms xml:lang="en">dichlorophenol;AC-10660;AC1L1X4V;AC1Q78BH;AKOS000120221;CPD-10864;Dichlorophenols, liquid;Dichlorophenols, solid;Phenol, 2,3-dichloro-;Phenol, dichloro-;SBB058909</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

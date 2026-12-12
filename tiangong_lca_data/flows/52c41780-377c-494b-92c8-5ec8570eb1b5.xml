@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trimethylbenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,2,3-TRIMETHYLBENZENE;AC1L1VQE;Benzene, 1,2,3-trimethyl-;Benzene, trimethyl-;Benzene, trimethyl- (mixed isomers);Hemellitol;Hemimellitene;Hemimellitol;Methylxylene;S01-0446;SBB061131;T0468;TRIMETHYLBENZENES;Trimethyl benzene;Trimethyl benzene (mixed isomers);Trimethylbenzene (all isomers)</common:synonyms>
+      <common:synonyms xml:lang="en">AC1L1VQE;Benzene, 1,2,3-trimethyl-;Benzene, trimethyl-;Benzene, trimethyl- (mixed isomers);Hemellitol;Hemimellitene;Hemimellitol;Methylxylene;S01-0446;SBB061131;T0468;TRIMETHYLBENZENES;Trimethyl benzene;Trimethyl benzene (mixed isomers);Trimethylbenzene (all isomers)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

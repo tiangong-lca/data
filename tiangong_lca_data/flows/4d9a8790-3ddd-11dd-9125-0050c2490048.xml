@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">feldspar</baseName>
 </name>
-      <common:synonyms xml:lang="en">AC1MIVHR;Aluminate(1-), octaoxotrisilicate-, potassium;Aluminosilicic acid, potassium salt;Aventurine;Feldspar-group minerals;High temperature flux;Orthoclase;Orthoclase (K(AlSi3O8));Potassium feldspar;aluminum;oxygen(2-);potassium;silicon(4+)</common:synonyms>
+      <common:synonyms xml:lang="en">AC1MIVHR;Aluminate(1-), octaoxotrisilicate-, potassium;Aluminosilicic acid, potassium salt;Aventurine;Feldspar-group minerals;High temperature flux;Orthoclase;Orthoclase (K(AlSi3O8));Potassium feldspar;aluminum;oxygen(2-);silicon(4+)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Resources</common:category>

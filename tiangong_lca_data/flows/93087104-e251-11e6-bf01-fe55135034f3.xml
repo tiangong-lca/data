@@ -15,7 +15,7 @@
           <common:category level="2">Emissions to lower stratosphere and upper troposphere</common:category>
 </common:elementaryFlowCategorization>
 </classificationInformation>
-      
+      <CASNumber>354-23-4</CASNumber>
       <common:generalComment xml:lang="en">01.00.000</common:generalComment>
 </dataSetInformation>
     <quantitativeReference>

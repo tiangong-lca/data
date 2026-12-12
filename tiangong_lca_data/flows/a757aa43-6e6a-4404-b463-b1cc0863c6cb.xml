@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">chloromethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">chloromethane;methylchloride;methyl chloride;methane, chloro-;chloromethane(methyl chloride);chloruredemethyl;chloruredemethyle;dowcorningproductnumber2134039;methanechloride;20482_74-87-3;dichloromethane;mecl;AC1L1MA6;AC1O5DVN;Artic;CH3Cl;CPD-845;Chloor-methaan;Chlor-methan;Chloride, Methyl;Chloromethane;Chlorure de methyle;Clorometano;Cloruro di metile;JandaJel(TM)-Cl;LT02467777;METHYL CHLORIDE;Methane, chloro-;Methylchlorid;Methylchloride;Metylu chlorek;Monochloromethane;R 40;Refrigerant R40</common:synonyms>
+      <common:synonyms xml:lang="en">chloromethane;methylchloride;methyl chloride;methane, chloro-;chloromethane(methyl chloride);chloruredemethyl;chloruredemethyle;dowcorningproductnumber2134039;methanechloride;20482_74-87-3;mecl;AC1L1MA6;AC1O5DVN;Artic;CH3Cl;CPD-845;Chloor-methaan;Chlor-methan;Chloride, Methyl;Chloromethane;Chlorure de methyle;Clorometano;Cloruro di metile;JandaJel(TM)-Cl;LT02467777;METHYL CHLORIDE;Methane, chloro-;Methylchlorid;Methylchloride;Metylu chlorek;Monochloromethane;R 40;Refrigerant R40</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

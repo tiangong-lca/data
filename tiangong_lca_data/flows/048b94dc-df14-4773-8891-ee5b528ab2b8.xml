@@ -14,7 +14,6 @@
           <common:category level="2">Emissions to agricultural soil</common:category>
 </common:elementaryFlowCategorization>
 </classificationInformation>
-      <CASNumber>55349-01-4</CASNumber>
       <common:generalComment xml:lang="en">Reference elementary flow of the International Reference Life Cycle Data System (ILCD).</common:generalComment>
 	  <common:other>
 <ecn:ECNumber>472-570-2</ecn:ECNumber>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">diaminotoluene</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,4-Benzenediamine, 2-methyl-;2,5-Diamino-toluene;2,5-Diaminotoluene;2,5-Toluenediamine;2-METHYL-1,4-BENZENEDIAMINE;2-Methyl-p-phenylenediamine;2-Methyl-para-phenylenediamine;2-methylbenzene-1,4-diamine;4-Amino-2-methylaniline;AC-11774;AC1L1OCM;Benzenediamine, ar-methyl-;C.I. 76042;CI 76042;SBB069792;Toluene-2,5-diamine;Toluylene-2,5-diamine;p,m-Tolylenediamine;p-Toluenediamine;p-Toluylendiamine;para-Toluenediamine;para-Toluylenediamine;para-Tolylenediamine</common:synonyms>
+      <common:synonyms xml:lang="en">1,4-Benzenediamine, 2-methyl-;2,5-Diamino-toluene;2,5-Diaminotoluene;2,5-Toluenediamine;2-METHYL-1,4-BENZENEDIAMINE;2-Methyl-para-phenylenediamine;2-methylbenzene-1,4-diamine;4-Amino-2-methylaniline;AC-11774;AC1L1OCM;Benzenediamine, ar-methyl-;C.I. 76042;CI 76042;SBB069792;Toluene-2,5-diamine;Toluylene-2,5-diamine;p,m-Tolylenediamine;p-Toluenediamine;p-Toluylendiamine;para-Toluenediamine;para-Toluylenediamine;para-Tolylenediamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

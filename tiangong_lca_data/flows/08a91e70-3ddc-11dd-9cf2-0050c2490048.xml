@@ -6,10 +6,7 @@
       <name>
         <baseName xml:lang="en">benzidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,3-Cyclohexadien-5-yne, 1,4-dichloro-;1,3-Cyclohexadien-5-yne,1,4-dichloro-;1,4 dichlorobenzene;1,4-DICHLOROBENZENE;1,4-Dichloorbenzeen;1,4-Dichlor-benzol;1,4-Dichlorobenzene (p-dichlorobenzene);1,4-Dichlorobenzene-UL-14C;1,4-Diclorobenzene;14-DICHLOROBENZENE;4-Dichlorobenzene;AC1L1IQ1;AC1Q3OEE;AKOS000120016;Benzene, 1,4-dichloro-;Benzene, p-dichloro-;Di-chloricide;Dichlorobenzene;Dichlorobenzene, 1,4-;Dichlorobenzene, p-, solid;Dichlorocide;Evola;Globol;LTBB002097;NCI-C54955;PARA;PDB;PDCB;Para crystals;Para-zene;Paracide;Paradi;Paradichlorbenzol;Paradichlorobenzol;Paradow;Paramoth;Paranuggets;Parazene;Persia-perazol;S0666;Santochlor;SpecPlus_000512;dichloricide;nchembio791-comp2;p-Chlorophenyl chloride;p-Dichloorbenzeen;p-Dichlorbenzol;p-Dichlorobenzene;p-Dichlorobenzol;p-Diclorobenzene;para-Dichlorobenzene;paradichlorobenzene</common:synonyms>
-      <common:synonyms xml:lang="de">1,4-Dichlor-benzol;Paradichlorbenzol;p-Dichlorbenzol</common:synonyms>
-      <common:synonyms xml:lang="it">1,4-Diclorobenzene;p-Diclorobenzene</common:synonyms>
-      <common:synonyms xml:lang="nl">1,4-Dichloorbenzeen;p-Dichloorbenzeen</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

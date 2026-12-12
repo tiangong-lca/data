@@ -15,6 +15,7 @@
                     <common:category level="2">Emissions to urban air close to ground</common:category>
                 </common:elementaryFlowCategorization>
             </classificationInformation>
+      <CASNumber>205367-61-9</CASNumber>
             <common:generalComment xml:lang="en">01.00.000</common:generalComment>
         </dataSetInformation>
         <quantitativeReference>

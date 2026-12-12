@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">pentane</baseName>
 </name>
-      <common:synonyms xml:lang="en">pentane;pentan;n-pentane;n-pentane(ex-russia);normalpentane;normalpentanefraction;notapplicable;nessolli36;pentan,n-pentan;300158X;AB1003467;AC1L1Q1I;Amyl hydride;CPD-9285;Hydrocarbons, C4;Hydrocarbons, C4-6, C5-rich;Hydrocarbons, C5-rich;Hydrocarbons, C&gt;4;Jsp000760;LNK;LTBB002315;P0048;Pentan;Pentane Fraction;Pentane mixture of Isomers;Pentane, pentene fraction;Pentanen;Pentanes (petroleum);Pentani;S0277;S14-1482;Skellysolve A;Tetrafume;Tetrakil;Tetraspot;n-Pentane</common:synonyms>
+      <common:synonyms xml:lang="en">pentane;pentan;n-pentane;n-pentane(ex-russia);normalpentane;normalpentanefraction;notapplicable;nessolli36;pentan,n-pentan;300158X;AB1003467;AC1L1Q1I;Amyl hydride;CPD-9285;Hydrocarbons, C&gt;4;Jsp000760;LNK;LTBB002315;P0048;Pentan;Pentane Fraction;Pentane mixture of Isomers;Pentane, pentene fraction;Pentanen;Pentanes (petroleum);Pentani;S0277;S14-1482;Skellysolve A;Tetrafume;Tetrakil;Tetraspot;n-Pentane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

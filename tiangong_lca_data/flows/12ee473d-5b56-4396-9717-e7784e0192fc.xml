@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,2-dimethylcyclohexane</baseName>
 </name>
-      <common:synonyms xml:lang="en">(1R,2S)-1,2-dimethylcyclohexane;(1S,2R)-1,2-dimethylcyclohexane;1,2-DIMETHYLCYCLOHEXANE (CIS);1,cis-2-Dimethylcyclohexane;AC1L28CU;Cyclohexane, 1,2-dimethyl-, (1R,2S)-rel-;Cyclohexane, 1,2-dimethyl-, cis-;cis-1,2-Dimethylcyclohexane;cis-Hexahydro-o-xylene;cyclohexane, 1,2-dimethyl-, (1R,2S)-</common:synonyms>
+      <common:synonyms xml:lang="en">(1R,2S)-1,2-dimethylcyclohexane;(1S,2R)-1,2-dimethylcyclohexane;1,2-DIMETHYLCYCLOHEXANE (CIS);1,cis-2-Dimethylcyclohexane;AC1L28CU;Cyclohexane, 1,2-dimethyl-, (1R,2S)-rel-;Cyclohexane, 1,2-dimethyl-, cis-;cis-Hexahydro-o-xylene;cyclohexane, 1,2-dimethyl-, (1R,2S)-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

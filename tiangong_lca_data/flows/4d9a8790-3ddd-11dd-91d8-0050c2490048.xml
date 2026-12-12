@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-hexene</baseName>
 </name>
-      <common:synonyms xml:lang="en">(2Z)-hex-2-ene;(Z)-2-Hexene;(Z)-Hex-2-ene;2-Hexene (mixed cis &amp; trans);2-Hexene, (Z)-;2-Hexene, cis-;2-Hexene-cis;2-hexene, (2Z)-;AC1LD823;H0404;Hexene;cis-2-Hexene</common:synonyms>
+      <common:synonyms xml:lang="en">(2Z)-hex-2-ene;(Z)-2-Hexene;(Z)-Hex-2-ene;2-Hexene (mixed cis &amp; trans);2-Hexene, (Z)-;2-Hexene, cis-;2-Hexene-cis;2-hexene, (2Z)-;AC1LD823;H0404</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

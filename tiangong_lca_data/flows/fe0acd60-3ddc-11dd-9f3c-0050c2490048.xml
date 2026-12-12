@@ -6,8 +6,7 @@
       <name>
         <baseName xml:lang="en">hydramethylnon</baseName>
 </name>
-      <common:synonyms xml:lang="en">(2E)-3-Phenyl-2-propenal;(2E)-3-phenylacrylaldehyde;(2E)-3-phenylprop-2-enal;(3E)-3-phenylprop-2-enal;(E)-3-Phenyl-2-propenal;(E)-3-Phenylpropenal;(E)-3-phenylprop-2-enal;2-Propenal, 3-phenyl-;2-Propenal, 3-phenyl-, (E)-;2-Propenal, 3-phenyl-, (E)- (9CI);2-propenal, 3-phenyl-, (2E)-;2-propenal,3-phenyl-,(E)-;3-Fenylpropenal;3-Phenyl-2-propen-1-al;3-Phenyl-2-propenal;3-Phenyl-2-propenaldehyde;3-Phenylacrolein;3-Phenylacrylaldehyde;3-Phenylpropenal;3-phenylprop-2-enaldehyde;AB1002163;AC1LCUDE;AC1Q6BJW;AC1Q6PPL;AKOS000119171;Abion CA;Acrolein, 3-phenyl-;Aldehyd skoricovy;BB_NC-2240;Benzylideneacetaldehyde;CNMA;Cassia aldehyde;Hefty Dog and Cat Repellent;I14-7336;NCI-C56111;Phenylacrolein;SMR000112334;Zimtaldehyde;beta-Phenylcrolein;beta-phenylacrolein;nchem.727-comp2a;nchem.801-comp5b;nchembio.146-comp3;trans-3-Phenyl-2-propenal;trans-3-phenylprop-2-enaldehyde;trans-Phenylacrolein;trans-Phenylacrylaldehyde</common:synonyms>
-      <common:synonyms xml:lang="cs">3-Fenylpropenal;Aldehyd skoricovy</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

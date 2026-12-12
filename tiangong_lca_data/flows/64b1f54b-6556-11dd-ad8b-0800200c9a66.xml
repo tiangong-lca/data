@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">HFC-236cb</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,1,1,2,2,3,4,5,5,5-Decafluoropentane;1,1,1,2,3,4,4,5,5,5-Decafluoropentane;2,3-Dihydroperfluoropentane;2H,3H-Decafluoropentane;2H,3H-Perfluoropentane;43-10mee;AC1L3B5T;AC1Q4HN6;HFC-4310mee;KST-1B0407;PC0375;Pentane, 1,1,1,2,2,3,4,5,5,5-decafluoro-;R 4310;Vertrel XF</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

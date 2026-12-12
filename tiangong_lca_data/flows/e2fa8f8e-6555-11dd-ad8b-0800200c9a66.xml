@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">olivine</baseName>
 </name>
-      <common:synonyms xml:lang="en">(Mg,Fe)Sio3;AC1O3SSL;Magnesium iron silicate;Olivine-group minerals;Peridot;Silicic acid (H4SiO4), iron(2+) magnesium salt (2:1:3);iron;magnesium;silicic acid</common:synonyms>
+      <common:synonyms xml:lang="en">(Mg,Fe)Sio3;AC1O3SSL;Magnesium iron silicate;Olivine-group minerals;Peridot;Silicic acid (H4SiO4), iron(2+) magnesium salt (2:1:3);silicic acid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Resources</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetrachlorophenols</baseName>
 </name>
-      <common:synonyms xml:lang="en">2,3,4,5-TETRACHLOROPHENOL;2,3,4,5-Tetrachlorophenate;AC1L2HG6;OR22841;Phenol, 2,3,4,5-tetrachloro-;Phenol, tetrachloro-;RULKYXXCCZZKDZ-UHFFFAOYSA-;SMR000312345;Tetrachlorophenol;Tetrachlorophenol, isomer;Tetrachlorophenol, isomer unspecified</common:synonyms>
+      <common:synonyms xml:lang="en">2,3,4,5-Tetrachlorophenate;AC1L2HG6;OR22841;Phenol, 2,3,4,5-tetrachloro-;Phenol, tetrachloro-;RULKYXXCCZZKDZ-UHFFFAOYSA-;SMR000312345;Tetrachlorophenol;Tetrachlorophenol, isomer;Tetrachlorophenol, isomer unspecified</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

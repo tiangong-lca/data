@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dinitrotoluene</baseName>
 </name>
-      <common:synonyms xml:lang="en">1-Methyl-2,4-dinitrobenzene;2,-Dinitrotoluene;2,4-DINITROTOLUENE;2,4-DNT;2,4-Dinitro-1-methylbenzene;2,4-Dinitromethylbenzene;2,4-Dinitrotoluene, practical grade;2,4-Dinitrotoluol;4-Methyl-1,3-dinitrobenzene;AC1L1R1P;AC1Q2QSG;AKOS003273098;Benzene, 1-methyl-2,4-dinitro-;Benzene, 1-methyl-2,4-dinitro-, sulfurized;CPD-9132;Dinitrotoluene, 2,4-;Dinitrotoluol;FT-0084959;LTBB002348;NCI-C01865;SGCUT00009;Toluene, 2,4-dinitro-;nchembio882-comp9;to_000001</common:synonyms>
+      <common:synonyms xml:lang="en">1-Methyl-2,4-dinitrobenzene;2,-Dinitrotoluene;2,4-DNT;2,4-Dinitro-1-methylbenzene;2,4-Dinitromethylbenzene;2,4-Dinitrotoluene, practical grade;2,4-Dinitrotoluol;4-Methyl-1,3-dinitrobenzene;AC1L1R1P;AC1Q2QSG;AKOS003273098;Benzene, 1-methyl-2,4-dinitro-;Benzene, 1-methyl-2,4-dinitro-, sulfurized;CPD-9132;Dinitrotoluene, 2,4-;Dinitrotoluol;FT-0084959;LTBB002348;NCI-C01865;SGCUT00009;Toluene, 2,4-dinitro-;nchembio882-comp9;to_000001</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

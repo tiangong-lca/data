@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 2,4-dichlorophenolate</baseName>
 </name>
-      <common:synonyms xml:lang="en">1-Hydroxy-2,4-dichlorobenzene;2,4-DCP;2,4-DICHLOROPHENOL;2,4-Dichlorohydroxybenzene;2,4-Dichlorophenol [Polychlorophenols and their sodium salts];2,4-dichlorophenol potassium;2,4-dichlorophenol sodium;2,4-dichlorophenol, 14C-labeled cpd;24-DICHLOROPHENOL;4,6-Dichlorophenol;AC-11247;AC1L1R0V;AC1Q78BX;AKOS000118751;Dichlorophenol, 2,4-;NCI-C55345;Phenol, 2,4-dichloro-;SBB058675</common:synonyms>
+      <common:synonyms xml:lang="en">1-Hydroxy-2,4-dichlorobenzene;2,4-DCP;2,4-Dichlorohydroxybenzene;2,4-Dichlorophenol [Polychlorophenols and their sodium salts];2,4-dichlorophenol potassium;2,4-dichlorophenol sodium;2,4-dichlorophenol, 14C-labeled cpd;24-DICHLOROPHENOL;4,6-Dichlorophenol;AC-11247;AC1L1R0V;AC1Q78BX;AKOS000118751;Dichlorophenol, 2,4-;NCI-C55345;Phenol, 2,4-dichloro-;SBB058675</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

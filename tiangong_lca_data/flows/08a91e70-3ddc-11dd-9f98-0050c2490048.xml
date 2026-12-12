@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ethionine</baseName>
 </name>
-      <common:synonyms xml:lang="en">(+-)-Ethionine;2-Amino-4-(ethylthio)butyric acid;2-amino-4-ethylsulfanylbutanoic acid;4-ETHYL THIOBUTYRIC ACID;AC1L1M0R;AKOS003389839;Aethionin;Butyric acid, 2-amino-4-(ethylthio)-;Butyric acid, 2-amino-4-(ethylthio)-, DL-;Butyric acid, 2-amino-4-(ethylthio)-, L-;Butyric acid, DL-2-amino-4-(ethylthio)-;CN 8676;D-Ethionine;D-Ethionone;DL-2-Amino-4-(ethylthio)butyric acid;DL-ETHIONINE;DL-Homocysteine, S-ethyl-;DL-alpha-Amino-gamma-(ethylmercapto)butyric acid;E-4500;E0038;Homocysteine, S-ethyl-;L -2-Amino-4-[ethylthio]butyric acid;L-Homocysteine, S-ethyl-;S-Ethyl-DL-homocysteine;S-ethyl DL-Homocysteine;S-ethylhomocysteine;ST50308079;U-1434</common:synonyms>
+      <common:synonyms xml:lang="en">(+-)-Ethionine;2-Amino-4-(ethylthio)butyric acid;2-amino-4-ethylsulfanylbutanoic acid;4-ETHYL THIOBUTYRIC ACID;AC1L1M0R;AKOS003389839;Aethionin;Butyric acid, 2-amino-4-(ethylthio)-;Butyric acid, 2-amino-4-(ethylthio)-, DL-;Butyric acid, 2-amino-4-(ethylthio)-, L-;Butyric acid, DL-2-amino-4-(ethylthio)-;CN 8676;D-Ethionine;D-Ethionone;DL-ETHIONINE;DL-Homocysteine, S-ethyl-;DL-alpha-Amino-gamma-(ethylmercapto)butyric acid;E-4500;E0038;Homocysteine, S-ethyl-;L -2-Amino-4-[ethylthio]butyric acid;L-Homocysteine, S-ethyl-;S-Ethyl-DL-homocysteine;S-ethyl DL-Homocysteine;S-ethylhomocysteine;ST50308079;U-1434</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

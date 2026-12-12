@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetrachloroethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">tetrachloroethane;1,1,2,2-tetrachloroethane;Ethane, tetrachloro-;TETRACHLOROETHANES</common:synonyms>
+      <common:synonyms xml:lang="en">tetrachloroethane;Ethane, tetrachloro-;TETRACHLOROETHANES</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

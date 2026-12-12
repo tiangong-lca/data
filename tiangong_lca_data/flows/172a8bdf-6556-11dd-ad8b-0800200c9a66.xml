@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trans-2-pentene</baseName>
 </name>
-      <common:synonyms xml:lang="en">(2E)-2-Pentene;(E)-2-Pentene;.beta.-n-Amylene;2-PENTENE;2-Pentene, (2E)-;2-Pentene, (E)-;3-Pentene;AC1NRZYV;Hydrocarbons, C5-unsatd.;Methylbut-1-ene;OR8524;P0635;S14-1481;beta-n-Amylene;sJP@DiVhHH;sym-Methylethylethylene;trans-2-Amylene;trans-Pent-2-ene;trans-beta-Amylene;trans-beta-N-Amylene</common:synonyms>
+      <common:synonyms xml:lang="en">(2E)-2-Pentene;(E)-2-Pentene;.beta.-n-Amylene;2-Pentene, (2E)-;2-Pentene, (E)-;3-Pentene;AC1NRZYV;Hydrocarbons, C5-unsatd.;Methylbut-1-ene;OR8524;P0635;S14-1481;beta-n-Amylene;sJP@DiVhHH;sym-Methylethylethylene;trans-2-Amylene;trans-Pent-2-ene;trans-beta-Amylene;trans-beta-N-Amylene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

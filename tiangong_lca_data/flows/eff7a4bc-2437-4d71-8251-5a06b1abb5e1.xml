@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">decene</baseName>
 </name>
-      <common:synonyms xml:lang="en">decene;1-decene;decene (mixture of isomers);dec-1-ene;decene-;n-olefinac10;neodene10intdecene;neodene103intdecene;(2E)-2-Decene;(E)-2-Decene;(E)-dec-2-ene;2-Decene, (E)-;AC1NSJU0;AC1Q28IE;dec-2-ene</common:synonyms>
+      <common:synonyms xml:lang="en">decene;1-decene;decene (mixture of isomers);decene-;n-olefinac10;neodene10intdecene;neodene103intdecene;(2E)-2-Decene;(E)-2-Decene;(E)-dec-2-ene;2-Decene, (E)-;AC1NSJU0;AC1Q28IE;dec-2-ene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

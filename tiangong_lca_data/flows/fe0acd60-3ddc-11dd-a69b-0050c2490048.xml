@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methylhexane</baseName>
 </name>
-      <common:synonyms xml:lang="en">AC1L1XNX;Hexane, 2-methyl-;ISOHEPTANE</common:synonyms>
+      <common:synonyms xml:lang="en">AC1L1XNX;Hexane, 2-methyl-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">HFE-245fa1</baseName>
 </name>
-      <common:synonyms xml:lang="en">2,2,2-Trifluorethyl difluoromethyl ether;2,2,2-Trifluoroethyl difluoromethyl ether;2-(Difluoromethoxy)-1,1,1-trifluoroethane;3S101877;AC1L2MEO;AC1Q4KBL;AKOS005063446;EE4138307;Ethane, 2-(difluoromethoxy)-1,1,1-trifluoro-;I14-1225;PC2849C;difluoromethyl 2,2,2-trifluoroethylether</common:synonyms>
+      <common:synonyms xml:lang="en">1,1-difluoro-2-(trifluoromethoxy)ethane;2,2-difluoroethyl trifluoromethyl ether</common:synonyms>
       <common:synonyms xml:lang="de">2,2,2-Trifluorethyl(difluormethyl)ether</common:synonyms>
       <common:synonyms xml:lang="fr">Oxyde de 2,2,2-trifluoroethyle et de difluoromethyle</common:synonyms>
       <common:synonyms xml:lang="it">Ossido di 2,2,2-trifluoroetile e difluorometile</common:synonyms>
@@ -21,7 +21,7 @@
           <common:category level="2">Emissions to air, unspecified (long-term)</common:category>
 </common:elementaryFlowCategorization>
 </classificationInformation>
-      <CASNumber>1885-48-9</CASNumber>
+      <CASNumber>84011-15-4</CASNumber>
       <common:generalComment xml:lang="en">Note that this substance has two isomers with different impact factors, but registered under the same CAS. Separate elementary flows are available. Reference elementary flow of the International Reference Life Cycle Data System (ILCD).</common:generalComment>
 </dataSetInformation>
     <quantitativeReference>
