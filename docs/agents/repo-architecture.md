@@ -34,8 +34,8 @@ checkPaths:
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
 lastReviewedAt: 2026-12-12
-lastReviewedCommit: 5bf698d92fa495356d4d93118b7836caf974ee57
-lastReviewedNote: "Data #51 adds read-only changed XML validation on main pull requests with mandatory offline XSD checks. Historical dataset bytes and release behavior remain unchanged."
+lastReviewedCommit: 9b45e864524069c799e327d3e3224bb54d0ecd90
+lastReviewedNote: "Reviewed Data #53: fixed Radioactivity flow property shortDescription (Mass -> Radioactivity on refObjectId 93a60a56-a3c8-17da-a746-0800200c9a66) in 3 local radioactive waste product-flow XMLs (8df3d2af, a60b91d7, f0aeeb00); repository ownership and retired release architecture remain unchanged."
 related:
   - AGENTS.md
   - .docpact/config.yaml
