@@ -44,8 +44,8 @@ checkPaths:
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
 lastReviewedAt: 2026-12-12
-lastReviewedCommit: 9b45e864524069c799e327d3e3224bb54d0ecd90
-lastReviewedNote: "Reviewed Data #53: fixed Radioactivity flow property shortDescription (Mass -> Radioactivity on refObjectId 93a60a56-a3c8-17da-a746-0800200c9a66) in 3 local radioactive waste product-flow XMLs (8df3d2af, a60b91d7, f0aeeb00); repository ownership, branch policy, validation tooling, and retired release boundaries remain unchanged."
+lastReviewedCommit: 8ad34bd818c7189a3f8998de6d4f6a8b5429aecc
+lastReviewedNote: "Reviewed Data #55: upgraded scripts/validate-changed-xml.py with schema-batched xmllint, strict CAS check-digit validation, LCIA generalComment XSD temp-copy workaround, and diff-scoped relative URI regression guard; repository ownership, branch policy, workflow boundaries, and retired release boundaries remain unchanged."
 related:
   - .docpact/config.yaml
   - docs/agents/repo-architecture.md
@@ -103,7 +103,7 @@ Route those tasks to:
 ## Runtime Facts
 
 - On main-target pull requests, `.github/workflows/validate-xml.yml` requires offline validation of changed XML at the PR head. The separate dependency and attestation workflows keep their existing scopes.
-- This repo is content-oriented and retains historical dataset payloads untouched; use `scripts/validate-changed-xml.py --base origin/main` for change-scoped XML validation (well-formedness, relative `uri` target existence, ILCD UUID checks, and offline `xmllint --nonet` via `schemas/catalog.xml` + `schemas/xml.xsd` when `xmllint` is installed)
+- This repo is content-oriented and retains historical dataset payloads untouched; use `scripts/validate-changed-xml.py --base origin/main` for change-scoped XML validation (well-formedness, diff-scoped relative `uri` checks, ILCD UUID checks, strict CAS check-digit validation, and schema-batched offline `xmllint --nonet` via `schemas/catalog.xml` + `schemas/xml.xsd` when `xmllint` is installed)
 - Validation is change-scoped: review touched data assets directly and verify structural expectations against bundled offline schema/style assets without mass-rewriting the historical snapshot
 - GitHub Release publishing is retired as of 2026-06-21. `release.json` and `release_notes/**` are retained as historical release metadata only; current data access is through the TianGong LCA Platform export flow at https://lca.tiangong.earth/.
 - `.github/workflows/publish.yml` is intentionally a retired notice workflow. It must not create tags, archives, GitHub Releases, or release assets.

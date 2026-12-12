@@ -34,8 +34,8 @@ checkPaths:
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
 lastReviewedAt: 2026-12-12
-lastReviewedCommit: 9b45e864524069c799e327d3e3224bb54d0ecd90
-lastReviewedNote: "Reviewed Data #53: fixed Radioactivity flow property shortDescription (Mass -> Radioactivity on refObjectId 93a60a56-a3c8-17da-a746-0800200c9a66) in 3 local radioactive waste product-flow XMLs (8df3d2af, a60b91d7, f0aeeb00); repository ownership and retired release architecture remain unchanged."
+lastReviewedCommit: 8ad34bd818c7189a3f8998de6d4f6a8b5429aecc
+lastReviewedNote: "Reviewed Data #55: upgraded scripts/validate-changed-xml.py with schema-batched xmllint, strict CAS check-digit validation, LCIA generalComment XSD temp-copy workaround, and diff-scoped relative URI regression guard; repository ownership and retired release architecture remain unchanged."
 related:
   - AGENTS.md
   - .docpact/config.yaml
