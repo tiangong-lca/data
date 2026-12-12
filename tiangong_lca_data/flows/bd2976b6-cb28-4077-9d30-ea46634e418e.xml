@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">iprovalicarb (iso); isopropyl [(2s)-3-methyl-1-{[1-(4-methylphenyl)ethyl]amino}-1-oxobutan-2-yl]carbamate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;carbamicacid,n-[(1s)-2-methyl-1-[[[1-(4-methylphenyl)ethyl]amino]carbonyl]propyl]-,1-methylethylesterothernames1-methylethyl[(1s)-2-methyl-1-[[[1-(4-methylphenyl)ethyl]amino]carbonyl]propyl]carbamate;iprovalicarb</common:synonyms>
+      <common:synonyms xml:lang="en">carbamicacid,n-[(1s)-2-methyl-1-[[[1-(4-methylphenyl)ethyl]amino]carbonyl]propyl]-,1-methylethylesterothernames1-methylethyl[(1s)-2-methyl-1-[[[1-(4-methylphenyl)ethyl]amino]carbonyl]propyl]carbamate;iprovalicarb</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cadmium dihydroxide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;cadmiumdihydroxide;cadmiumhydroxide</common:synonyms>
+      <common:synonyms xml:lang="en">cadmiumdihydroxide;cadmiumhydroxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methylpentanedinitrile</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-methylglutaronitrile;mgn</common:synonyms>
+      <common:synonyms xml:lang="en">2-methylglutaronitrile;mgn</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

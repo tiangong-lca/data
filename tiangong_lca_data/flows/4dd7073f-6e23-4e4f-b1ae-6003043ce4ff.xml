@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(1's,2'r,3's,7'r,9'r,10'r,11's)-3',10',11'-trihydroxy-2'-(hydroxymethyl)-1',5'-dimethyl-8'-oxaspiro[oxirane-2,12'-tricyclo[7.2.1.0²,⁷]dodecan]-5'-en-4'-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

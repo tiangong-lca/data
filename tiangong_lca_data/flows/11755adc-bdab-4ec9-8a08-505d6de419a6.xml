@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">barium bis{5-chloro-2-[(2-hydroxy-1-naphthyl)diazenyl]-4-methylbenzenesulfonate}</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;bariumbis[2-chloro-5-[(2-hydroxy-1-naphthyl)azo]toluene-4-sulphonate];irgaliteredc-130;irgaliteredcbnl;irgaliteredcbr;irgaliteredclo;irgaliteredd3420;irgaliteredd3560;irgaliteredd3565;irgaliteredd3575othernamespigmentred53:1</common:synonyms>
+      <common:synonyms xml:lang="en">bariumbis[2-chloro-5-[(2-hydroxy-1-naphthyl)azo]toluene-4-sulphonate];irgaliteredc-130;irgaliteredcbnl;irgaliteredcbr;irgaliteredclo;irgaliteredd3420;irgaliteredd3560;irgaliteredd3565;irgaliteredd3575othernamespigmentred53:1</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

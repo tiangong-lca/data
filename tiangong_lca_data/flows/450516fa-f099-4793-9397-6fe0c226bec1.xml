@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fats and glyceridic oils, fish, sulfated, sodium salts</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;oils,fish,sulfated,sodiumsalts</common:synonyms>
+      <common:synonyms xml:lang="en">oils,fish,sulfated,sodiumsalts</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

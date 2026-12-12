@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">amides, c8-18 and c18-unsatd., n-(hydroxyethyl)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;palmocol;purtoncfm,purtoncfm/f,purtoncm/20,pearlagent2000/i,pearlagent200o/g,pearlagent2014;rolamidcm;saboamidcme;saboamidmec</common:synonyms>
+      <common:synonyms xml:lang="en">palmocol;purtoncfm,purtoncfm/f,purtoncm/20,pearlagent2000/i,pearlagent200o/g,pearlagent2014;rolamidcm;saboamidcme;saboamidmec</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

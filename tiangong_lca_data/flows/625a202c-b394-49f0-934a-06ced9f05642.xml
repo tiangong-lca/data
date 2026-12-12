@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of (3ar,5r,7as)-5-methylhexahydro-2-benzofuran-1,3-dione and (3ar,5s,7as)-5-methylhexahydro-2-benzofuran-1,3-dione and (3as,5r,7ar)-5-methylhexahydro-2-benzofuran-1,3-dione and (3as,5s,7ar)-5-methylhexahydro-2-benzofuran-1,3-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hexahydro-4-methylphthalicanhydride;4-methylhexahydrophthalicanhydride;4-mhhpa</common:synonyms>
+      <common:synonyms xml:lang="en">hexahydro-4-methylphthalicanhydride;4-methylhexahydrophthalicanhydride;4-mhhpa</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

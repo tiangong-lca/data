@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dimethyl isophthalate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dimethylisophthalate;dimethylisophthalateothernames1,3-benzenedicarboxylicacid,1,3-dimethylester</common:synonyms>
+      <common:synonyms xml:lang="en">dimethylisophthalate;dimethylisophthalateothernames1,3-benzenedicarboxylicacid,1,3-dimethylester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

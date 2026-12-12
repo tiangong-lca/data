@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-amino-4,5-dichlorobenzenesulfonic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzenesulfonicacid,2-amino-4,5-dichloro-othernames3,4-dichloroaniline-6-sulfonicacid</common:synonyms>
+      <common:synonyms xml:lang="en">benzenesulfonicacid,2-amino-4,5-dichloro-othernames3,4-dichloroaniline-6-sulfonicacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

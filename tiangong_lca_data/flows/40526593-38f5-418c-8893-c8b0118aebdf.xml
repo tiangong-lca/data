@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,3,5-tris(2-hydroxyethyl)-1,3,5-triazinane-2,4,6-trione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tris(2-hydroxyethyl)-1,3,5-triazinetrione;theic</common:synonyms>
+      <common:synonyms xml:lang="en">tris(2-hydroxyethyl)-1,3,5-triazinetrione;theic</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

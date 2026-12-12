@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,2,3,4-tetrahydroisoquinoline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,2,3,4-tetrahydroisoquinoline</common:synonyms>
+      <common:synonyms xml:lang="en">1,2,3,4-tetrahydroisoquinoline</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

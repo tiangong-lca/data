@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>e2f0d095-d74b-47b4-9c9f-a6bfe1e29bd5</common:UUID>
       <name>
-        <baseName xml:lang="en">fatty acids c16 – 18 ( even numbered), c18 branched tetra esters with pentaerythritol</baseName>
+        <baseName xml:lang="en">fatty acids c16 – 18 (even numbered), c18 branched tetra esters with pentaerythritol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,2-bis[[(1-oxoisooctadecyl)oxy]methyl]-1,3-propanediylbis(isooctadecanoate);crodamolptis;dubptis;kakpti;priolube3987;radia7179;radia7181;radialube7182;radialube7189;soldocvf4/18hg;sympatens-ptis</common:synonyms>
+      <common:synonyms xml:lang="en">2,2-bis[[(1-oxoisooctadecyl)oxy]methyl]-1,3-propanediylbis(isooctadecanoate);crodamolptis;dubptis;kakpti;priolube3987;radia7179;radia7181;radialube7182;radialube7189;soldocvf4/18hg;sympatens-ptis</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

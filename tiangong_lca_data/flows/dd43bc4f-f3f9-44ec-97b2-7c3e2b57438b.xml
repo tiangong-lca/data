@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1-dimethylpropyl 2-(ethylperoxy)hexanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tert-pentyl2-ethylperoxyhexanoate;trigonox121</common:synonyms>
+      <common:synonyms xml:lang="en">tert-pentyl2-ethylperoxyhexanoate;trigonox121</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

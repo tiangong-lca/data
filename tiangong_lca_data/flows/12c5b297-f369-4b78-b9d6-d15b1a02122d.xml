@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n',n'''-hexane-1,6-diylbis(1-benzylurea)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n&amp;#039;&amp;#039;-hexane-1,6-diylbis[n&amp;#039;-benzylurea];sagcontrolagent(sca)</common:synonyms>
+      <common:synonyms xml:lang="en">n,n''-hexane-1,6-diylbis[n'-benzylurea];sagcontrolagent(sca)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

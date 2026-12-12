@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetrakis(2,6-dimethylphenyl)-m-phenylene biphosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;adkfp-500;tetrakis(2,6-dimethylphenyl)-m-phenylenebiphosphate;px-200</common:synonyms>
+      <common:synonyms xml:lang="en">adkfp-500;tetrakis(2,6-dimethylphenyl)-m-phenylenebiphosphate;px-200</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

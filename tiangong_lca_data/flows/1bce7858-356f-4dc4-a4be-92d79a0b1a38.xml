@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">5-chloro-2-methoxy-4-methyl-3-(2,3,4-trimethoxy-6-methylbenzoyl)pyridine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

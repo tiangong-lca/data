@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">gallium arsenide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;galliumarsenide</common:synonyms>
+      <common:synonyms xml:lang="en">galliumarsenide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, tall-oil, reaction products with triethanolamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,tall-oil,reactionproductswithtriethanolamine</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,tall-oil,reactionproductswithtriethanolamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

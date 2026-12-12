@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tricyclo[2.2.2.2~1,4~]decane-2,5-diyldimethanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tricyclodecanedimethanol;octahydro-4,7-methano-1h-indenedimethanol;tcdalcoholdm</common:synonyms>
+      <common:synonyms xml:lang="en">tricyclodecanedimethanol;octahydro-4,7-methano-1h-indenedimethanol;tcdalcoholdm</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

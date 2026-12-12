@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-oxydioctane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dioctylether;cosmacoloe;nacolether8;rofaceroe;rofetanoe</common:synonyms>
+      <common:synonyms xml:lang="en">dioctylether;cosmacoloe;nacolether8;rofaceroe;rofetanoe</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

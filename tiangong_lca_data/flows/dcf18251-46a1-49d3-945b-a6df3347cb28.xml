@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>dcf18251-46a1-49d3-945b-a6df3347cb28</common:UUID>
       <name>
-        <baseName xml:lang="en">titanium tetrakis(ethan-1-olato) </baseName>
+        <baseName xml:lang="en">titanium tetrakis(ethan-1-olato)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;titanium(4+)ethanolate;tytanet;tyzoret;tyzorâ®et</common:synonyms>
+      <common:synonyms xml:lang="en">titanium(4+)ethanolate;tytanet;tyzoret;tyzorâ®et</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

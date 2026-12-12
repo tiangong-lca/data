@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 2-hydroxypropanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiumlactate</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumlactate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

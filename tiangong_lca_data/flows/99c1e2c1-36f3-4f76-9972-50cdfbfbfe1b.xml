@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2,3-trifluoro-3-(trifluoromethyl)oxirane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;trifluoro(trifluoromethyl)oxirane;hfpo</common:synonyms>
+      <common:synonyms xml:lang="en">trifluoro(trifluoromethyl)oxirane;hfpo</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

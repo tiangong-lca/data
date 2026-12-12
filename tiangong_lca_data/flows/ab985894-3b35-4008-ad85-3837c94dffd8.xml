@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>ab985894-3b35-4008-ad85-3837c94dffd8</common:UUID>
       <name>
-        <baseName xml:lang="en">phosphorothioic acid, o,o-bis(2-methylpropyl) ester, sodium 1:1)</baseName>
+        <baseName xml:lang="en">phosphorothioic acid, o,o-bis(2-methylpropyl) ester, sodium (1:1)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phosphorothioicacid,o,o-bis(2-methylpropyl)ester,sodiumsalt(1:1);aero6697promoter</common:synonyms>
+      <common:synonyms xml:lang="en">phosphorothioicacid,o,o-bis(2-methylpropyl)ester,sodiumsalt(1:1);aero6697promoter</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

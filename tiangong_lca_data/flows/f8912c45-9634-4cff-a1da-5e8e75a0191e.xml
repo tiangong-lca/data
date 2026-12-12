@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">thbp</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;thbp</common:synonyms>
+      <common:synonyms xml:lang="en">thbp</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

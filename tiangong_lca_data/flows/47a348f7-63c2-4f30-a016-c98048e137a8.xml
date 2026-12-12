@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,9-bis(2-phenylethyl)isoquino[4',5',6':6,5,10]anthra[2,1,9-def]isoquinoline-1,3,8,10(2h,9h)-tetrone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,9-bis(2-phenylethyl)anthra[2,1,9-def:6,5,10-d&amp;#039;e&amp;#039;f&amp;#039;]diisoquinoline-1,3,8,10(2h,9h)-tetrone;anthra[2,1,9-def:6,5,10-d&amp;#039;e&amp;#039;f&amp;#039;]diisoquinoline-1,3,8,10(2h,9h)-tetrone,2,9-bis(2-phenylethyl)-(9ci);c.i.71132;c.i.pigmentblack31;n,n&amp;#039;-bis(2-phenylethyl)perylene-3,4,9,10-dicarboximide;n,n&amp;#039;-bis(2-phenylethyl)perylene-3,4:9,10-bis(dicarboximide);paliogenblackl0084;perylene-3,4:9,10-tetracarboxylicacidbis(.beta.-phenylethylimide);pigmentblack31</common:synonyms>
+      <common:synonyms xml:lang="en">2,9-bis(2-phenylethyl)anthra[2,1,9-def:6,5,10-d'e'f']diisoquinoline-1,3,8,10(2h,9h)-tetrone;anthra[2,1,9-def:6,5,10-d'e'f']diisoquinoline-1,3,8,10(2h,9h)-tetrone,2,9-bis(2-phenylethyl)-(9ci);c.i.71132;c.i.pigmentblack31;n,n'-bis(2-phenylethyl)perylene-3,4,9,10-dicarboximide;n,n'-bis(2-phenylethyl)perylene-3,4:9,10-bis(dicarboximide);paliogenblackl0084;perylene-3,4:9,10-tetracarboxylicacidbis(.beta.-phenylethylimide);pigmentblack31</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

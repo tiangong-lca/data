@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,3-bis[1-(tert-butylperoxy)-1-methylethyl]benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[1,3-phenylenebis(1-methylethylidene)]bis[tert-butyl]peroxide;perkadox14r;perkadox14s</common:synonyms>
+      <common:synonyms xml:lang="en">[1,3-phenylenebis(1-methylethylidene)]bis[tert-butyl]peroxide;perkadox14r;perkadox14s</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

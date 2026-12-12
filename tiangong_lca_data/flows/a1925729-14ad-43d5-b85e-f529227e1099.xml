@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrocarbons, c2-4, c3-rich</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;hydrocarbons,c2-4,c3-rich;petroleumgas</common:synonyms>
+      <common:synonyms xml:lang="en">hydrocarbons,c2-4,c3-rich;petroleumgas</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

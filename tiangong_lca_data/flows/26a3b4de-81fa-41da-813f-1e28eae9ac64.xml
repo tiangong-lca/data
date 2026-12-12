@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-methyl-5-(2,2,3-trimethylcyclopent-3-en-1-yl)pent-3-en-2-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3-methyl-5-(2,2,3-trimethyl-3-cyclopenten-1-yl)pent-3-en-2-one;mtcpcrude</common:synonyms>
+      <common:synonyms xml:lang="en">3-methyl-5-(2,2,3-trimethyl-3-cyclopenten-1-yl)pent-3-en-2-one;mtcpcrude</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

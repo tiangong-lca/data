@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dichloro(dimethyl)silane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;dichloro(dimethyl)silane;dimethyldichlorosilane;dcdms;di,c-322;dime-dicl-silan;sc3002;dowcorning(r)1-2244int;dowcorning(r)z-0404int;dowcorning(r)z-1219;dowcorning(r)z-1219(dimethyldichlorosilane);ka-22othernamesdimethyldichlorosilane</common:synonyms>
+      <common:synonyms xml:lang="en">dichloro(dimethyl)silane;dimethyldichlorosilane;dcdms;di,c-322;dime-dicl-silan;sc3002;dowcorning(r)1-2244int;dowcorning(r)z-0404int;dowcorning(r)z-1219;dowcorning(r)z-1219(dimethyldichlorosilane);ka-22othernamesdimethyldichlorosilane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

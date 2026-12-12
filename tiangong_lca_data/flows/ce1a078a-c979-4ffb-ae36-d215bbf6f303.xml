@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(1r, 4r, 5s) 4-hydroxy-6,6-dimethyl-3-oxabicyclo[3.1.0]hexan-2-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(1r)-cis-caronaldehyde;(1r,4r,5s)-4-hydroxy-6,6-dimethyl-3-oxabicyclo[3.1.0]hexan-2-one;biocartol</common:synonyms>
+      <common:synonyms xml:lang="en">(1r)-cis-caronaldehyde;(1r,4r,5s)-4-hydroxy-6,6-dimethyl-3-oxabicyclo[3.1.0]hexan-2-one;biocartol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

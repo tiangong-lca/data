@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(2e,4e,6e,8e)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraen-1-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;retinol</common:synonyms>
+      <common:synonyms xml:lang="en">retinol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

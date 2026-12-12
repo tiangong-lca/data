@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium {2-[(2,6-dichlorophenyl)amino]phenyl}acetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodium[2-[(2,6-dichlorophenyl)amino]phenyl]acetate</common:synonyms>
+      <common:synonyms xml:lang="en">sodium[2-[(2,6-dichlorophenyl)amino]phenyl]acetate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

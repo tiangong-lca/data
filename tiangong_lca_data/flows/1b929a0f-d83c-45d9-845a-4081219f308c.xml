@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(2s)-5-amino-2-{[(2s)-2-aminopropanoyl]amino}-5-oxopentanoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;l-ala-l-gln</common:synonyms>
+      <common:synonyms xml:lang="en">l-ala-l-gln</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

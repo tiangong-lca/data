@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tricyclo[3.3.1.1~3,7~]tetrastibathiane</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;antimonysulphide</common:synonyms>
+      <common:synonyms xml:lang="en">antimonysulphide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

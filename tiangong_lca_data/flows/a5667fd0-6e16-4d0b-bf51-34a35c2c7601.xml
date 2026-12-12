@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">aluminum trinitrate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;aluminiumnitrate</common:synonyms>
+      <common:synonyms xml:lang="en">aluminiumnitrate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

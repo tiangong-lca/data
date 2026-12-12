@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">biphenyl</baseName>
 </name>
-      <common:synonyms xml:lang="en">biphenyl;diphenyl;1,1'-biphenyl;biphenyl, 1,1-;1,1 -biphenyl;1,1’-biphenyl;biphenyl (1,1'-biphenyl) (1,1-biphenyl);biphenylflake;biphenylmolten;1,1&amp;#039;-biphenyl;biphenylzonerefined(numberofpasses:24);biphenyl-;phenylbenzene;1,1'-Biphenyl;1,1'-Diphenyl;1,1-Biphenyl;AC1L1NZV;AC1Q1HF8;AKOS000119944;Aromatic hydrocarbons, biphenyl-rich;B0224;B0465;BNL;Bibenzene;Biphenyl [BSI:ISO];Biphenyl, 1,1-;Biphenyl-UL-14C;Butenylated 1,1'-biphenyl;CP 390;Carolid AL;DIPHENYL;I14-6946;Lemonene;MCS 1572;PHPH;Phenador-X;Phenylbenzene;SBB060084;Tetrosin LY;Xenene;diphenyl, 14C-labeled;nchem.862-comp3da</common:synonyms>
+      <common:synonyms xml:lang="en">biphenyl;diphenyl;1,1'-biphenyl;biphenyl, 1,1-;1,1 -biphenyl;1,1’-biphenyl;biphenyl (1,1'-biphenyl) (1,1-biphenyl);biphenylflake;biphenylmolten;1,1'-biphenyl;biphenylzonerefined(numberofpasses:24);biphenyl-;phenylbenzene;1,1'-Biphenyl;1,1'-Diphenyl;1,1-Biphenyl;AC1L1NZV;AC1Q1HF8;AKOS000119944;Aromatic hydrocarbons, biphenyl-rich;B0224;B0465;BNL;Bibenzene;Biphenyl [BSI:ISO];Biphenyl, 1,1-;Biphenyl-UL-14C;Butenylated 1,1'-biphenyl;CP 390;Carolid AL;DIPHENYL;I14-6946;Lemonene;MCS 1572;PHPH;Phenador-X;Phenylbenzene;SBB060084;Tetrosin LY;Xenene;diphenyl, 14C-labeled;nchem.862-comp3da</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

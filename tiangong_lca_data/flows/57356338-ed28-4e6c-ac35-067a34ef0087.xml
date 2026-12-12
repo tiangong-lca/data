@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>57356338-ed28-4e6c-ac35-067a34ef0087</common:UUID>
       <name>
-        <baseName xml:lang="en">methyl 9-decenoate/n</baseName>
+        <baseName xml:lang="en">methyl 9-decenoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">antu</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1-(1-naphthyl)-2-thiourea;antu;antu(iso)</common:synonyms>
+      <common:synonyms xml:lang="en">1-(1-naphthyl)-2-thiourea;antu;antu(iso)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

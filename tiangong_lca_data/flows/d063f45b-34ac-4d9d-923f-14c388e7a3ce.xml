@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ammonium bromide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;ammoniumbromide;bromideactivatedchloramine(bac)generatedfromammoniumbromideandsodiumhypochlorite</common:synonyms>
+      <common:synonyms xml:lang="en">ammoniumbromide;bromideactivatedchloramine(bac)generatedfromammoniumbromideandsodiumhypochlorite</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

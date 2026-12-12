@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-amino-2,3-dimethylbutanenitrile</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;butanenitrile,2-amino-2,3-dimethyl-</common:synonyms>
+      <common:synonyms xml:lang="en">butanenitrile,2-amino-2,3-dimethyl-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

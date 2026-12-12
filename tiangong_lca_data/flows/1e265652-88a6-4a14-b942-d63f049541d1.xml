@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, tallow, zinc salts</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;fattyacids,tallow,zincsalts</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,tallow,zincsalts</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

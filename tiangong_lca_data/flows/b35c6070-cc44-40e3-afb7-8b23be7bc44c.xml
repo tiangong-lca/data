@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">carbamazepine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;carbamazepine</common:synonyms>
+      <common:synonyms xml:lang="en">carbamazepine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

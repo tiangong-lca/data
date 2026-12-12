@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-isopropylaniline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-isopropylaniline;4-amino-1-isopropylbenzene;4-aminocumene;benzenamine,4-(1-methylethyl)-;beta-(4-aminophenyl)propane;p-cumidine;p-isopropylanilin</common:synonyms>
+      <common:synonyms xml:lang="en">4-isopropylaniline;4-amino-1-isopropylbenzene;4-aminocumene;benzenamine,4-(1-methylethyl)-;beta-(4-aminophenyl)propane;p-cumidine;p-isopropylanilin</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

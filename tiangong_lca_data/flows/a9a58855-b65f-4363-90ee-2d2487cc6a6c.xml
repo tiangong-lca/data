@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ammonium hydrogen carbonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;ammoniumhydrogencarbonate;acidammoniumcarbonate;ammoniawaterexfr;ammoniumbicarbonate;carbonicacid,monoammoniumsalt(8ci,9ci);carbonicacid,monoammoniumsalt(8cl;9cl);monoammoniumcarbonate</common:synonyms>
+      <common:synonyms xml:lang="en">ammoniumhydrogencarbonate;acidammoniumcarbonate;ammoniawaterexfr;ammoniumbicarbonate;carbonicacid,monoammoniumsalt(8ci,9ci);carbonicacid,monoammoniumsalt(8cl;9cl);monoammoniumcarbonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

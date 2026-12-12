@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butane-1,4-diamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetramethylenediamine;1,4-diaminobutaan;1,4-diaminobutane;butaan-1,4-diamine;dab;putrescine</common:synonyms>
+      <common:synonyms xml:lang="en">tetramethylenediamine;1,4-diaminobutaan;1,4-diaminobutane;butaan-1,4-diamine;dab;putrescine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

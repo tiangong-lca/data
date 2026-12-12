@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">5-vinylbicyclo[2.2.1]hept-2-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;5-vinylnorborn-2-ene;vnb</common:synonyms>
+      <common:synonyms xml:lang="en">5-vinylnorborn-2-ene;vnb</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

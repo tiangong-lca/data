@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methylammonium nitrate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methylammoniumnitrate;monomethylaminenitrate;nma;prm86%</common:synonyms>
+      <common:synonyms xml:lang="en">methylammoniumnitrate;monomethylaminenitrate;nma;prm86%</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

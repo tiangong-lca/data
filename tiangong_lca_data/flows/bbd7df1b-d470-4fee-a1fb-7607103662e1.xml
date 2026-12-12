@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cysteine hydrochloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cysteinehydrochloride;l-cysteinehydrochloridemonohydrate</common:synonyms>
+      <common:synonyms xml:lang="en">cysteinehydrochloride;l-cysteinehydrochloridemonohydrate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

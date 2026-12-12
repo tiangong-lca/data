@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">octadec-9-en-1-yl octadec-9-enoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(z)-octadec-9-enyloleate;rofacerolo;rofetanolo;romulginolo</common:synonyms>
+      <common:synonyms xml:lang="en">(z)-octadec-9-enyloleate;rofacerolo;rofetanolo;romulginolo</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

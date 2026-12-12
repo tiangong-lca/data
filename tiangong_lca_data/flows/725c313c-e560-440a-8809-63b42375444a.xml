@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of dimethyl 2,2,4-trimethylhexanedioate and dimethyl 2,4,4-trimethylhexanedioate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

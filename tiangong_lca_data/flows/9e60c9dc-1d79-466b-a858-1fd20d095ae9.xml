@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alkenes, c10-13</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alkenes,c10-13;isopargfeed;isoparhfeed;n-olefinec10-c13</common:synonyms>
+      <common:synonyms xml:lang="en">alkenes,c10-13;isopargfeed;isoparhfeed;n-olefinec10-c13</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

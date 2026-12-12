@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methyl-2-butene</baseName>
 </name>
-      <common:synonyms xml:lang="en">2-methylbut-2-ene;2-methyl-2-butene;2-butene, 2-methyl-;notapplicable;.beta.-Isoamylene;1,1,2-Trimethylethylene;2-Butene, 2-methyl-;2-Methylbut-2-ene;3-Methyl-2-butene;A07603500;AB1003301;AC1L1VG1;AMYLENE;Amylene;Amylene (VAN);Ethylene, trimethyl-;LTBB002026;Methyl butene;P0067;Trimethylethylene;b-isoamylene;beta-Isoamylene;n-Amylene;|A-Isoamylene</common:synonyms>
+      <common:synonyms xml:lang="en">2-methylbut-2-ene;2-methyl-2-butene;2-butene, 2-methyl-;.beta.-Isoamylene;1,1,2-Trimethylethylene;2-Butene, 2-methyl-;2-Methylbut-2-ene;3-Methyl-2-butene;A07603500;AB1003301;AC1L1VG1;AMYLENE;Amylene;Amylene (VAN);Ethylene, trimethyl-;LTBB002026;Methyl butene;P0067;Trimethylethylene;b-isoamylene;beta-Isoamylene;n-Amylene;|A-Isoamylene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

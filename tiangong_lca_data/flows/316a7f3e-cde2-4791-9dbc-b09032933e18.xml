@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">stearic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;stearicacid;kortacid1890/1893/1895/1898;mmfa1892(stearicacid92%),;mmfa1895(stearicacid95%),;mmfa1898(stearicacid98%);palmac90-18stearicacid90%min.;palmac98-18stearicacid98%min.;palmata1892;palmeraa9018;palmeraa9218;palmeraa9318;palmeraa9518;palmeraa9818;prifrac2980;prifrac2981;prifrac2982;prifrac2984;radiacid0135;radiacid0150;radiacid0151;radiacid0152;radiacid0154;radiacid0156;radiacid0164;radiacid0165;sinar&amp;#x2013;fa1895;tefacidstearic90;tefacidstearic92;tefacidstearic95</common:synonyms>
+      <common:synonyms xml:lang="en">stearicacid;kortacid1890/1893/1895/1898;mmfa1892(stearicacid92%),;mmfa1895(stearicacid95%),;mmfa1898(stearicacid98%);palmac90-18stearicacid90%min.;palmac98-18stearicacid98%min.;palmata1892;palmeraa9018;palmeraa9218;palmeraa9318;palmeraa9518;palmeraa9818;prifrac2980;prifrac2981;prifrac2982;prifrac2984;radiacid0135;radiacid0150;radiacid0151;radiacid0152;radiacid0154;radiacid0156;radiacid0164;radiacid0165;sinar–fa1895;tefacidstearic90;tefacidstearic92;tefacidstearic95</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">naphtha (petroleum), full-range alkylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

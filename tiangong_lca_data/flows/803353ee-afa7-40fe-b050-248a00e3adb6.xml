@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">α,α-dimethyl-ethyl ester benzeneacetic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzeneaceticacid,î±,î±-dimethyl-,ethylester;dimethylphenylaceticacidethylester;edmpa</common:synonyms>
+      <common:synonyms xml:lang="en">benzeneaceticacid,î±,î±-dimethyl-,ethylester;dimethylphenylaceticacidethylester;edmpa</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

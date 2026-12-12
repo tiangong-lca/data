@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-[(2,2-dimethyl-1,2-azasilolidin-1-yl)(dimethyl)silyl]-1-propanamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,3-dihydroxy-2-propanyl 16-methylheptadecanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isooctadecanoicacid,monoesterwithglycerol;cithrolgmis40;peceolisostearique;perfadfm3336;sympatens-gmis</common:synonyms>
+      <common:synonyms xml:lang="en">isooctadecanoicacid,monoesterwithglycerol;cithrolgmis40;peceolisostearique;perfadfm3336;sympatens-gmis</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

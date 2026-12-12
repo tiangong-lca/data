@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>dbaf72e9-85f4-4216-b1f5-14e06bc884a8</common:UUID>
       <name>
-        <baseName xml:lang="en">3,5-dihydroxy-4-[3-(4-hydroxyphenyl)propanoyl]phenyl 2-o-(6-deoxy-α-dmannopyranosyl)-β-d-gulopyranoside/n</baseName>
+        <baseName xml:lang="en">3,5-dihydroxy-4-[3-(4-hydroxyphenyl)propanoyl]phenyl 2-o-(6-deoxy-α-dmannopyranosyl)-β-d-gulopyranoside</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;naringindhc;naringindihydrochalcone</common:synonyms>
+      <common:synonyms xml:lang="en">naringindhc;naringindihydrochalcone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">disodium 3-[(5-chloro-2-phenoxyphenyl)azo]-4-hydroxy-5-[[(p-tolyl)sulphonyl]amino]naphthalene-2,7-disulphonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;disodium3-[(5-chloro-2-phenoxyphenyl)azo]-4-hydroxy-5-[[(p-tolyl)sulphonyl]amino]naphthalene-2,7-disulphonate</common:synonyms>
+      <common:synonyms xml:lang="en">disodium3-[(5-chloro-2-phenoxyphenyl)azo]-4-hydroxy-5-[[(p-tolyl)sulphonyl]amino]naphthalene-2,7-disulphonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

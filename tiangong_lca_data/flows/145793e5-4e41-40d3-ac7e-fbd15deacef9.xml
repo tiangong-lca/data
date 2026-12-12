@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1,2-trifluoro-2-(trifluoromethoxy)ethene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;trifluoro(trifluoromethoxy)ethylene</common:synonyms>
+      <common:synonyms xml:lang="en">trifluoro(trifluoromethoxy)ethylene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

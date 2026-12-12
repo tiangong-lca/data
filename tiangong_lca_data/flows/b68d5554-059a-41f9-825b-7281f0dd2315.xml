@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n~1~',n~3~-ethane-1,2-diyldipropane-1,3-diamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n&amp;#039;-bis(3-aminopropyl)ethylenediamine;1,10-diamino-4,7-diazadecane;1,2-bis(3-aminopropyl)ethylenediamine;1,3-propanediamine,n,n&amp;#039;&amp;#039;-1,2-ethanediylbis-(9ci);1,3-propanediamine,n,n&amp;#039;&amp;#039;-ethylenebis-(7ci,8ci);1,5,8,12-tetraazadodecane;4,7-diazadecane-1,10-diamine;bis(3-aminopropyl)ethylenediamine;n,n&amp;#039;-bis(3-aminopropyl)-1,2-diaminoethane;n,n&amp;#039;-bis(3-aminopropyl)-1,2-ethanediamine;n,n&amp;#039;-bis(3-aminopropyl)diaminoethane;n,n&amp;#039;-bis-(3-aminopropyl)ethylendiamin;n,n&amp;#039;-diaminopropylethylenediamine;n4amine</common:synonyms>
+      <common:synonyms xml:lang="en">n,n'-bis(3-aminopropyl)ethylenediamine;1,10-diamino-4,7-diazadecane;1,2-bis(3-aminopropyl)ethylenediamine;1,3-propanediamine,n,n''-1,2-ethanediylbis-(9ci);1,3-propanediamine,n,n''-ethylenebis-(7ci,8ci);1,5,8,12-tetraazadodecane;4,7-diazadecane-1,10-diamine;bis(3-aminopropyl)ethylenediamine;n,n'-bis(3-aminopropyl)-1,2-diaminoethane;n,n'-bis(3-aminopropyl)-1,2-ethanediamine;n,n'-bis(3-aminopropyl)diaminoethane;n,n'-bis-(3-aminopropyl)ethylendiamin;n,n'-diaminopropylethylenediamine;n4amine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

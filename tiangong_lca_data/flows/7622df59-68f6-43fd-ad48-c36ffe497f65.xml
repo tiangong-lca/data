@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">petroleum mixture of c10 to 47 saturated linear alkaryl derivatised cyclopentan cyclohexanbenzene sulfonic acid and c10 to 47 saturated linear alkaryl derivatised cyclopentan phenobenzene sulfonic acid calcium salts</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;sulfonicacids,petroleum,calciumsalts</common:synonyms>
+      <common:synonyms xml:lang="en">sulfonicacids,petroleum,calciumsalts</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

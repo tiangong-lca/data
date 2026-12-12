@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methylbenzenesulfonamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;toluenesulphonamide;o,p-toluenesulfonamide;optsa</common:synonyms>
+      <common:synonyms xml:lang="en">toluenesulphonamide;o,p-toluenesulfonamide;optsa</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

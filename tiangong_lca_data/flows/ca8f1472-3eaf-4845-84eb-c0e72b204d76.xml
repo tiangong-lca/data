@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-sulfanylpropanoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3-mercaptopropionicacid;3-mercaptopropionicacid80%;3-mercaptopropionicacid80%ec;3-mercaptopropionicacid99%;3-mercaptopropionicacid99%ec;3-mpa;3-mps;mpa;mps;propanoicacid,3-mercapto-</common:synonyms>
+      <common:synonyms xml:lang="en">3-mercaptopropionicacid;3-mercaptopropionicacid80%;3-mercaptopropionicacid80%ec;3-mercaptopropionicacid99%;3-mercaptopropionicacid99%ec;3-mpa;3-mps;mpa;mps;propanoicacid,3-mercapto-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

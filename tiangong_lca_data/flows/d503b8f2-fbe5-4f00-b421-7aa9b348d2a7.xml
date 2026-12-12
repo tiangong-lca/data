@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trimethyl[2-(prop-2-enoyloxy)ethyl]azanium chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[2-(acryloyloxy)ethyl]trimethylammoniumchloride;adame-quat;r-4221;r-4399;tis#o2294</common:synonyms>
+      <common:synonyms xml:lang="en">[2-(acryloyloxy)ethyl]trimethylammoniumchloride;adame-quat;r-4221;r-4399;tis#o2294</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

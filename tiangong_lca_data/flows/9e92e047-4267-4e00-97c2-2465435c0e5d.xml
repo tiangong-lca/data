@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ammonium hydrogen [10,10-dihydroxy-10-oxido-2,5,8-tris(phosphonomethyl)-2,5,8-triaza-10-phosphadec-1-yl]phosphonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[[(phosphonomethyl)imino]bis[ethylenenitrilobis(methylene)]]tetrakisphosphonicacid,ammoniumsalt;cublend4043</common:synonyms>
+      <common:synonyms xml:lang="en">[[(phosphonomethyl)imino]bis[ethylenenitrilobis(methylene)]]tetrakisphosphonicacid,ammoniumsalt;cublend4043</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-oxydioctadecane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dioctadecylether;cosmacolse;nacolether18</common:synonyms>
+      <common:synonyms xml:lang="en">dioctadecylether;cosmacolse;nacolether18</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

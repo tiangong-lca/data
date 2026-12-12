@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-bis((2-ethylhexyl)amino)-5,8-dihydroxyanthracene-9,10-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

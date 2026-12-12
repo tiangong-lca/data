@@ -7244,7 +7244,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a26b-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a26b-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to fresh water)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to fresh water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -50164,7 +50164,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a269-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a269-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -66914,7 +66914,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="f21411d4-6555-11dd-ad8b-0800200c9a66" type="flow data set" uri="../flows/f21411d4-6555-11dd-ad8b-0800200c9a66.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -67324,7 +67324,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a26d-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a26d-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -68064,7 +68064,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a265-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a265-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -73794,7 +73794,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a26f-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a26f-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to sea water)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to sea water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -76584,7 +76584,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a267-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a267-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -114114,7 +114114,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="26c05c41-39db-4f3d-ab21-c198a87bf8f7" type="flow data set" uri="../flows/26c05c41-39db-4f3d-ab21-c198a87bf8f7.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -122984,7 +122984,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a26e-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a26e-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -123254,7 +123254,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a26c-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a26c-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -123644,7 +123644,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a26a-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a26a-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -124414,7 +124414,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a266-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a266-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -124464,7 +124464,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-a268-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-a268-0050c2490048.xml" version="03.00.004">
-<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">4,4'-methylenebis-(2-chlorobenzenamine) (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-methylene-2-(2-methylprop-1-en-1-yl)tetrahydro-2h-pyran</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetrahydro-4-methylene-2-(2-methyl-1-propenyl)-2h-pyran</common:synonyms>
+      <common:synonyms xml:lang="en">tetrahydro-4-methylene-2-(2-methyl-1-propenyl)-2h-pyran</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

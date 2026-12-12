@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-(allyloxy)-2-methyl-1-oxopropan-2-yl 2-chloro-5-nitrobenzoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

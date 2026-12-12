@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">lonidamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;lonidamine</common:synonyms>
+      <common:synonyms xml:lang="en">lonidamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

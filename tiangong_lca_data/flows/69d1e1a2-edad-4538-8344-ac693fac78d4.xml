@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-methylbenzenesulfonyl chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tosylchloride;p-toluenesulfonylchloride</common:synonyms>
+      <common:synonyms xml:lang="en">tosylchloride;p-toluenesulfonylchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>6a1b34b0-8641-4ab8-af7b-b0c7cf80a6a8</common:UUID>
       <name>
-        <baseName xml:lang="en">dipentaerythritol hexaesters of pentanoic, heptanoic  and 3,5,5 trimethylhexanoic acid</baseName>
+        <baseName xml:lang="en">dipentaerythritol hexaesters of pentanoic, heptanoic and 3,5,5 trimethylhexanoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c5-9,hexaesterswithdipentaerythritol</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c5-9,hexaesterswithdipentaerythritol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

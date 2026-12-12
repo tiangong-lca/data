@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dimethyl 2-nitroterephthalate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dimethyl2-nitroterephthalate;1,4-benzenedicarboxylicacid,2-nitro-,1,4-dimethylester;1,4-benzenedicarboxylicacid,2-nitro-,dimethylester;dimethyl2-nitro-1,4-benzenedicarboxylate;dimethylnitroterephthalate;dimethylo-nitroterephthalate;nitrodmt;nitro-dmt</common:synonyms>
+      <common:synonyms xml:lang="en">dimethyl2-nitroterephthalate;1,4-benzenedicarboxylicacid,2-nitro-,1,4-dimethylester;1,4-benzenedicarboxylicacid,2-nitro-,dimethylester;dimethyl2-nitro-1,4-benzenedicarboxylate;dimethylnitroterephthalate;dimethylo-nitroterephthalate;nitrodmt;nitro-dmt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

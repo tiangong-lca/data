@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, lanolin</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,lanolin;18mea;bruno;lanfa2;lanolicacid;wollwachssã¤ure;woolwaxacid</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,lanolin;18mea;bruno;lanfa2;lanolicacid;wollwachssã¤ure;woolwaxacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

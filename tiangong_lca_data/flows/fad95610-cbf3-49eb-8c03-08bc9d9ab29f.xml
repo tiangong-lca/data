@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>fad95610-cbf3-49eb-8c03-08bc9d9ab29f</common:UUID>
       <name>
-        <baseName xml:lang="en">1h-tetrazol-5-amine-, n-1h-tetrazol-5-yl-, monoammonium salt/n</baseName>
+        <baseName xml:lang="en">1h-tetrazol-5-amine-, n-1h-tetrazol-5-yl-, monoammonium salt</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

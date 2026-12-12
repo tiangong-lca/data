@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium nitrite</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumnitrite;natriumnitrit;nitrousacidsodiumsalt(1:1);nitrousacid,sodiumsalt(8ci,9ci);sodiumnitrite(nano2);sodiumnitritef.g.e250(prd30216106);sodiumnitritehqff(prd30046436);sodiumnitritesol.40%;soidiumnitrite</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumnitrite;natriumnitrit;nitrousacidsodiumsalt(1:1);nitrousacid,sodiumsalt(8ci,9ci);sodiumnitrite(nano2);sodiumnitritef.g.e250(prd30216106);sodiumnitritehqff(prd30046436);sodiumnitritesol.40%;soidiumnitrite</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

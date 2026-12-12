@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(1s,3as,3bs,11as)-1-hydroxy-11a-methyl-1h,2h,3h,3ah,3bh,4h,5h,7h,8h,9h,11ah-cyclopenta[a]phenanthren-7-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

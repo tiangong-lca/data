@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">iodomethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;iodomethane;methyliodide</common:synonyms>
+      <common:synonyms xml:lang="en">iodomethane;methyliodide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

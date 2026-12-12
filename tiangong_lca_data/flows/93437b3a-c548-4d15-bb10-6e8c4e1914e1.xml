@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">petroleum, mono c10-60 linear saturated alkaryl derivatised benzenesulphonic acid calcium salts</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;benzenesulfonicacid,c10-60-alkylderivs.,calciumsalts</common:synonyms>
+      <common:synonyms xml:lang="en">benzenesulfonicacid,c10-60-alkylderivs.,calciumsalts</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

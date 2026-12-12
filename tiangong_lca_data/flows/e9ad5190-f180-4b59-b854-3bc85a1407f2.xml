@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium cyanide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumcyanide;35%sodiumcyanidesolution;cymag;cyplus;cyplus(r)sodiumcyanide;natriumcyanide;sodiumcyanid;sodiumcyanide(8ci);sodiumcyanide(na(cn))(9ci);sodiumcyanide-highqualityliquor;sodiumcyanidesolution;sodiumcyanidesolution30%;sodiumcyanidesolution30%hq</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumcyanide;35%sodiumcyanidesolution;cymag;cyplus;cyplus(r)sodiumcyanide;natriumcyanide;sodiumcyanid;sodiumcyanide(8ci);sodiumcyanide(na(cn))(9ci);sodiumcyanide-highqualityliquor;sodiumcyanidesolution;sodiumcyanidesolution30%;sodiumcyanidesolution30%hq</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-tert-butylcyclohexyl acetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cis-2-tert-butylcyclohexylacetate;agrumex;beldox;ortholate;otbcha;verdox</common:synonyms>
+      <common:synonyms xml:lang="en">cis-2-tert-butylcyclohexylacetate;agrumex;beldox;ortholate;otbcha;verdox</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

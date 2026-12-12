@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3(or 4)-methylbenzene-1,2-diamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3(or4)-methylbenzene-1,2-diamine;diaminitoluene;orthotda;orthotoluenediamine;ortho-toluenediamine;otd;vicinaltda</common:synonyms>
+      <common:synonyms xml:lang="en">3(or4)-methylbenzene-1,2-diamine;diaminitoluene;orthotda;orthotoluenediamine;ortho-toluenediamine;otd;vicinaltda</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

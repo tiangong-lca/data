@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,4,5-trifluorophenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3,4,5-trifluorophenol</common:synonyms>
+      <common:synonyms xml:lang="en">3,4,5-trifluorophenol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

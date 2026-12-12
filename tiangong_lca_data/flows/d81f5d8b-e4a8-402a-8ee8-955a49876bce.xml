@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-[2-[4-(1,1-dimethylethyl)phenyl]ethoxy]quinazoline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-[2-[4-(1,1-dimethylethyl)phenyl]-ethoxy]quinazoline;4-[2-[4-(1,1-dimethylethyl)phenyl]ethoxy]quinazoline;fenazaquin(iso)</common:synonyms>
+      <common:synonyms xml:lang="en">4-[2-[4-(1,1-dimethylethyl)phenyl]-ethoxy]quinazoline;4-[2-[4-(1,1-dimethylethyl)phenyl]ethoxy]quinazoline;fenazaquin(iso)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

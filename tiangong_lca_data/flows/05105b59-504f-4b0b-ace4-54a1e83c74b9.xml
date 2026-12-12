@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methyloctane-1,8-diamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;moda</common:synonyms>
+      <common:synonyms xml:lang="en">moda</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

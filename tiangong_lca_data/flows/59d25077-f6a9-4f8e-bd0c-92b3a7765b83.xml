@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">c16-18-(even numbered, c18-unsaturated)-alkylamines</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;amines,c16-18andc18-unsatd.alkyl;amines,c16-18andc18-unsatd.alkylthissubstanceisidentifiedbysdasubstancename:c16-c18andc18unsaturatedalkylamineandsdareportingnumber:11-029-00.;ialtad(tallowamine);noram;rofamint40;rofamintd40</common:synonyms>
+      <common:synonyms xml:lang="en">amines,c16-18andc18-unsatd.alkyl;amines,c16-18andc18-unsatd.alkylthissubstanceisidentifiedbysdasubstancename:c16-c18andc18unsaturatedalkylamineandsdareportingnumber:11-029-00.;ialtad(tallowamine);noram;rofamint40;rofamintd40</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

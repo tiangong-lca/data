@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 3,5,6-trichloropyridin-2-olate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodium3,5,6-trichloropyridin-2-olate;na-tripol</common:synonyms>
+      <common:synonyms xml:lang="en">sodium3,5,6-trichloropyridin-2-olate;na-tripol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

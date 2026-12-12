@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrocarbons, c14-30, olefin-rich</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hydrocarbons,c14-30,olefin-rich;isoparpfeed;isoparpfeed.;pentamer;pentamerd;pentamerk;pentamerk/v;pentamerv</common:synonyms>
+      <common:synonyms xml:lang="en">hydrocarbons,c14-30,olefin-rich;isoparpfeed;isoparpfeed.;pentamer;pentamerd;pentamerk;pentamerk/v;pentamerv</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

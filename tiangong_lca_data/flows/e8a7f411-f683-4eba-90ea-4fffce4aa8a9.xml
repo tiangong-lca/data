@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">5-ethyl-2,8-dimethyl-5-{[(propan-2-ylidene)amino]oxy}-4,6-dioxa-3,7-diaza-5-silanona-2,7-diene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-propanone,2,2&amp;#039;,2&amp;#039;&amp;#039;-[o,o&amp;#039;,o&amp;#039;&amp;#039;-(ethylsilylidyne)trioxime]othernames2-propanone,o,o&amp;#039;,o&amp;#039;&amp;#039;-(ethylsilylidyne)trioxime</common:synonyms>
+      <common:synonyms xml:lang="en">2-propanone,2,2',2''-[o,o',o''-(ethylsilylidyne)trioxime]othernames2-propanone,o,o',o''-(ethylsilylidyne)trioxime</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

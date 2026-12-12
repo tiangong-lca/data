@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ethyl 4,4,4-trifluoro-3-oxobutanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethyl4,4,4-trifluoroacetoacetate;acetoaceticacid,4,4,4-trifluoro-,ethylester;ethyl4,4,4-trifluoro-3-oxobutanoate;ethyltrifluoroacetylacetate</common:synonyms>
+      <common:synonyms xml:lang="en">ethyl4,4,4-trifluoroacetoacetate;acetoaceticacid,4,4,4-trifluoro-,ethylester;ethyl4,4,4-trifluoro-3-oxobutanoate;ethyltrifluoroacetylacetate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

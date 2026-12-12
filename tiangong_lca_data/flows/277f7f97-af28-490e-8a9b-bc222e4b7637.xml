@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of n,n',5,7-tetraphenyl-5,7,12,14-tetrahydroquinoxalino[2,3-b]phenazine-2,3-diamine and 5,7-diphenyl-5,7,12,14-tetrahydroquinoxalino[2,3-b]phenazine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzenamine,reactionproductswithanilinehydrochlorideandnitrobenzene,hydrochlorides</common:synonyms>
+      <common:synonyms xml:lang="en">benzenamine,reactionproductswithanilinehydrochlorideandnitrobenzene,hydrochlorides</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

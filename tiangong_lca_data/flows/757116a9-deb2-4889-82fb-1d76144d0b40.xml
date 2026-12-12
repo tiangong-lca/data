@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">but-2-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-butene;butene,mixed-1-and-2-isomers</common:synonyms>
+      <common:synonyms xml:lang="en">2-butene;butene,mixed-1-and-2-isomers</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

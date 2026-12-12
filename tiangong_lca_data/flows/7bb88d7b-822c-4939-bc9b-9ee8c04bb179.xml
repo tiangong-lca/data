@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-[(2-hydroxypropyl)(tridecyl)amino]propan-2-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-propanol,1,1&amp;#039;-(tridecylimino)bis-;2-propanol,1,1&amp;#039;-(tridecylimino)bis-(9ci);2-propanol,1,1&amp;#039;-(tridecylimino)di-(7ci);n-tridecyl-diisopropanolamin;tridecylbis(2-hydroxypropyl)amine</common:synonyms>
+      <common:synonyms xml:lang="en">2-propanol,1,1'-(tridecylimino)bis-;2-propanol,1,1'-(tridecylimino)bis-(9ci);2-propanol,1,1'-(tridecylimino)di-(7ci);n-tridecyl-diisopropanolamin;tridecylbis(2-hydroxypropyl)amine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

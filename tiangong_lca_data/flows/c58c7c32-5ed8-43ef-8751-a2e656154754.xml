@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butanedioic acid, [(6-oxido-6h-dibenz[c,e][1,2]oxaphosphorin-6-yl)methyl]-</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-(10-oxo-10h-9-oxa-10-phosphaphenanthren-10-ylmethyl)succinicacid;ukanolrd</common:synonyms>
+      <common:synonyms xml:lang="en">2-(10-oxo-10h-9-oxa-10-phosphaphenanthren-10-ylmethyl)succinicacid;ukanolrd</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

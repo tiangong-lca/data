@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">disodium thiosulfate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumthiosulphate</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumthiosulphate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

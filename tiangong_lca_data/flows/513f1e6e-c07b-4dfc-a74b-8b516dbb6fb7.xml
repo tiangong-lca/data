@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 2-(methylamino)ethanesulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiumn-methyltaurinate;n-methyltaurin40;n-methyltaurin62</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumn-methyltaurinate;n-methyltaurin40;n-methyltaurin62</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

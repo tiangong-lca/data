@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-isopropyl-5-methylcyclohexanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(+)-menthol;mentholddist.</common:synonyms>
+      <common:synonyms xml:lang="en">(+)-menthol;mentholddist.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

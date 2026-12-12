@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butanoic acid, 2-methyl-, ethyl ester</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethyl2-methylbutyrate</common:synonyms>
+      <common:synonyms xml:lang="en">ethyl2-methylbutyrate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

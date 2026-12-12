@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">glyoxyl acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glyoxylicacid;glyoxylicacid50%(aqueoussolution);glyoxylicacidliq50</common:synonyms>
+      <common:synonyms xml:lang="en">glyoxylicacid;glyoxylicacid50%(aqueoussolution);glyoxylicacidliq50</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

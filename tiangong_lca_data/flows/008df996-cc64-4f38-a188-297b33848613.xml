@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hafnium</baseName>
 </name>
-      <common:synonyms xml:lang="en">element;hafnium</common:synonyms>
+      <common:synonyms xml:lang="en">hafnium</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

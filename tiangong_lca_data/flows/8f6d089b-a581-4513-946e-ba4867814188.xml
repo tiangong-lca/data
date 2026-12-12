@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(1r,2s,5r)-2-isopropenyl-5-methylcylohexanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isopulegol;coolactp</common:synonyms>
+      <common:synonyms xml:lang="en">isopulegol;coolactp</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

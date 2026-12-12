@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tert-butyl isobutyl ether</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1-(1,1-dimethylethoxy)-2-methylpropane;ibtbe;isobutyl-tert.butylether;tert-butylisobutylether</common:synonyms>
+      <common:synonyms xml:lang="en">1-(1,1-dimethylethoxy)-2-methylpropane;ibtbe;isobutyl-tert.butylether;tert-butylisobutylether</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

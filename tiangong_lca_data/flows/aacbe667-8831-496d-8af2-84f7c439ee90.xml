@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-(4,6-dimethoxypyrimidin-2-yl)-3-[1-methyl-4-(2-methyl-2h-tetrazol-5-yl)pyrazol-5-ylsulfonyl]urea</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cyflumetofen (iso); 2-methoxyethyl (rs)-2-(4-tert-butylphenyl)-2-cyano-3-oxo-3-(α,α,α-trifluoro-o-tolyl)propionate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

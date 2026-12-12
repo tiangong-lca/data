@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cgi 113</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cgi113</common:synonyms>
+      <common:synonyms xml:lang="en">cgi113</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

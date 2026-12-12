@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-(otanoylamino)acetic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n-(1-oxooctyl)glycine</common:synonyms>
+      <common:synonyms xml:lang="en">n-(1-oxooctyl)glycine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

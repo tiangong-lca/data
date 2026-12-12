@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-dimethoxy-2-nitrobenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,4-dimethoxy-2-nitrobenzene;1,4-dimethoxy-2-nitrobenzol;2,5-dimethoxynitrobenzene;benzene,1,4-dimethoxy-2-nitro-;nitro-me;nitrohydroquinonedimethylether;nme</common:synonyms>
+      <common:synonyms xml:lang="en">1,4-dimethoxy-2-nitrobenzene;1,4-dimethoxy-2-nitrobenzol;2,5-dimethoxynitrobenzene;benzene,1,4-dimethoxy-2-nitro-;nitro-me;nitrohydroquinonedimethylether;nme</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

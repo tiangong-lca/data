@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>dd2f989e-3a51-4c4c-9ba3-6b869459092b</common:UUID>
       <name>
-        <baseName xml:lang="en">[1α(e),2β]-1-(2,6,6-trimethylcyclohex-3-en-1-yl)but-2-en-1-one/n</baseName>
+        <baseName xml:lang="en">[1α(e),2β]-1-(2,6,6-trimethylcyclohex-3-en-1-yl)but-2-en-1-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[1î±(e),2î²]-1-(2,6,6-trimethylcyclohex-3-en-1-yl)but-2-en-1-one;deltaroseketone(deltadamascone);dihydrofloriffonetd;î´-1-(2,6,6-trimethyl-3-cyclohexen-1-yl)-2-buten-1-one;î´-damascone</common:synonyms>
+      <common:synonyms xml:lang="en">[1î±(e),2î²]-1-(2,6,6-trimethylcyclohex-3-en-1-yl)but-2-en-1-one;deltaroseketone(deltadamascone);dihydrofloriffonetd;î´-1-(2,6,6-trimethyl-3-cyclohexen-1-yl)-2-buten-1-one;î´-damascone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">distillates (petroleum), heavy straight-run</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;distillates(petroleum),heavystraight-run;distillates(petroleum),heavystraight-runacomplexcombinationofhydrocarbonsproducedbytheatmosphericdistillationofcrudeoil.itboilsintherangeofapproximately288â°cto471â°c(550â°fto880â°f).;hsgasoil;hshvygasoil;lshvygasoil</common:synonyms>
+      <common:synonyms xml:lang="en">distillates(petroleum),heavystraight-run;distillates(petroleum),heavystraight-runacomplexcombinationofhydrocarbonsproducedbytheatmosphericdistillationofcrudeoil.itboilsintherangeofapproximately288â°cto471â°c(550â°fto880â°f).;hsgasoil;hshvygasoil;lshvygasoil</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

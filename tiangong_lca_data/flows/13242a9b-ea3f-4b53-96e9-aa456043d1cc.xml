@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,4-bis(dodecylthiomethyl)-6-methyl-phenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cg23-0726;evernox1726;kinox1726</common:synonyms>
+      <common:synonyms xml:lang="en">cg23-0726;evernox1726;kinox1726</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

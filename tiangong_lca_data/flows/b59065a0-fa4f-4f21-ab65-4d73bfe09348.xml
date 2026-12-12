@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ester of rosin with triethylene glycol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;resinacidsandrosinacids,esterswithtriethyleneglycol;dercoltg100;dercoltg40;dercoltg800;dercoltg90</common:synonyms>
+      <common:synonyms xml:lang="en">resinacidsandrosinacids,esterswithtriethyleneglycol;dercoltg100;dercoltg40;dercoltg800;dercoltg90</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

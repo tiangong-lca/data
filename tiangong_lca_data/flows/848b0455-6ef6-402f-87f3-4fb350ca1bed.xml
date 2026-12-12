@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl 3-methylbut-2-enoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methyl3-methyl-2-butenoate;3-methyl-2-butenoicacidmethylester;3-methylcrotonicacidmethylester;dimethylacrylicacidmethylester;dimethylacrylsã¤uremethylester</common:synonyms>
+      <common:synonyms xml:lang="en">methyl3-methyl-2-butenoate;3-methyl-2-butenoicacidmethylester;3-methylcrotonicacidmethylester;dimethylacrylicacidmethylester;dimethylacrylsã¤uremethylester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

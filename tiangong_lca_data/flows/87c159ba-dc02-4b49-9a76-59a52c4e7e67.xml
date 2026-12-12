@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>87c159ba-dc02-4b49-9a76-59a52c4e7e67</common:UUID>
       <name>
-        <baseName xml:lang="en">n-(3-aminopropyl)-n-dodecylpropane-1,3-diamine/n</baseName>
+        <baseName xml:lang="en">n-(3-aminopropyl)-n-dodecylpropane-1,3-diamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n-(3-aminopropyl)-n-dodecylpropane-1,3-diamine;n-(3-aminopropyl)-n-dodecylpropane-1,3-diamine(diamine);lonzabacâ?¢12;lonzabacâ?¢12.100;lonzabacâ?¢12.30</common:synonyms>
+      <common:synonyms xml:lang="en">n-(3-aminopropyl)-n-dodecylpropane-1,3-diamine;n-(3-aminopropyl)-n-dodecylpropane-1,3-diamine(diamine);lonzabacâ?¢12;lonzabacâ?¢12.100;lonzabacâ?¢12.30</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

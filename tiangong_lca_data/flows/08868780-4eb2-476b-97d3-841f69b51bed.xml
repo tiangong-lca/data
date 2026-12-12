@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4,4',4''-butane-1,1,3-triyltris(2-tert-butyl-5-methylphenol)</baseName>
 </name>
-      <common:synonyms xml:lang="en">4,4&amp;#039;,4&amp;#039;&amp;#039;-(1-methylpropanyl-3-ylidene)tris[6-tert-butyl-m-cresol];4,4&amp;#039;,4&amp;#039;&amp;#039;-butane-1,1,3-triyltris(2-tert-butyl-5-methylphenol);4-[1,3-bis(5-tert-butyl-4-hydroxy-2-methylphenyl)butyl]-2-tert-butyl-5-methylphenol;4,4',4''-butane-1,1,3-triyltris(2-tert-butyl-5-methylphenol)</common:synonyms>
+      <common:synonyms xml:lang="en">4,4',4''-(1-methylpropanyl-3-ylidene)tris[6-tert-butyl-m-cresol];4,4',4''-butane-1,1,3-triyltris(2-tert-butyl-5-methylphenol);4-[1,3-bis(5-tert-butyl-4-hydroxy-2-methylphenyl)butyl]-2-tert-butyl-5-methylphenol;4,4',4''-butane-1,1,3-triyltris(2-tert-butyl-5-methylphenol)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">nonane-1,9-diamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;nonamethylenediamine;nmda</common:synonyms>
+      <common:synonyms xml:lang="en">nonamethylenediamine;nmda</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

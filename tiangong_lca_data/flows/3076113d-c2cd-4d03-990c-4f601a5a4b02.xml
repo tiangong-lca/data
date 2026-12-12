@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>3076113d-c2cd-4d03-990c-4f601a5a4b02</common:UUID>
       <name>
-        <baseName xml:lang="en">4-amino-n-(1,1-dimethylethyl)-4,5-dihydro-3-(1-methylethyl)-5-oxo-1h-1,2,4-triazole-1-carboxamide/n</baseName>
+        <baseName xml:lang="en">4-amino-n-(1,1-dimethylethyl)-4,5-dihydro-3-(1-methylethyl)-5-oxo-1h-1,2,4-triazole-1-carboxamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1h-1,2,4-triazole-1-carboxamide,4-amino-n-(1,1-dimethylethyl)-4,5-dihydro-3-(1-methylethyl)-5-oxo-othernames4-amino-n-(1,1-dimethylethyl)-4,5-dihydro-3-(1-methylethyl)-5-oxo-1h-1,2,4-triazole-1-carboxamide</common:synonyms>
+      <common:synonyms xml:lang="en">1h-1,2,4-triazole-1-carboxamide,4-amino-n-(1,1-dimethylethyl)-4,5-dihydro-3-(1-methylethyl)-5-oxo-othernames4-amino-n-(1,1-dimethylethyl)-4,5-dihydro-3-(1-methylethyl)-5-oxo-1h-1,2,4-triazole-1-carboxamide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

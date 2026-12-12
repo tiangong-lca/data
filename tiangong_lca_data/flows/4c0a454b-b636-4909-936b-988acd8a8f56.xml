@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetrahydro-2(1h)-pyrimidinone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;perhydropyrimidin-2-one;2(1h)-pyrimidinone,tetrahydro-(6ci,7ci,8ci,9ci);2-ketohexahydropyrimidine;n,n&amp;#039;-trimethyleneurea;propyleneurea;tetrahydro-2(1h)-pyrimidinone;tetrahydro-2-pyrimidone;urea,n,n&amp;#039;-1,3-propanediyl-</common:synonyms>
+      <common:synonyms xml:lang="en">perhydropyrimidin-2-one;2(1h)-pyrimidinone,tetrahydro-(6ci,7ci,8ci,9ci);2-ketohexahydropyrimidine;n,n'-trimethyleneurea;propyleneurea;tetrahydro-2(1h)-pyrimidinone;tetrahydro-2-pyrimidone;urea,n,n'-1,3-propanediyl-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

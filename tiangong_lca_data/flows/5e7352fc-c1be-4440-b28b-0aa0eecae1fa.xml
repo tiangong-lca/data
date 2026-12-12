@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ketoprofen</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ketoprofen</common:synonyms>
+      <common:synonyms xml:lang="en">ketoprofen</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

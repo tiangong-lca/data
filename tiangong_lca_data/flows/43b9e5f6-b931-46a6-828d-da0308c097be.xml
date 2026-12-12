@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">petrolatum (petroleum), oxidized, calcium salt</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;petrolatum(petroleum),oxidized,calciumsalt</common:synonyms>
+      <common:synonyms xml:lang="en">petrolatum(petroleum),oxidized,calciumsalt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

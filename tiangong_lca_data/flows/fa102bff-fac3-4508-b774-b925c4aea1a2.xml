@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-[2-(dimethylamino)ethoxy]ethyl n-{3-[2-(2-(dimethylamino)ethoxy)ethoxycarbonylaminomethyl]-3,5,5-trimethylcyclohexyl}carbamate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;uax-1179;ef600;ef-600</common:synonyms>
+      <common:synonyms xml:lang="en">uax-1179;ef600;ef-600</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

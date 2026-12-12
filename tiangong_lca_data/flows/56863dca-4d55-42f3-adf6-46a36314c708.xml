@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzene-1,2,4,5-tetracarboxylic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzene-1,2,4,5-tetracarboxylicacid;pam;pma;pyromelliticacid</common:synonyms>
+      <common:synonyms xml:lang="en">benzene-1,2,4,5-tetracarboxylicacid;pam;pma;pyromelliticacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

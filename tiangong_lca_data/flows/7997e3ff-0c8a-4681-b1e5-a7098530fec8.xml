@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">acetohexamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;acetohexamide</common:synonyms>
+      <common:synonyms xml:lang="en">acetohexamide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

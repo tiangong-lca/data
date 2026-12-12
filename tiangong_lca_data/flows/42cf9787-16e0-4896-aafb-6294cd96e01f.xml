@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">pent-2-enenitrile</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(z)-pent-2-enenitrile;c2pn</common:synonyms>
+      <common:synonyms xml:lang="en">(z)-pent-2-enenitrile;c2pn</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

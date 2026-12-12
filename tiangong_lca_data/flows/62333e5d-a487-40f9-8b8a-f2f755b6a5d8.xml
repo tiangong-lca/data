@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">glycerides, c16-18 mono- and di-</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glycerides,c16-18mono-anddi-;bc130;chint:fce(glycerol)mono/diec16-18;cithrol0795;cithrolgms-30;cithrolgms-40;dubgms;geleol;gms;imwitor900k;imwitor900p;palmsurfgms40;palmsurfgms40se;palmsurfgms50;palmsurfgms50se;phaseireachkandidat;radiamulsmg2143;radiamulsmg2146;radiamulsmg2164k;radiamulsmg2165k;radiamulsmg2341;radiamulsmg2342;radiamulsmg2604k;radiamulsmg2642k;radiamulsmg2643;radiamulsmg2655;radiasurf7140;radiasurf7142;radiasurf7143;radiasurf7343;radiasurf7600;radiasurf7601;radiasurf7641;radiasurf7643</common:synonyms>
+      <common:synonyms xml:lang="en">glycerides,c16-18mono-anddi-;bc130;chint:fce(glycerol)mono/diec16-18;cithrol0795;cithrolgms-30;cithrolgms-40;dubgms;geleol;gms;imwitor900k;imwitor900p;palmsurfgms40;palmsurfgms40se;palmsurfgms50;palmsurfgms50se;radiamulsmg2143;radiamulsmg2146;radiamulsmg2164k;radiamulsmg2165k;radiamulsmg2341;radiamulsmg2342;radiamulsmg2604k;radiamulsmg2642k;radiamulsmg2643;radiamulsmg2655;radiasurf7140;radiasurf7142;radiasurf7143;radiasurf7343;radiasurf7600;radiasurf7601;radiasurf7641;radiasurf7643</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

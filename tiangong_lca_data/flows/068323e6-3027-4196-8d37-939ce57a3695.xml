@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">deserpidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;deserpidine</common:synonyms>
+      <common:synonyms xml:lang="en">deserpidine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">mixture of 2,4-dichloro-1-methylbenzene; 1,4-dichloro-2-methylbenzene; 1,2-dichloro-4-methylbenzene; 1,2-dichloro-3-methylbenzene; 1,3-dichloro-2-methylbenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dichloromethylbenzene;ar,ar&amp;#039;-dichlorotoluene;dichlorotoluene-mixture</common:synonyms>
+      <common:synonyms xml:lang="en">dichloromethylbenzene;ar,ar'-dichlorotoluene;dichlorotoluene-mixture</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

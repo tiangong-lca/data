@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">turpentine</baseName>
 </name>
-      <common:synonyms xml:lang="en">0.0;indonesianturpentineoil;turpentineoil;essencedeterebenthine;gumturpentile;gumturpentineoil;gumturpentineoil,consistingofthevolatilefractionresultingfromthedistillationofoleoresincollectedbytappingsoftwoodsfrompinaceaderivatives(genus:pinus).itconsistsofterpenes,mainlymonoterpenessuchasalpha-pineneandbeta-pinene.;turpentine;turpentine,oil;turpentine,oil(gum)</common:synonyms>
+      <common:synonyms xml:lang="en">indonesianturpentineoil;turpentineoil;essencedeterebenthine;gumturpentile;gumturpentineoil;gumturpentineoil,consistingofthevolatilefractionresultingfromthedistillationofoleoresincollectedbytappingsoftwoodsfrompinaceaderivatives(genus:pinus).itconsistsofterpenes,mainlymonoterpenessuchasalpha-pineneandbeta-pinene.;turpentine;turpentine,oil;turpentine,oil(gum)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

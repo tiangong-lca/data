@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">isopentane</baseName>
 </name>
-      <common:synonyms xml:lang="en">2-methylbutane;isopentane;butane, 2-methyl-;iso-pentane;isopentanefraction;notapplicable;pentaani,iso-othernamesiso-pentane;2-methyl-butane;butane,2-methyl-;isopentate;izopentã¡n;(CH3)2CH-CH2-CH3;1,1,2-Trimethylethane;1,1-dimethylpropane;2-Methylbutane;AC1L1MSJ;AC1Q1P26;AC1Q2S06;Butane (field grade);Butane (petroleum);Butane, 2-methyl-;Butane-isobutane stream (petroleum);Butanes;Dimethylethylmethane;Ethyldimethylmethane;Field butane;I14-9544;Isoamylhydride;LTBB004438;Mixed butanes;Mixed butanes (petroleum);iso-C5H12;iso-Pentane</common:synonyms>
+      <common:synonyms xml:lang="en">2-methylbutane;isopentane;butane, 2-methyl-;iso-pentane;isopentanefraction;pentaani,iso-othernamesiso-pentane;2-methyl-butane;butane,2-methyl-;isopentate;izopentã¡n;(CH3)2CH-CH2-CH3;1,1,2-Trimethylethane;1,1-dimethylpropane;2-Methylbutane;AC1L1MSJ;AC1Q1P26;AC1Q2S06;Butane (field grade);Butane (petroleum);Butane, 2-methyl-;Butane-isobutane stream (petroleum);Butanes;Dimethylethylmethane;Ethyldimethylmethane;Field butane;I14-9544;Isoamylhydride;LTBB004438;Mixed butanes;Mixed butanes (petroleum);iso-C5H12;iso-Pentane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

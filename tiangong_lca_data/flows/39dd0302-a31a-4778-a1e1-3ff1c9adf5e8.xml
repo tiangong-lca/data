@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2,4-trimethylpentane-1,3-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,2,4-trimethylpentane-1,3-diol;tmpd</common:synonyms>
+      <common:synonyms xml:lang="en">2,2,4-trimethylpentane-1,3-diol;tmpd</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(1r,4r,5s)-6,6-dimethyl-4-(tribromomethyl)-3-oxabicyclo[3.1.0]hexan-2-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(1r,4r,5s)-6,6-dimethyl-4-(tribromomethyl)-3-oxabicyclo[3.1.0]hexan-2-one;haloester</common:synonyms>
+      <common:synonyms xml:lang="en">(1r,4r,5s)-6,6-dimethyl-4-(tribromomethyl)-3-oxabicyclo[3.1.0]hexan-2-one;haloester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

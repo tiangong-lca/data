@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-isocyanato-4-methylbenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;p-tolylisocyanate;1-isocyanato-4-methylbenzene;4-isocyanatotoluene-;4-methylphenylisocyanate;4-tolyl-isocyanate-;benzene,1-isocyanato-4-methyl-;isocyanic-acid,-p-tolyl-ester-;p-isocyanatotoluene-;p-methylphenyl-isocyanate-;p-toluene-isocyanate-;p-tolyl-isocyanate-</common:synonyms>
+      <common:synonyms xml:lang="en">p-tolylisocyanate;1-isocyanato-4-methylbenzene;4-isocyanatotoluene-;4-methylphenylisocyanate;4-tolyl-isocyanate-;benzene,1-isocyanato-4-methyl-;isocyanic-acid,-p-tolyl-ester-;p-isocyanatotoluene-;p-methylphenyl-isocyanate-;p-toluene-isocyanate-;p-tolyl-isocyanate-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

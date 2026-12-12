@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, vegetable-oil, sulfated, sodium salts</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,vegetable-oil,sulfated,sodiumsalts</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,vegetable-oil,sulfated,sodiumsalts</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

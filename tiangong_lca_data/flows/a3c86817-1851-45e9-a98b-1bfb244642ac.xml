@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium perborate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;perboricacid,sodiumsalt;perboricacid,sodiumsalt,monohydrate;perboricacid,sodiumsalt,tetrahydrate;[containing&amp;lt;0,1%(w/w)ofparticleswithanaerodynamicdiameterofbelow50âµm];[containing=0,1%(w/w)ofparticleswithanaerodynamicdiameterofbelow50âµm];sodiumperboratemonohydrate;sodiumperboratetetrahydrate</common:synonyms>
+      <common:synonyms xml:lang="en">perboricacid,sodiumsalt;perboricacid,sodiumsalt,monohydrate;perboricacid,sodiumsalt,tetrahydrate;[containing&lt;0,1%(w/w)ofparticleswithanaerodynamicdiameterofbelow50âµm];[containing=0,1%(w/w)ofparticleswithanaerodynamicdiameterofbelow50âµm];sodiumperboratemonohydrate;sodiumperboratetetrahydrate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

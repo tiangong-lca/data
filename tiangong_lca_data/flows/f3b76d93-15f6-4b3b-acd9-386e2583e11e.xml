@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n,n-dimethyltetradecan-1-amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dimethyl(tetradecyl)amine;adma(r)14amine;at-1214;at-1214a;at-1218a;at-1218af;at-1218am;at-1218an;at-1263a;at-1265a;at-1270lffa;at-1270a;at-1270ae;at-1270af;at-1450a;at-1495a;dimlac14</common:synonyms>
+      <common:synonyms xml:lang="en">dimethyl(tetradecyl)amine;adma(r)14amine;at-1214;at-1214a;at-1218a;at-1218af;at-1218am;at-1218an;at-1263a;at-1265a;at-1270lffa;at-1270a;at-1270ae;at-1270af;at-1450a;at-1495a;dimlac14</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

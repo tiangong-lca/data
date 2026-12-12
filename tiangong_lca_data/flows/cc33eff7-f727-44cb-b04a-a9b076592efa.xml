@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n,n-dimethyldecanamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n-dimethyldecan-1-amide;c10;c10fadma;esolv10</common:synonyms>
+      <common:synonyms xml:lang="en">n,n-dimethyldecan-1-amide;c10;c10fadma;esolv10</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

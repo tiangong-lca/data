@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzyltoluene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzyltoluene;benzene,methyl(phenylmethyl)-;ilexanpsa;marlothermlh</common:synonyms>
+      <common:synonyms xml:lang="en">benzyltoluene;benzene,methyl(phenylmethyl)-;ilexanpsa;marlothermlh</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

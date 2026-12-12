@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>6e8e2517-989b-45de-83b4-95f52f9267eb</common:UUID>
       <name>
-        <baseName xml:lang="en">reaction mass of  1-(3-isopropylphenyl)-1-methylethyl hydroperoxide and 1-(4-isopropylphenyl)-1-methylethyl hydroperoxide</baseName>
+        <baseName xml:lang="en">reaction mass of 1-(3-isopropylphenyl)-1-methylethyl hydroperoxide and 1-(4-isopropylphenyl)-1-methylethyl hydroperoxide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;diisopropylbenzenehydroperoxide</common:synonyms>
+      <common:synonyms xml:lang="en">diisopropylbenzenehydroperoxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-ethyl-4-methyl-1h-imidazole</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-ethyl-4-methylimidazole;1h-imidazole,2-ethyl-4-methyl-(9ci);2-ethyl-4-methyl-1h-imidazole;2e4mz;4-methyl-2-ethylimidazole;curezol2e4mz;emi24;epicureemi24;imidazole,2-ethyl-4(or5)-methyl-(7ci);imidazole,2-ethyl-4-methyl-(8ci)</common:synonyms>
+      <common:synonyms xml:lang="en">2-ethyl-4-methylimidazole;1h-imidazole,2-ethyl-4-methyl-(9ci);2-ethyl-4-methyl-1h-imidazole;2e4mz;4-methyl-2-ethylimidazole;curezol2e4mz;emi24;epicureemi24;imidazole,2-ethyl-4(or5)-methyl-(7ci);imidazole,2-ethyl-4-methyl-(8ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

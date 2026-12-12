@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl decanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methyldecanoate;ce-1098;ce-1099</common:synonyms>
+      <common:synonyms xml:lang="en">methyldecanoate;ce-1098;ce-1099</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

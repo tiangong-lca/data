@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-benzyl-1-phenylmethanamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dibenzylamine;(n-benzylaminomethyl)benzene;benzenemethanamine,n-(phenylmethyl-);dba;n,n-dibenzylamine;n-benzylbenzylamine</common:synonyms>
+      <common:synonyms xml:lang="en">dibenzylamine;(n-benzylaminomethyl)benzene;benzenemethanamine,n-(phenylmethyl-);dba;n,n-dibenzylamine;n-benzylbenzylamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

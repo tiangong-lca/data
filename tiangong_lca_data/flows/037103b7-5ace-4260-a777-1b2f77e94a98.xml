@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">oxepan-2-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hexan-6-olide;placcelm</common:synonyms>
+      <common:synonyms xml:lang="en">hexan-6-olide;placcelm</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-(4-{4-[difluoro(3,4,5-trifluorophenoxy)methyl]-3,5-difluorophenyl}phenyl)-5-ethyloxane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2h-pyran,2-[4&amp;#039;-[difluoro(3,4,5-trifluorophenoxy)methyl]-3&amp;#039;,5&amp;#039;-difluoro[1,1&amp;#039;-biphenyl]-4-yl]-5-ethyltetrahydro-othernames2-[4&amp;#039;-[difluor(3,4,5-trifluorphenoxy)methyl]-3&amp;#039;,5&amp;#039;-difluor[1,1&amp;#039;-biphenyl]-4-yl]-5-ethyltetrahydro-2h-pyrane</common:synonyms>
+      <common:synonyms xml:lang="en">2h-pyran,2-[4'-[difluoro(3,4,5-trifluorophenoxy)methyl]-3',5'-difluoro[1,1'-biphenyl]-4-yl]-5-ethyltetrahydro-othernames2-[4'-[difluor(3,4,5-trifluorphenoxy)methyl]-3',5'-difluor[1,1'-biphenyl]-4-yl]-5-ethyltetrahydro-2h-pyrane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

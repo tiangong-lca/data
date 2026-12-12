@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-[1-hydroxy-2-(methylamino)ethyl]phenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phenylephrine</common:synonyms>
+      <common:synonyms xml:lang="en">phenylephrine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

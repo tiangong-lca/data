@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>1577b8a4-4d17-4990-820a-ff2d80eb7576</common:UUID>
       <name>
-        <baseName xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl )-3-pentanone</baseName>
+        <baseName xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone;3m(tm)novec(tm)1230fireprotectionfluid;3m(tm)novec(tm)612magnesiumprotectionfluid;3m(tm)novec(tm)649engineeredfluid</common:synonyms>
+      <common:synonyms xml:lang="en">1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone;3m(tm)novec(tm)1230fireprotectionfluid;3m(tm)novec(tm)612magnesiumprotectionfluid;3m(tm)novec(tm)649engineeredfluid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

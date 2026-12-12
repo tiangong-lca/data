@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,4-bis(1,1-dimethylethyl)phenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,4-di-tert-butylphenol;2,4-bis(1,1-dimethylethyl)phenol;2,4-bis(tert-butyl)phenol;2,4-di-tert-butylhydroxybenzene;agidol10;phenol,2,4-bis(1,1-dimethylethyl)-(9ci);phenol,2,4-di-tert-butyl-(8ci)</common:synonyms>
+      <common:synonyms xml:lang="en">2,4-di-tert-butylphenol;2,4-bis(1,1-dimethylethyl)phenol;2,4-bis(tert-butyl)phenol;2,4-di-tert-butylhydroxybenzene;agidol10;phenol,2,4-bis(1,1-dimethylethyl)-(9ci);phenol,2,4-di-tert-butyl-(8ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

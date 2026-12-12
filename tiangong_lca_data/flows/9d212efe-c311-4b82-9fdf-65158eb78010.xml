@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">amine, tri(n-c8,c10-alkyl)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;amines,tri-c8-10-alkyl</common:synonyms>
+      <common:synonyms xml:lang="en">amines,tri-c8-10-alkyl</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

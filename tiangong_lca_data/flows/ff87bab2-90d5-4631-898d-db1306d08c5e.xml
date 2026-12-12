@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium fluoride</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumfluoride;fluopraynafextrapure;fluopraynaftechpure</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumfluoride;fluopraynafextrapure;fluopraynaftechpure</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

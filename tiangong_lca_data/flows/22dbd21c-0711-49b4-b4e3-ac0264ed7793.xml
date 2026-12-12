@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c16-22</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c16-22;fattyacids,c16-22thissubstanceisidentifiedbysdasubstancename:c16-c22alkylcarboxylicacidandsdareportingnumber:21-005-00.;palmeraa4020;palmeraalc80;prifrac2991;prifrac2996;radiacid0075;radiacid0161;radiacid0558</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c16-22;fattyacids,c16-22thissubstanceisidentifiedbysdasubstancename:c16-c22alkylcarboxylicacidandsdareportingnumber:21-005-00.;palmeraa4020;palmeraalc80;prifrac2991;prifrac2996;radiacid0075;radiacid0161;radiacid0558</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

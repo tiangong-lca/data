@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dipropylene glycol dimethyl ether</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dpg-dme;proglyde*dmmglycoldiether;proglyde*dmmglycolether</common:synonyms>
+      <common:synonyms xml:lang="en">dpg-dme;proglyde*dmmglycoldiether;proglyde*dmmglycolether</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

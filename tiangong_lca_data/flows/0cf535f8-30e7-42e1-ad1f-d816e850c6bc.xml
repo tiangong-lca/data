@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>0cf535f8-30e7-42e1-ad1f-d816e850c6bc</common:UUID>
       <name>
-        <baseName xml:lang="en">reaction mass of α,α-4-trimethyl-(1s)-3-cyclohexene-1-methanol and α,α-4-trimethyl-(1r)-3-cyclohexene-1-methanol and 1-methyl-4-(1-methylethylidene)-cyclohexanol /n</baseName>
+        <baseName xml:lang="en">reaction mass of α,α-4-trimethyl-(1s)-3-cyclohexene-1-methanol and α,α-4-trimethyl-(1r)-3-cyclohexene-1-methanol and 1-methyl-4-(1-methylethylidene)-cyclohexanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;terpineol;pineoil;terpineolpure;unipineâ®85</common:synonyms>
+      <common:synonyms xml:lang="en">terpineol;pineoil;terpineolpure;unipineâ®85</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

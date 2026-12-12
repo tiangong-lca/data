@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2-dimethylpropanoyl chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;pivaloylchloride;1,1-dimethylethanecarbonylchloride;2,2-dimethylpropanoylchloride;2,2-dimethylpropionicacidchloride;2,2-dimethylpropionylchloride;neopentanoylchloride;pivalicacidchloride;pivalolylchloride;pivaloylchloride(6ci,7ci,8ci);pivaloylchlorid;pivalylchloride;propanoylchloride,2,2-dimethyl-;propanoylchloride,2,2-dimethyl-(9ci);tert-butylchloroketone;tert-butylcarbonylchloride</common:synonyms>
+      <common:synonyms xml:lang="en">pivaloylchloride;1,1-dimethylethanecarbonylchloride;2,2-dimethylpropanoylchloride;2,2-dimethylpropionicacidchloride;2,2-dimethylpropionylchloride;neopentanoylchloride;pivalicacidchloride;pivalolylchloride;pivaloylchloride(6ci,7ci,8ci);pivaloylchlorid;pivalylchloride;propanoylchloride,2,2-dimethyl-;propanoylchloride,2,2-dimethyl-(9ci);tert-butylchloroketone;tert-butylcarbonylchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

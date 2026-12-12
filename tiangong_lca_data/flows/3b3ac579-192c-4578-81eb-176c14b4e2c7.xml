@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of n-phenyl,n'-o-tolyl-phenylene diamine, n,n'-diphenyl-p-phenylene diamine and n,n'-di-o-tolyl-phenylene diamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,4-benzenediamine,n,n&amp;#039;-mixedphandtolylderivs.;1,4-benzenediamine,n,n&amp;#039;-mixedphenylandtolylderivatives(benpat);accinox100;blendofphenylandtolylp-phenylenediamines;dapd;mixeddi-aryl-p-phenylenediamines;mixeddiaryl-p-phenylenediamines;naugard496;novazoneas;vulkanox3100;wingstay100;wtrnumber4a</common:synonyms>
+      <common:synonyms xml:lang="en">1,4-benzenediamine,n,n'-mixedphandtolylderivs.;1,4-benzenediamine,n,n'-mixedphenylandtolylderivatives(benpat);accinox100;blendofphenylandtolylp-phenylenediamines;dapd;mixeddi-aryl-p-phenylenediamines;mixeddiaryl-p-phenylenediamines;naugard496;novazoneas;vulkanox3100;wingstay100;wtrnumber4a</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

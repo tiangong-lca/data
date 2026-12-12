@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">5,5'-[propane-2,2-diylbis(4,1-phenyleneoxy)]bis(2-benzofuran-1,3-dione)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4,4&amp;#039;-[(isopropylidene)bis(p-phenyleneoxy)]diphthalicdianhydride;bpa-da</common:synonyms>
+      <common:synonyms xml:lang="en">4,4'-[(isopropylidene)bis(p-phenyleneoxy)]diphthalicdianhydride;bpa-da</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

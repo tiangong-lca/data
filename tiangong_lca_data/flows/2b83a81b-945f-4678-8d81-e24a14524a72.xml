@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1h-benzimidazole-2-thiol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzimidazole-2-thiol;nocracmb</common:synonyms>
+      <common:synonyms xml:lang="en">benzimidazole-2-thiol;nocracmb</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

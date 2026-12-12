@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-disulfanediyldioctadecane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dioctadecyldisulphide</common:synonyms>
+      <common:synonyms xml:lang="en">dioctadecyldisulphide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

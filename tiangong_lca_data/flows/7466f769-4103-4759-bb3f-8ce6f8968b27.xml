@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cadmium dichloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;cadmiumchloride</common:synonyms>
+      <common:synonyms xml:lang="en">cadmiumchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>73c5dd1b-d974-43e5-a016-0cb5fd046ac1</common:UUID>
       <name>
-        <baseName xml:lang="en">3,3-dimethoxy-8,8,9,9-/ntetramethyl-2-oxa-7-thia-3,8-disiladecane</baseName>
+        <baseName xml:lang="en">3,3-dimethoxy-8,8,9,9-tetramethyl-2-oxa-7-thia-3,8-disiladecane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;modifierf1b</common:synonyms>
+      <common:synonyms xml:lang="en">modifierf1b</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction product of dodecene-1 with mercaptoethanol, ethyleneoxide and sulfuric acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sulfoniumcompounds,c11-14-alkylbis(hydroxyethyl),2-hydroxyethylsulfates(salts)</common:synonyms>
+      <common:synonyms xml:lang="en">sulfoniumcompounds,c11-14-alkylbis(hydroxyethyl),2-hydroxyethylsulfates(salts)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

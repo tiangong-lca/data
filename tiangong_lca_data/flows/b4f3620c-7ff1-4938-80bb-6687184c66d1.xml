@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">diisononyl adipate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;diisononyladipate;adipicacid,diisononylester(8ci);dina;hexanedioicacid,diisononylester(9ci);isononylalcohol,adipate(2:1);plastomolldna;sansocizerdina</common:synonyms>
+      <common:synonyms xml:lang="en">diisononyladipate;adipicacid,diisononylester(8ci);dina;hexanedioicacid,diisononylester(9ci);isononylalcohol,adipate(2:1);plastomolldna;sansocizerdina</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

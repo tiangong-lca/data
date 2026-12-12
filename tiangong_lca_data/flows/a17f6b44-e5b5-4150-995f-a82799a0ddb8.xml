@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alkenes, c6-10, hydroformylation products, high-boiling</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alkenes,c6-10,hydroformylationproducts,high-boiling;alkenes,c6-10,hydroformylationproducts,high-boilingthehighboilingresiduumfromthedistillationofc7-11alcohols.;mixedhof</common:synonyms>
+      <common:synonyms xml:lang="en">alkenes,c6-10,hydroformylationproducts,high-boiling;alkenes,c6-10,hydroformylationproducts,high-boilingthehighboilingresiduumfromthedistillationofc7-11alcohols.;mixedhof</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

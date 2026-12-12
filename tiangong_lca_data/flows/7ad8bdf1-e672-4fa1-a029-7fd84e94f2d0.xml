@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-[(6-chloropyridin-3-yl)methyl]-2,2-difluoroethanamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

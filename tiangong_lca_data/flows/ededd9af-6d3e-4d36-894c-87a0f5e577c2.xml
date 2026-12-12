@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(r)-alpha-amino-4-hydroxybenzeneacetic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;d-n-(4-hydroxyphenyl)glycine;fgh</common:synonyms>
+      <common:synonyms xml:lang="en">d-n-(4-hydroxyphenyl)glycine;fgh</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

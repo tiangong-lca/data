@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alcohols, c12-13</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alcohols,c12-13;alchem123</common:synonyms>
+      <common:synonyms xml:lang="en">alcohols,c12-13;alchem123</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

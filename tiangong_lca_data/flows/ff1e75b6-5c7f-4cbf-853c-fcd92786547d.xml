@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">barium sulfide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;bariumsulphide;bariumsulfide</common:synonyms>
+      <common:synonyms xml:lang="en">bariumsulphide;bariumsulfide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

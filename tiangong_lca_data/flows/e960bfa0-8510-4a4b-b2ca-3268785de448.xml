@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butyl methylphosphinate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phosphinicacid,p-methyl-,butylester</common:synonyms>
+      <common:synonyms xml:lang="en">phosphinicacid,p-methyl-,butylester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

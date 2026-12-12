@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-(carboxymethyl)-3-(dodecanoylamino)-n,n-dimethylpropan-1-aminium hydroxide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(carboxymethyl)dimethyl-3-[(1-oxododecyl)amino]propylammoniumhydroxide</common:synonyms>
+      <common:synonyms xml:lang="en">(carboxymethyl)dimethyl-3-[(1-oxododecyl)amino]propylammoniumhydroxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

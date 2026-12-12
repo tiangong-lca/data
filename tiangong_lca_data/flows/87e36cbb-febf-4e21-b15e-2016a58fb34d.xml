@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-anilino-5-methyl-5-(4-phenoxyphenyl)-1,3-oxazolidine-2,4-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,4-oxazolidinedione,5-methyl-5-(4-phenoxyphenyl)-3-(phenylamino)-;3-anilino-5-methyl-5-(4-phenoxyphenyl)-1,3-oxazolidine-2,4-dione;famoxadone(iso)othernames5-methyl-5-(4-phenoxyphenyl)-3-(phenylamino)-2,4-oxazolidinedione;famoxadone</common:synonyms>
+      <common:synonyms xml:lang="en">2,4-oxazolidinedione,5-methyl-5-(4-phenoxyphenyl)-3-(phenylamino)-;3-anilino-5-methyl-5-(4-phenoxyphenyl)-1,3-oxazolidine-2,4-dione;famoxadone(iso)othernames5-methyl-5-(4-phenoxyphenyl)-3-(phenylamino)-2,4-oxazolidinedione;famoxadone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

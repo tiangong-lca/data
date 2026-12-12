@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2,3,3-tetrafluorooxetane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tfo</common:synonyms>
+      <common:synonyms xml:lang="en">tfo</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

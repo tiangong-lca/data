@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,3-propylenediamine-n,n,n',n'-tetraacetic acid ammonium iron(+3) salt[dutch c.a.: ferrate (1-), [(n,n'-1,3-propanediylbis-(n- (carboxymethyl)glycinato)) (4-)-n,n',o,o',on,on')-ammonium]</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ammoniumiron(iii)trimethylenediaminetetraacetatehemihydrate;dissolvinepd-amfe-13;dissolvinepd-amfe-14</common:synonyms>
+      <common:synonyms xml:lang="en">ammoniumiron(iii)trimethylenediaminetetraacetatehemihydrate;dissolvinepd-amfe-13;dissolvinepd-amfe-14</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

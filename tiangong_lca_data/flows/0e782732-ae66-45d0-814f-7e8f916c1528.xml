@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">zinc bis(2-methylacrylate)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;zincmethacrylate;zdma</common:synonyms>
+      <common:synonyms xml:lang="en">zincmethacrylate;zdma</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-diethylbenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,4-diethylbenzene;deb</common:synonyms>
+      <common:synonyms xml:lang="en">1,4-diethylbenzene;deb</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

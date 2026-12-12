@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(s)-2-methyl-5-(1-methylvinyl)cyclohex-2-en-1-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(5s)-2-methyl-5-(prop-1-en-2-yl)cyclohex-2-en-1-one;(s)-2-methyl-5-(1-methylvinyl)cyclohex-2-en-1-one;d-carvone</common:synonyms>
+      <common:synonyms xml:lang="en">(5s)-2-methyl-5-(prop-1-en-2-yl)cyclohex-2-en-1-one;(s)-2-methyl-5-(1-methylvinyl)cyclohex-2-en-1-one;d-carvone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

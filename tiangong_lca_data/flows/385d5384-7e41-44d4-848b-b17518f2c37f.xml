@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ammonium fluoride</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;ammoniumfluoride</common:synonyms>
+      <common:synonyms xml:lang="en">ammoniumfluoride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

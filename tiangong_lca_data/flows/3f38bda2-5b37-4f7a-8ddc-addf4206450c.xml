@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sulfonic acids, alkane, sodium salts</baseName>
 </name>
-      <common:synonyms xml:lang="en">sulfonicacids,alkane,sodiumsalts;sulfonic acids, alkane, sodium salts;alkane sulfonic acids, sodium salts;avitonea;notavailable;sodiumbutane-1-sulfonate;sodiumsec-alkanesulfonate</common:synonyms>
+      <common:synonyms xml:lang="en">sulfonicacids,alkane,sodiumsalts;sulfonic acids, alkane, sodium salts;alkane sulfonic acids, sodium salts;avitonea;sodiumbutane-1-sulfonate;sodiumsec-alkanesulfonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

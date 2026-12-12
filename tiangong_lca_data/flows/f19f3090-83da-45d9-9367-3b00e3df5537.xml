@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">zinc stannate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;b9484;flamtards</common:synonyms>
+      <common:synonyms xml:lang="en">b9484;flamtards</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

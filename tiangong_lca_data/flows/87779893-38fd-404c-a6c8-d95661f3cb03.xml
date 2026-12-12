@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">piperazine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;piperazine;[liquid];[solid];1,4-diazacyclohexane;1,4-diethylenediamine;1,4-piperazine;anthalazine;antiren;arpezine;arthriticine;ascaril;diethylenediamine;dispermine;eraverm;helmifren;hexahydro-1,4-diazine;hexahydropyrazine;lumbrical;parid;piavetrin;pincets;pinsirup;piperaverm;piperazate;piperazidine;piperazine(8ci,9ci);piperazine68%aq.;piperazineanhydrous;piperazinemixturee;piperazine-68;pripsen;pyrazinehexahydride;pyrazine,hexahydro-;solvent;tasnon;upixon;uvilon;vermicompren;vermisol;worm-away;wurmirazin;ã?veglakk1:1bkomponens</common:synonyms>
+      <common:synonyms xml:lang="en">piperazine;[liquid];[solid];1,4-diazacyclohexane;1,4-diethylenediamine;1,4-piperazine;anthalazine;antiren;arpezine;arthriticine;ascaril;diethylenediamine;dispermine;eraverm;helmifren;hexahydro-1,4-diazine;hexahydropyrazine;lumbrical;parid;piavetrin;pincets;pinsirup;piperaverm;piperazate;piperazidine;piperazine(8ci,9ci);piperazine68%aq.;piperazineanhydrous;piperazinemixturee;piperazine-68;pripsen;pyrazinehexahydride;pyrazine,hexahydro-;solvent;tasnon;upixon;uvilon;vermicompren;vermisol;worm-away;wurmirazin;ã?veglakk1:1bkomponens</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

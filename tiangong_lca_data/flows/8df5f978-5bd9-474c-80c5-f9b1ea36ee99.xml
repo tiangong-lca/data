@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-(vinyloxy)butan-1-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-(vinyloxy)butan-1-ol;1,4-butanediolmonovinylether;1-butanol,4-(ethenyloxy)-(9ci);1-butanol,4-(vinyloxy)-(6ci,7ci,8ci);4-(vinyloxy)-1-butanol;4-ethenyloxy-1-butanol;4-hydroxybutylvinylether;rapi-curehbve;tetramethyleneglycolmonovinylether</common:synonyms>
+      <common:synonyms xml:lang="en">4-(vinyloxy)butan-1-ol;1,4-butanediolmonovinylether;1-butanol,4-(ethenyloxy)-(9ci);1-butanol,4-(vinyloxy)-(6ci,7ci,8ci);4-(vinyloxy)-1-butanol;4-ethenyloxy-1-butanol;4-hydroxybutylvinylether;rapi-curehbve;tetramethyleneglycolmonovinylether</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzyl (2s)-3-methyl-2-[n-({4-[2-(1h-1,2,3,4-tetrazol-5-yl)phenyl]phenyl}methyl)pentanamido]butanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;l-valine,n-(1-oxopentyl)-n-[[2&amp;#039;-(2h-tetrazol-5-yl)[1,1&amp;#039;-biphenyl]-4-yl]methyl]-,phenylmethylesterothernamesn-(2-(1h-tetrazol-5-yl)biphenyl-4-ylmethyl)-n-valeryl-(l)-valinebenzylester</common:synonyms>
+      <common:synonyms xml:lang="en">l-valine,n-(1-oxopentyl)-n-[[2'-(2h-tetrazol-5-yl)[1,1'-biphenyl]-4-yl]methyl]-,phenylmethylesterothernamesn-(2-(1h-tetrazol-5-yl)biphenyl-4-ylmethyl)-n-valeryl-(l)-valinebenzylester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

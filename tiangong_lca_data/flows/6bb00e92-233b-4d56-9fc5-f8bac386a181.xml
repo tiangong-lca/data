@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">metacetamol</baseName>
 </name>
-      <common:synonyms xml:lang="en">metacetamol;3&amp;#039;-hydroxyacetanilide;n-(3-hydroxyphenyl)acetamide;3'-Hydroxyacetanilide;3-(Acetylamino)-1-hydroxybenzene;3-(Acetylamino)phenol;3-Acetamidophenol;3-Hydroxyacetanilide;AC1L1YWF;AC1Q1KOL;AC1Q1L10;AC1Q5N4C;AKOS000442198;ARONIS023443;Acetamide, N-(3-hydroxyphenyl)-;Acetanilide, 3'-hydroxy-;BS 479;BS 749;F3385-6275;H0188;M-HYDROXYACETANILIDE;Metacetamolo;Metacetamolo [DCIT];Metacetamolum;Metalid;N-(3-Hydroxyphenyl)acetamide;N-Acetyl-m-aminophenol;Pedituss;Pyrapap;Rystal;SMR000568485;SpecPlus_000775;acetyl-2-aminophenol;acetyl-m-aminophenol;m-(Acetylamino)phenol;m-Acetamidophenol;m-Acetaminophenol</common:synonyms>
+      <common:synonyms xml:lang="en">metacetamol;3'-hydroxyacetanilide;n-(3-hydroxyphenyl)acetamide;3'-Hydroxyacetanilide;3-(Acetylamino)-1-hydroxybenzene;3-(Acetylamino)phenol;3-Acetamidophenol;3-Hydroxyacetanilide;AC1L1YWF;AC1Q1KOL;AC1Q1L10;AC1Q5N4C;AKOS000442198;ARONIS023443;Acetamide, N-(3-hydroxyphenyl)-;Acetanilide, 3'-hydroxy-;BS 479;BS 749;F3385-6275;H0188;M-HYDROXYACETANILIDE;Metacetamolo;Metacetamolo [DCIT];Metacetamolum;Metalid;N-(3-Hydroxyphenyl)acetamide;N-Acetyl-m-aminophenol;Pedituss;Pyrapap;Rystal;SMR000568485;SpecPlus_000775;acetyl-2-aminophenol;acetyl-m-aminophenol;m-(Acetylamino)phenol;m-Acetamidophenol;m-Acetaminophenol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

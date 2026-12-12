@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">mono ester reaction product of oleic acid with oxy(bispropanediol).</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;oleicacid,monoesterwithoxybis(propanediol)</common:synonyms>
+      <common:synonyms xml:lang="en">oleicacid,monoesterwithoxybis(propanediol)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

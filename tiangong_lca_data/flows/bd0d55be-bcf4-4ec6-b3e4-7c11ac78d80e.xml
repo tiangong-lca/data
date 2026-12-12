@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,5-dimethoxyaniline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,5-dimethoxyaniline;1-amino-2,5-dimethoxybenzene;2,5-dimethoxyanilin(chinonbase);2,5-dimethoxybenzeneamine;aminohydroquinonedimethylether;chinonbase;meb;mee</common:synonyms>
+      <common:synonyms xml:lang="en">2,5-dimethoxyaniline;1-amino-2,5-dimethoxybenzene;2,5-dimethoxyanilin(chinonbase);2,5-dimethoxybenzeneamine;aminohydroquinonedimethylether;chinonbase;meb;mee</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

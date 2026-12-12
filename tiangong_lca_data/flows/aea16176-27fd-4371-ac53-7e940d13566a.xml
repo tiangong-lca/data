@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alcohols, c12-13, ethoxylates, 1-2.5 eo</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alcohols,c12-13,ethoxylated;alcohols,c12-13,ethoxylated1-2.5molesethoxylated</common:synonyms>
+      <common:synonyms xml:lang="en">alcohols,c12-13,ethoxylated;alcohols,c12-13,ethoxylated1-2.5molesethoxylated</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

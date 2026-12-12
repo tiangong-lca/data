@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-bromo-5-chlorophenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phenol,3-bromo-5-chloro-;3-bcp;bcpothernames3-bromo-5-chlorophenol</common:synonyms>
+      <common:synonyms xml:lang="en">phenol,3-bromo-5-chloro-;3-bcp;bcpothernames3-bromo-5-chlorophenol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

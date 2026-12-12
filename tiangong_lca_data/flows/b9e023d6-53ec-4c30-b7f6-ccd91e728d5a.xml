@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">5,5'-dimethoxy-3,3'-di-tert.-butyl-1,1'-biphenyl-2,2'-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[1,1&amp;#039;-biphenyl]-2,2&amp;#039;-diol,3,3&amp;#039;-bis(1,1-dimethylethyl)-5,5&amp;#039;-dimethoxy-othernames2,2&amp;#039;-biphenyldiol,3,3&amp;#039;-di-tert-butyl-5,5&amp;#039;-dimethoxy-</common:synonyms>
+      <common:synonyms xml:lang="en">[1,1'-biphenyl]-2,2'-diol,3,3'-bis(1,1-dimethylethyl)-5,5'-dimethoxy-othernames2,2'-biphenyldiol,3,3'-di-tert-butyl-5,5'-dimethoxy-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

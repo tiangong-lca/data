@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,2-dimethoxyethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,2-dimethoxyethane;1,2-dimethoxyethane,ethyleneglycoldimethylether(egdme);egdme;ethyleneglycoldimethylether;lipastefro1;lipastelc100;lipastepd6;monoglymeothernamesegdme</common:synonyms>
+      <common:synonyms xml:lang="en">1,2-dimethoxyethane;1,2-dimethoxyethane,ethyleneglycoldimethylether(egdme);egdme;ethyleneglycoldimethylether;lipastefro1;lipastelc100;lipastepd6;monoglymeothernamesegdme</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

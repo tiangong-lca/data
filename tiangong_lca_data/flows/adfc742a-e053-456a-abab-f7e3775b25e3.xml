@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alcohols c13-c15 branched and linear, reaction products of c12-c14 olefines</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alcohols,c13-15-branchedandlinear</common:synonyms>
+      <common:synonyms xml:lang="en">alcohols,c13-15-branchedandlinear</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

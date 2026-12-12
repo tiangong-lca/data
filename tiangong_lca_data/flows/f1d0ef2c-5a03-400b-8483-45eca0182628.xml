@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>f1d0ef2c-5a03-400b-8483-45eca0182628</common:UUID>
       <name>
-        <baseName xml:lang="en">2,2-di(tetrahydrofuryl)propane/nor/n2,2'-propane-2,2-diylditetrahydrofuran</baseName>
+        <baseName xml:lang="en">2,2-di(tetrahydrofuryl)propane or 2,2'-propane-2,2-diylditetrahydrofuran</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ditetrahydrofurylpropane;dthfp</common:synonyms>
+      <common:synonyms xml:lang="en">ditetrahydrofurylpropane;dthfp</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

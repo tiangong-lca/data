@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,2,3,3a,4,5,6,6a-octahydrocyclopenta[c]pyrrole.</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;octahydrocyclopenta[c]pyrrole</common:synonyms>
+      <common:synonyms xml:lang="en">octahydrocyclopenta[c]pyrrole</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

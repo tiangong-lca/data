@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 4-methylbenzenesulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiumtoluene-4-sulphonate</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumtoluene-4-sulphonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

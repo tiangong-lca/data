@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">aspartic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;asparticacid;l-asparticacid</common:synonyms>
+      <common:synonyms xml:lang="en">asparticacid;l-asparticacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">[(bis{6-[bis(phosphonomethyl)amino]hexyl}amino)methyl]phosphonic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[[(phosphonomethyl)imino]bis[hexamethylenenitrilobis(methylene)]]tetrakisphosphonicacid;cublenbtp470othernamesbishexamethylenetriaminepentamethylenephosphonicacid;phosphonicacid,p,p&amp;#039;,p&amp;#039;&amp;#039;,p&amp;#039;&amp;#039;&amp;#039;-[[(phosphonomethyl)imino]bis[6,1-hexanediylnitrilobis(methylene)]]tetrakis-</common:synonyms>
+      <common:synonyms xml:lang="en">[[(phosphonomethyl)imino]bis[hexamethylenenitrilobis(methylene)]]tetrakisphosphonicacid;cublenbtp470othernamesbishexamethylenetriaminepentamethylenephosphonicacid;phosphonicacid,p,p',p'',p'''-[[(phosphonomethyl)imino]bis[6,1-hexanediylnitrilobis(methylene)]]tetrakis-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

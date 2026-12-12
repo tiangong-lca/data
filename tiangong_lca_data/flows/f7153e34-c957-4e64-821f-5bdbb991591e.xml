@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3a,4,7,7a-tetrahydro-1h-isoindole-1,3(2h)-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,2,3,6-tetrahydrophthalimide;thpid-4;thpid4</common:synonyms>
+      <common:synonyms xml:lang="en">1,2,3,6-tetrahydrophthalimide;thpid-4;thpid4</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

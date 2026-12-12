@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">lauraldehyde</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dodecanal;1-dodecanal;lauraldehyde;lauricaldehyde;laurylaldehyde;n-dodecanal;n-dodecylicaldehyde</common:synonyms>
+      <common:synonyms xml:lang="en">dodecanal;1-dodecanal;lauraldehyde;lauricaldehyde;laurylaldehyde;n-dodecanal;n-dodecylicaldehyde</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-chloro-2-(chloromethyl)benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;î±,2-dichlorotoluene;1-chloro-2-(chloromethyl)benzene;2-chlorobenzylchloride;alpha,2-dichlorotoluene;alpha,2-dichlortoluol;alpha,o-dichlorotoluene;alpha-2-diclorotolueno;benzene,1-chloro-2-(chloromethyl)-;o,alpha-dichlorotoluene;o-chlorobenzylchloride;toluene,o,alpha-dichloro-</common:synonyms>
+      <common:synonyms xml:lang="en">î±,2-dichlorotoluene;1-chloro-2-(chloromethyl)benzene;2-chlorobenzylchloride;alpha,2-dichlorotoluene;alpha,2-dichlortoluol;alpha,o-dichlorotoluene;alpha-2-diclorotolueno;benzene,1-chloro-2-(chloromethyl)-;o,alpha-dichlorotoluene;o-chlorobenzylchloride;toluene,o,alpha-dichloro-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(5e)-5-ethylidenebicyclo[2.2.1]hept-2-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;5-ethylidene-8,9,10-trinorborn-2-ene;5-ethylidenebicyclo(2.2.1)hept-2-ene;enb;ethylidenenorbornene</common:synonyms>
+      <common:synonyms xml:lang="en">5-ethylidene-8,9,10-trinorborn-2-ene;5-ethylidenebicyclo(2.2.1)hept-2-ene;enb;ethylidenenorbornene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

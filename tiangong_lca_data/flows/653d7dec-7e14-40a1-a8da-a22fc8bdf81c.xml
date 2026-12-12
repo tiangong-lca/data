@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-hydroxy-n,n-dimethyl-propanamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;propanamide,2-hydroxy-n,n-dimethyl-</common:synonyms>
+      <common:synonyms xml:lang="en">propanamide,2-hydroxy-n,n-dimethyl-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

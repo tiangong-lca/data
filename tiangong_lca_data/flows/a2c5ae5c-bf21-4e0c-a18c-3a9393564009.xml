@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ethyl chlorocarbonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethylchloroformate;carbonochloridicacid,ethylester(9ci);cathylchloride;chlorocarbonicacidethylester;chloroformicacidethylester;ethoxycarbonylchloride;ethylcarbonochloridate;ethylchlorocarbonate;formicacid,chloro-,ethylester(6ci,8ci)</common:synonyms>
+      <common:synonyms xml:lang="en">ethylchloroformate;carbonochloridicacid,ethylester(9ci);cathylchloride;chlorocarbonicacidethylester;chloroformicacidethylester;ethoxycarbonylchloride;ethylcarbonochloridate;ethylchlorocarbonate;formicacid,chloro-,ethylester(6ci,8ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

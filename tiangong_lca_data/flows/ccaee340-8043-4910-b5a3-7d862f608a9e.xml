@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>ccaee340-8043-4910-b5a3-7d862f608a9e</common:UUID>
       <name>
-        <baseName xml:lang="en">4-[2-(4-hydroxycyclohexyl)propan-2-yl]cyclohexan-1-ol/n</baseName>
+        <baseName xml:lang="en">4-[2-(4-hydroxycyclohexyl)propan-2-yl]cyclohexan-1-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4,4&amp;#039;-isopropylidenedicyclohexanol;rikabinolhb</common:synonyms>
+      <common:synonyms xml:lang="en">4,4'-isopropylidenedicyclohexanol;rikabinolhb</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

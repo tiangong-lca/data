@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-imidazolidone</baseName>
 </name>
-      <common:synonyms xml:lang="en">2-imidazolidone;2-imidazolidinone;ethylene urea;imidazolidin-2-one;imidazolidinoneurea, ethylene-;ethyleneurea;1,3-ethyleneurea;2-imidazolidinone(8ci,9ci);2-oxoimidazolidine;ethylenharnstoff;imidazolidinone(6ci);n,n&amp;#039;-ethyleneurea;sd6073;urea,ethylene-(7ci);urea,n,n&amp;#039;-(1,2-ethanediyl)-;1,3-Ethyleneurea;2-Imidazolidinone;2-Oxoimidazolidine;2-Oxomidazolidine;AC1L1R11;AC1Q1I7K;AKOS000121325;ETHYLENEUREA;Ethylene urea;I0005;I14-1073;Imidazolid-2-one;Monoethyleneurea;N,N'-Ethyleneurea;SD 6073;Urea, 1,3-ethylene-;Urea, N,N'-(1,2-ethanediyl)-</common:synonyms>
+      <common:synonyms xml:lang="en">2-imidazolidone;2-imidazolidinone;ethylene urea;imidazolidin-2-one;imidazolidinoneurea, ethylene-;ethyleneurea;1,3-ethyleneurea;2-imidazolidinone(8ci,9ci);2-oxoimidazolidine;ethylenharnstoff;imidazolidinone(6ci);n,n'-ethyleneurea;sd6073;urea,ethylene-(7ci);urea,n,n'-(1,2-ethanediyl)-;1,3-Ethyleneurea;2-Imidazolidinone;2-Oxoimidazolidine;2-Oxomidazolidine;AC1L1R11;AC1Q1I7K;AKOS000121325;ETHYLENEUREA;Ethylene urea;I0005;I14-1073;Imidazolid-2-one;Monoethyleneurea;N,N'-Ethyleneurea;SD 6073;Urea, 1,3-ethylene-;Urea, N,N'-(1,2-ethanediyl)-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

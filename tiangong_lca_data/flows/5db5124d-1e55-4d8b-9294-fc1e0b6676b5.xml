@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,2-bis(2-aminophenoxy)ethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;bape</common:synonyms>
+      <common:synonyms xml:lang="en">bape</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

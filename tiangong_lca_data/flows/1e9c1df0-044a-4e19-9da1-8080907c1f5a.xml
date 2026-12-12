@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trans-n1,n1,n4,n4-tetrakis(2-hydroxyethyl)1,4-cyclohexanedicarboxamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

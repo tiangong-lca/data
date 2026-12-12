@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n',n'''-(4-methyl-1,3-phenylene)bis(1,1-dimethylurea)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n&amp;#039;&amp;#039;-(4-methyl-m-phenylene)bis[n&amp;#039;,n&amp;#039;-dimethylurea];tdi-urone</common:synonyms>
+      <common:synonyms xml:lang="en">n,n''-(4-methyl-m-phenylene)bis[n',n'-dimethylurea];tdi-urone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

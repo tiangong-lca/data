@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">phenol, styrenated</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phenol,styrenated;phenol,styrenated,reactionmassof2,4,6-tris(1-phenyl-ethyl)phenolandbis(1-phenylethyl)phenol;novaresls;novaresys</common:synonyms>
+      <common:synonyms xml:lang="en">phenol,styrenated;phenol,styrenated,reactionmassof2,4,6-tris(1-phenyl-ethyl)phenolandbis(1-phenylethyl)phenol;novaresls;novaresys</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

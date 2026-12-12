@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">bis[oxidovanadium(2+)] diphosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;vanadylpyrophosphate;mancatalystfv100;polycat-almabtnexhausted;polycat-almax;polycat-almax4;polycat-almax5;polycat-mac4;syndane;vanadiumphosphat;vanadiumpyrophosphat;vanadylpyrophosphat;vpocatalyst</common:synonyms>
+      <common:synonyms xml:lang="en">vanadylpyrophosphate;mancatalystfv100;polycat-almabtnexhausted;polycat-almax;polycat-almax4;polycat-almax5;polycat-mac4;syndane;vanadiumphosphat;vanadiumpyrophosphat;vanadylpyrophosphat;vpocatalyst</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

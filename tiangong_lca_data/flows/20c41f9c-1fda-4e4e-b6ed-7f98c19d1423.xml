@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetradecyl 3-[(4-{6-tert-butyl-7-chloro-1h-pyrazolo[1,5-b][1,2,4]triazol-2-yl}phenyl)carbamoyl]propanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cin10084241</common:synonyms>
+      <common:synonyms xml:lang="en">cin10084241</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

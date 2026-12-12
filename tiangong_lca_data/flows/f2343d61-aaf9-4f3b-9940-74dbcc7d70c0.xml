@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-ethylhexyl sulfanylacetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-ethylhexylmercaptoacetate;2-ehma;2-ehtg;2-ethylhexylthioglycolate;2-ethylhexylthioglycolatedist.;2-ethylhexylthioglycolatesimplex;ehtg</common:synonyms>
+      <common:synonyms xml:lang="en">2-ethylhexylmercaptoacetate;2-ehma;2-ehtg;2-ethylhexylthioglycolate;2-ethylhexylthioglycolatedist.;2-ethylhexylthioglycolatesimplex;ehtg</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">temazepam</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;temazepam</common:synonyms>
+      <common:synonyms xml:lang="en">temazepam</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

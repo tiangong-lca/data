@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4,4'-methylenebis(2,6-di-tert-butylphenol)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,2&amp;#039;,6,6&amp;#039;-tetra-tert-butyl-4,4&amp;#039;-methylenediphenol;2,2â?²,6,6â?²-tetra-tert-butyl-4,4â?²-methylenediphenol</common:synonyms>
+      <common:synonyms xml:lang="en">2,2',6,6'-tetra-tert-butyl-4,4'-methylenediphenol;2,2â?²,6,6â?²-tetra-tert-butyl-4,4â?²-methylenediphenol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

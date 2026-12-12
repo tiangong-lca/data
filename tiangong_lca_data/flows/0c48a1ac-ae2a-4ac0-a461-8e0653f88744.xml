@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">amines, polyethylenepoly-</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;amines,polyethylenepoly-;hepa;heavypolyaminex;heavypolyaminexe;hepas-140;higherethylenepolyamines(hepa);polyethylenepolyamines(pepa)</common:synonyms>
+      <common:synonyms xml:lang="en">amines,polyethylenepoly-;hepa;heavypolyaminex;heavypolyaminexe;hepas-140;higherethylenepolyamines(hepa);polyethylenepolyamines(pepa)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

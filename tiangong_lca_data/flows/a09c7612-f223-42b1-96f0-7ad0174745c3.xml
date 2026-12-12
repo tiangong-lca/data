@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">zinc 1,3-benzothiazole-2-thiolate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;zincdi(benzothiazol-2-yl)disulphide;rubatorzmbt;uhoozmbt;vulkacitzm;zinc2-mercaptobenzothiazole;zmbt</common:synonyms>
+      <common:synonyms xml:lang="en">zincdi(benzothiazol-2-yl)disulphide;rubatorzmbt;uhoozmbt;vulkacitzm;zinc2-mercaptobenzothiazole;zmbt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

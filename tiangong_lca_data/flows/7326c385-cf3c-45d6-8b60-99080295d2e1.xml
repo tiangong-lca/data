@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">gas oils (petroleum), straight-run</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;gasoils(petroleum),straight-run;gasoils(petroleum),straight-runacomplexcombinationofhydrocarbonsproducedbythedistillationofcrudeoil.itconsistsofhydrocarbonshavingcarbonnumberspredominantlyintherangeofc11throughc25andboilingintherangeofapproximately205â°cto400â°c(401â°fto752â°f).;gasoil;heatinggasoil;heavygasoil;hgo;lightgasoil;mediumgasoil</common:synonyms>
+      <common:synonyms xml:lang="en">gasoils(petroleum),straight-run;gasoils(petroleum),straight-runacomplexcombinationofhydrocarbonsproducedbythedistillationofcrudeoil.itconsistsofhydrocarbonshavingcarbonnumberspredominantlyintherangeofc11throughc25andboilingintherangeofapproximately205â°cto400â°c(401â°fto752â°f).;gasoil;heatinggasoil;heavygasoil;hgo;lightgasoil;mediumgasoil</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

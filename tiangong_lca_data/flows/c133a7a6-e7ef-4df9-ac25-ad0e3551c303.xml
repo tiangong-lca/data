@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4,4'-methylenebis(n-butoxycarbonylcyclohexanamine)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;carbamicacid,n,n&amp;#039;-methylenebis(4,1-cyclohexanediyl)bis-,c,c&amp;#039;-dibutylesterothernamescarbamicacid,(methylenedi-4,1-cyclohexanediyl)bis-,dibutylester</common:synonyms>
+      <common:synonyms xml:lang="en">carbamicacid,n,n'-methylenebis(4,1-cyclohexanediyl)bis-,c,c'-dibutylesterothernamescarbamicacid,(methylenedi-4,1-cyclohexanediyl)bis-,dibutylester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

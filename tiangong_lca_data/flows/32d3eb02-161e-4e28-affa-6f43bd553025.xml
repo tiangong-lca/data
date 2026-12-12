@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">l-valine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;l-valine</common:synonyms>
+      <common:synonyms xml:lang="en">l-valine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

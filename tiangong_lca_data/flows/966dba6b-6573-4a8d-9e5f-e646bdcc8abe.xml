@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>966dba6b-6573-4a8d-9e5f-e646bdcc8abe</common:UUID>
       <name>
-        <baseName xml:lang="en">3,6-bis(4-tert-butylphenyl)-2,5-dihydropyrrolo[3,4-c]pyrrole-1,4-dione/n</baseName>
+        <baseName xml:lang="en">3,6-bis(4-tert-butylphenyl)-2,5-dihydropyrrolo[3,4-c]pyrrole-1,4-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;irgazindpporange16a;cinilexsj1c</common:synonyms>
+      <common:synonyms xml:lang="en">irgazindpporange16a;cinilexsj1c</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

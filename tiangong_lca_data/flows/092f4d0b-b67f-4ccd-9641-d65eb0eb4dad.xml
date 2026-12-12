@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction product of naphthalene, butanol, sulfonated and neutralized by caustic soda.</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;naphthalenesulfonicacids,branchedandlinearbuderivs.,sodiumsalts</common:synonyms>
+      <common:synonyms xml:lang="en">naphthalenesulfonicacids,branchedandlinearbuderivs.,sodiumsalts</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

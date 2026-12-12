@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cadmium sulfate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;cadmiumsulphate</common:synonyms>
+      <common:synonyms xml:lang="en">cadmiumsulphate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

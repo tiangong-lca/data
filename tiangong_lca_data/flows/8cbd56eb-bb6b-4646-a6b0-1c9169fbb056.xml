@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c16-18 (even numbered), isotridecyl esters</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c16-18,isotridecylesters;hedipin-its;radia7513</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c16-18,isotridecylesters;hedipin-its;radia7513</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

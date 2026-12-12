@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 2-ethylhexyl sulfate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiumetasulfate;syntaponeh</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumetasulfate;syntaponeh</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

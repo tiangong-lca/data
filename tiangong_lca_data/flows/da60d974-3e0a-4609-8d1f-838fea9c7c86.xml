@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,3-dihydrothieno[3,4-b][1,4]dioxine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethylendioxythiophen;baytronm</common:synonyms>
+      <common:synonyms xml:lang="en">ethylendioxythiophen;baytronm</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

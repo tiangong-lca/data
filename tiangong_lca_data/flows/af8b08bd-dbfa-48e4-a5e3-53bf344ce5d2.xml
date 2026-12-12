@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sulfamethoxazole</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sulfamethoxazole</common:synonyms>
+      <common:synonyms xml:lang="en">sulfamethoxazole</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

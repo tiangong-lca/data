@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">octane-1,2-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;octane-1,2-diol;caprylylglycol;dermosoftoctiol</common:synonyms>
+      <common:synonyms xml:lang="en">octane-1,2-diol;caprylylglycol;dermosoftoctiol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

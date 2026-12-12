@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-bromooctane</baseName>
 </name>
-      <common:synonyms xml:lang="en">1-bromooctane;n-octyl bromide;octane, 1-bromo-;1-bromoctane;2-bromooctane;notknown;1-BROMO-N-OCTANE;1-Bromo octane;1-Octylbromide;AB1002884;AC1L1QCT;AC1Q27V1;AC1Q2VWM;AKOS000119808;B0626;I14-6068;Jsp000886;Jsp000888;Octane, 1-bromo-;Octyl bromide;SBB059937;bromooctane;n-Octyl bromide</common:synonyms>
+      <common:synonyms xml:lang="en">1-bromooctane;n-octyl bromide;octane, 1-bromo-;1-bromoctane;2-bromooctane;1-BROMO-N-OCTANE;1-Bromo octane;1-Octylbromide;AB1002884;AC1L1QCT;AC1Q27V1;AC1Q2VWM;AKOS000119808;B0626;I14-6068;Jsp000886;Jsp000888;Octane, 1-bromo-;Octyl bromide;SBB059937;bromooctane;n-Octyl bromide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

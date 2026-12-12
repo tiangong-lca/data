@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-ethane-1,1-diyldibenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(phenylethyl)benzene</common:synonyms>
+      <common:synonyms xml:lang="en">(phenylethyl)benzene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

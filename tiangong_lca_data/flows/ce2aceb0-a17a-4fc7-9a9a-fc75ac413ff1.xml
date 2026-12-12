@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">Busulfan</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;busulfan</common:synonyms>
+      <common:synonyms xml:lang="en">busulfan</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

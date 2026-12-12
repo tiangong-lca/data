@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">6-methylquinoline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;6-methylquinoline</common:synonyms>
+      <common:synonyms xml:lang="en">6-methylquinoline</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

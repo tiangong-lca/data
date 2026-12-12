@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>cdb7c0ff-d58e-4a95-850f-afb6da9815f8</common:UUID>
       <name>
-        <baseName xml:lang="en">bis(1,1,2,3,3-pentamethylbutyl)trisulfane/n</baseName>
+        <baseName xml:lang="en">bis(1,1,2,3,3-pentamethylbutyl)trisulfane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;polysulfides,di-tert-nonyl</common:synonyms>
+      <common:synonyms xml:lang="en">polysulfides,di-tert-nonyl</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,6-dichloro-1,6-dideoxy-β-d-fructofuranosyl 4-chloro-4-deoxy-α-d-galactose</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

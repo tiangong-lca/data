@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-[({[(2-methylbutan-2yl)peroxy]carbonyl}oxy)methyl]heptane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;o-(2-ethylhexyl)o,o-tert-pentylperoxycarbonate;trigonox131</common:synonyms>
+      <common:synonyms xml:lang="en">o-(2-ethylhexyl)o,o-tert-pentylperoxycarbonate;trigonox131</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

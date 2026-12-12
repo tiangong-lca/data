@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>75e127ef-2a34-4dfa-a477-4740473975a5</common:UUID>
       <name>
-        <baseName xml:lang="en">lithium tetrahydridoaluminate/n</baseName>
+        <baseName xml:lang="en">lithium tetrahydridoaluminate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;aluminiumlithiumhydride;lithiumtetrahydridoaluminate</common:synonyms>
+      <common:synonyms xml:lang="en">aluminiumlithiumhydride;lithiumtetrahydridoaluminate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

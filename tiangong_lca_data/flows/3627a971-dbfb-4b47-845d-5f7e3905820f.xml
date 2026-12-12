@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of 2-methyl-3-{[(2r)-1,7,7-trimethylbicyclo[2.2.1]hept-2-yl]oxy}propan-1-ol and 2-methyl-3-{[(2s)-1,7,7-trimethylbicyclo[2.2.1]hept-2-yl]oxy}propan-1-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;bornafix</common:synonyms>
+      <common:synonyms xml:lang="en">bornafix</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

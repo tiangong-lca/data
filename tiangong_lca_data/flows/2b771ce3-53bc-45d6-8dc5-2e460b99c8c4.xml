@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tris((9z)-octadec-9-en-1-aminium) 8-[1,8-bis(7-carboxylatoheptyl)-4,5-dihexyl-3-[(1e)-oct-1-en-1-yl]-1,2,3,4,4a,5,8,8a-octahydronaphthalen-2-yl]octanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c18-unsatd.,trimers,compds.witholeylamine</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c18-unsatd.,trimers,compds.witholeylamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

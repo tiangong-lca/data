@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,7,7-trimethylbicyclo[2.2.1]hept-2-yl acrylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;exo-1,7,7-trimethylbicyclo[2.2.1]hept-2-ylacrylate;iboa;ibxa;isobornylacrylate;isobornylacrylate(iboa);isobornylacrylat</common:synonyms>
+      <common:synonyms xml:lang="en">exo-1,7,7-trimethylbicyclo[2.2.1]hept-2-ylacrylate;iboa;ibxa;isobornylacrylate;isobornylacrylate(iboa);isobornylacrylat</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

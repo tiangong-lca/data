@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">7,7,8,9,9-pentamethyl-6,7,8,9-tetrahydro-5h-cyclopenta[h]quinazoline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

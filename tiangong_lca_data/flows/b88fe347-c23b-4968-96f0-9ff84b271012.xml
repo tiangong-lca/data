@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">estazolam</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;estazolam</common:synonyms>
+      <common:synonyms xml:lang="en">estazolam</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl 7-[(1r,2r,3r)-3-hydroxy-2-[(1e)-4-hydroxy-4-methyloct-1-en-1-yl]-5-oxocyclopentyl]heptanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

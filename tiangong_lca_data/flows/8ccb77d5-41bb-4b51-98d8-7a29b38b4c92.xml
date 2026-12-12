@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-ethylcyclohexanamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyclohexyl(ethyl)amine</common:synonyms>
+      <common:synonyms xml:lang="en">cyclohexyl(ethyl)amine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c6-19-branched, zinc salts</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;fattyacids,c6-19-branched,zincsalts</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c6-19-branched,zincsalts</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

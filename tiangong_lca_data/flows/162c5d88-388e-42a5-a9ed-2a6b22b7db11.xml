@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, sunflower-oil, conjugated</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,sunflower-oil,conjugated;nouracidâ®he301;nouracidâ®he303;nouracidâ®he304;nouracidâ®he305;nouracidâ®he306;nouracidâ®he456</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,sunflower-oil,conjugated;nouracidâ®he301;nouracidâ®he303;nouracidâ®he304;nouracidâ®he305;nouracidâ®he306;nouracidâ®he456</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

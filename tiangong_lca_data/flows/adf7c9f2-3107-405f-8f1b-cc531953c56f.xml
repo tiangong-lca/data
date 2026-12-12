@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-chloro-2-isocyanatobenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-chlorophenylisocyanate;benzene,1-chloro-2-isocyanato;o-chlorphenylisocyanat</common:synonyms>
+      <common:synonyms xml:lang="en">2-chlorophenylisocyanate;benzene,1-chloro-2-isocyanato;o-chlorphenylisocyanat</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

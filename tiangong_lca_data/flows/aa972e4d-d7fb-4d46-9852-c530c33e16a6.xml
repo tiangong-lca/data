@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">disodium 4-amino-3,6-bis({4-[(2,4-diaminophenyl)diazenyl]phenyl}diazenyl)-5-hydroxynaphthalene-2,7-disulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;disodium4-amino-3,6-bis[[4-[(2,4-diaminophenyl)azo]phenyl]azo]-5-hydroxynaphthalene-2,7-disulphonate</common:synonyms>
+      <common:synonyms xml:lang="en">disodium4-amino-3,6-bis[[4-[(2,4-diaminophenyl)azo]phenyl]azo]-5-hydroxynaphthalene-2,7-disulphonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 3-aminopropanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiumî²-alaninate;.beta.-alaninesodiumsalt(6ci);.beta.-alanine,monosodiumsalt(8ci,9ci);.beta.-aminopropionicacidsodiumsalt;natrium-beta-alaninat;sodium.beta.-alaninate;sodium.beta.-alanine;sodium.beta.-aminopropionate;sodium3-aminopropionate</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumî²-alaninate;.beta.-alaninesodiumsalt(6ci);.beta.-alanine,monosodiumsalt(8ci,9ci);.beta.-aminopropionicacidsodiumsalt;natrium-beta-alaninat;sodium.beta.-alaninate;sodium.beta.-alanine;sodium.beta.-aminopropionate;sodium3-aminopropionate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

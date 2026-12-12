@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-[propane-1,2-diylbis(oxy)]dipropan-1-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[(methylethylene)bis(oxy)]dipropanol;propanol,[(1-methyl-1,2-ethanediyl)bis(oxy)bis-;tpg;tripropyleneglycol;[(1-methyl-1,2-ethanediyl)bis(oxy)]bispropanol</common:synonyms>
+      <common:synonyms xml:lang="en">[(methylethylene)bis(oxy)]dipropanol;propanol,[(1-methyl-1,2-ethanediyl)bis(oxy)bis-;tpg;tripropyleneglycol;[(1-methyl-1,2-ethanediyl)bis(oxy)]bispropanol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

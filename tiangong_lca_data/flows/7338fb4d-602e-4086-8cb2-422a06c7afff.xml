@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alkenes, c10-12, c11-rich</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alkenes,c10-12,c11-rich;undecene;undecenes,isoundecene</common:synonyms>
+      <common:synonyms xml:lang="en">alkenes,c10-12,c11-rich;undecene;undecenes,isoundecene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

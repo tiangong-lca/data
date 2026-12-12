@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-methoxypropan-1-amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3-methoxypropylamine;.gamma.-methoxypropylamine;1-amino-3-methoxypropane;1-propanamine,3-methoxy-(9ci);3-aminopropylmethylether;3-methoxy-1-propanamine;3-methoxy-n-propylamine;3-methoxypropylamin;propanolaminemethylether;propylamine,3-methoxy-(6ci,7ci,8ci)</common:synonyms>
+      <common:synonyms xml:lang="en">3-methoxypropylamine;.gamma.-methoxypropylamine;1-amino-3-methoxypropane;1-propanamine,3-methoxy-(9ci);3-aminopropylmethylether;3-methoxy-1-propanamine;3-methoxy-n-propylamine;3-methoxypropylamin;propanolaminemethylether;propylamine,3-methoxy-(6ci,7ci,8ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

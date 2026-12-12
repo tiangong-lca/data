@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>373a8b17-d124-458d-9a5d-ff691af09225</common:UUID>
       <name>
-        <baseName xml:lang="en">esterification product of  tricyclo[5.2.1.0~2,6~]decane dimethanol and prop-2-enoic acid</baseName>
+        <baseName xml:lang="en">esterification product of tricyclo[5.2.1.0~2,6~]decane dimethanol and prop-2-enoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(octahydro-4,7-methano-1h-indenediyl)bis(methylene)diacrylate;miramerm262</common:synonyms>
+      <common:synonyms xml:lang="en">(octahydro-4,7-methano-1h-indenediyl)bis(methylene)diacrylate;miramerm262</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

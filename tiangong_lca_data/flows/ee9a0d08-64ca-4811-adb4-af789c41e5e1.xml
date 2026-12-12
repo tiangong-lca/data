@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n'-tert-butyl-n'-(3,5-dimethylbenzoyl)-5-methyl-3,4-dihydro-2h-1-benzopyran-6-carbohydrazide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2h-1-benzopyran-6-carboxylicacid,3,4-dihydro-5-methyl-,2-(3,5-dimethylbenzoyl)-2-(1,1-dimethylethyl)hydrazideothernames2&amp;#039;-tert-butyl-5-methyl-2&amp;#039;-(3,5-xyloyl)chroman-6-carbohydrazide;chromafenozide</common:synonyms>
+      <common:synonyms xml:lang="en">2h-1-benzopyran-6-carboxylicacid,3,4-dihydro-5-methyl-,2-(3,5-dimethylbenzoyl)-2-(1,1-dimethylethyl)hydrazideothernames2'-tert-butyl-5-methyl-2'-(3,5-xyloyl)chroman-6-carbohydrazide;chromafenozide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

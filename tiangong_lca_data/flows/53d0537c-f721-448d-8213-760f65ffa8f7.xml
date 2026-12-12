@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">icosyl acrylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;icosylacrylate;2-propenoicacid,icocylester(9ci);acrylicacid,eicocylester(6ci,7ci,8ci);behenylacrylate;eicosylacrylate;icocylacrylate</common:synonyms>
+      <common:synonyms xml:lang="en">icosylacrylate;2-propenoicacid,icocylester(9ci);acrylicacid,eicocylester(6ci,7ci,8ci);behenylacrylate;eicosylacrylate;icocylacrylate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

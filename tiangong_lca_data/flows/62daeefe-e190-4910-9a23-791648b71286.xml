@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium periodate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumperiodate;sodiummetaperiodate</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumperiodate;sodiummetaperiodate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

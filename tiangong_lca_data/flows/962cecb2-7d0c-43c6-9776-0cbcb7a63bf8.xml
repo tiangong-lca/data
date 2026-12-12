@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>962cecb2-7d0c-43c6-9776-0cbcb7a63bf8</common:UUID>
       <name>
-        <baseName xml:lang="en">benzene, 1,1'-oxybis-, tetrapropylene derivs., sulfonated,  sodium salts</baseName>
+        <baseName xml:lang="en">benzene, 1,1'-oxybis-, tetrapropylene derivs., sulfonated, sodium salts</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzene,1,1&amp;#039;-oxybis-,tetrapropylenederivs.,sulfonated,sodiumsalts;aerosoldpos-45;aerosoldpos-45ld;aerosoldpos-45p;calfaxdb-45;dowfax2a1solutionsurfactant;dowfax2epsolutionsurfactant;dowfaxtgsolutionsurfactant;rhodacaldsb;rhodacaldsb/e;xd30599experimentalsurfactantothernames1-propenetetramer-oxybisbenzenereactionproducts,sulfonated,sodiumsalt</common:synonyms>
+      <common:synonyms xml:lang="en">benzene,1,1'-oxybis-,tetrapropylenederivs.,sulfonated,sodiumsalts;aerosoldpos-45;aerosoldpos-45ld;aerosoldpos-45p;calfaxdb-45;dowfax2a1solutionsurfactant;dowfax2epsolutionsurfactant;dowfaxtgsolutionsurfactant;rhodacaldsb;rhodacaldsb/e;xd30599experimentalsurfactantothernames1-propenetetramer-oxybisbenzenereactionproducts,sulfonated,sodiumsalt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

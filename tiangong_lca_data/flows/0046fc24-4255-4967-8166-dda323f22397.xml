@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-(2-phenoxyethoxy)ethanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-(2-phenoxyethoxy)ethanol;diethyleneglycolmonophenylether;ethanol,2-(2-phenoxyethoxy)-(6ci,7ci,8ci,9ci);phenylcarbitol;phenyldiglycol</common:synonyms>
+      <common:synonyms xml:lang="en">2-(2-phenoxyethoxy)ethanol;diethyleneglycolmonophenylether;ethanol,2-(2-phenoxyethoxy)-(6ci,7ci,8ci,9ci);phenylcarbitol;phenyldiglycol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

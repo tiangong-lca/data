@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,3,4-trichlorobut-1-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,3,4-trichlorobut-1-ene;2,3,4-trichlorbuten-1</common:synonyms>
+      <common:synonyms xml:lang="en">2,3,4-trichlorobut-1-ene;2,3,4-trichlorbuten-1</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

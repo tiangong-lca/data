@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium (4,6-dimethoxypyrimidin-2-yl)carbamoyl-[[3-(2,2,2-trifluoroethoxy)-2-pyridyl]sulfonyl]azanide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

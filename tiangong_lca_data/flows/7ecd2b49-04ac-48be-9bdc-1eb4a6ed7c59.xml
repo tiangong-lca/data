@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-[methylenebis(oxy)]diethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;diethoxymethane;ethylal</common:synonyms>
+      <common:synonyms xml:lang="en">diethoxymethane;ethylal</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

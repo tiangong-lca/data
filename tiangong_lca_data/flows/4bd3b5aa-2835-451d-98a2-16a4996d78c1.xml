@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of ethyl (2s,3s)-3,4-dibromo-2-methylbutanoate and ethyl (2r,3r)-3,4-dibromo-2-methylbutanoate and ethyl (2s,3r)-3,4-dibromo-2-methylbutanoate and ethyl (2r,3s)-3,4-dibromo-2-methylbutanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

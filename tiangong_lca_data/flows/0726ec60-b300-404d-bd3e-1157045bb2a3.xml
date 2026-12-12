@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium methanolate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiummethanolate;sodiummethoxide;feldalatnm;methanol,sodiumsalt;methanol,sodiumsalt(8ci,9ci);methoxysodium;na-methylatkrist.;na-methylatecrystals;natriummethanolat;natriummethylat;sodiummethoxide(7ci);sodiummethylate;sodiummethylatepowder(nm-p)othernamessodiummethoxide</common:synonyms>
+      <common:synonyms xml:lang="en">sodiummethanolate;sodiummethoxide;feldalatnm;methanol,sodiumsalt;methanol,sodiumsalt(8ci,9ci);methoxysodium;na-methylatkrist.;na-methylatecrystals;natriummethanolat;natriummethylat;sodiummethoxide(7ci);sodiummethylate;sodiummethylatepowder(nm-p)othernamessodiummethoxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

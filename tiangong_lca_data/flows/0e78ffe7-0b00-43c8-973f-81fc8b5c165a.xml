@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hematite</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;hematite(fe2o3);pyritecinders</common:synonyms>
+      <common:synonyms xml:lang="en">hematite(fe2o3);pyritecinders</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

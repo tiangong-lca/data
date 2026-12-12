@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ethane-1,2-diyl dioctadecanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethylenedistearate</common:synonyms>
+      <common:synonyms xml:lang="en">ethylenedistearate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

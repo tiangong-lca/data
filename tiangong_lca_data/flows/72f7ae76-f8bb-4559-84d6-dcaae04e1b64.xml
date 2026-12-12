@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">amides, c12-18(even-numbered) and c18(unsatd.), n,n-bis(hydroxyethyl)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

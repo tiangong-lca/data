@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzenethiol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzenethiol;thiophenol</common:synonyms>
+      <common:synonyms xml:lang="en">benzenethiol;thiophenol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

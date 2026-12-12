@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hexamethyldisiloxane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;hexamethyldisiloxane;81798d(l-313);bluesilfld41v0,65;dowcorning200(r)fluid,0.65cst.;dowcorning(r)2-1077fluid;dowcorning(r)200fluid,0.65cst;dowcorning(r)endblockbint;mirasilhms</common:synonyms>
+      <common:synonyms xml:lang="en">hexamethyldisiloxane;81798d(l-313);bluesilfld41v0,65;dowcorning200(r)fluid,0.65cst.;dowcorning(r)2-1077fluid;dowcorning(r)200fluid,0.65cst;dowcorning(r)endblockbint;mirasilhms</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

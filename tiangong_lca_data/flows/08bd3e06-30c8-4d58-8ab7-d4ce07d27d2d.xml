@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">7-amino-3-methyl-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(6r-trans)-7-amino-3-methyl-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylicacid;7-adca;7-amino-cephalosporanicacid;zor-f</common:synonyms>
+      <common:synonyms xml:lang="en">(6r-trans)-7-amino-3-methyl-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylicacid;7-adca;7-amino-cephalosporanicacid;zor-f</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

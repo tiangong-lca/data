@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl 5-[bis(2-methoxy-2-oxoethyl)amino]-4-cyano-3-(2-methoxy-2-oxoethyl)thiophene-2-carboxylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;70367010thiofestermetkrist(sra11vt)70362010thiofestermet(thi13vt)(servier);thiofestermet</common:synonyms>
+      <common:synonyms xml:lang="en">70367010thiofestermetkrist(sra11vt)70362010thiofestermet(thi13vt)(servier);thiofestermet</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

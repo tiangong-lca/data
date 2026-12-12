@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(1-methylethyl)-1,1'-biphenyl</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(1-methylethyl)-1,1&amp;#039;-biphenyl;mipb;ruetasolvbp</common:synonyms>
+      <common:synonyms xml:lang="en">(1-methylethyl)-1,1'-biphenyl;mipb;ruetasolvbp</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

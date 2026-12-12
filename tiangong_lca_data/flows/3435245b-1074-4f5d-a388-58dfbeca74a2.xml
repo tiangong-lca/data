@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-{[4,6-bis(octylsulfanyl)-1,3,5-triazin-2-yl]amino}-2,6-di-tert-butylphenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,6-di-tert-butyl-4-(4,6-bis(octylthio)-1,3,5-triazin-2-ylamino)phenol</common:synonyms>
+      <common:synonyms xml:lang="en">2,6-di-tert-butyl-4-(4,6-bis(octylthio)-1,3,5-triazin-2-ylamino)phenol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

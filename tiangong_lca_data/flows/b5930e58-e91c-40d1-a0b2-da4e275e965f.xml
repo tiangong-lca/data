@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,7-dimethyloct-6-enal</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;citronellal;.beta.-citronellal;2,3-dihydrocitral;3,7-dimethyl-6-octenal;6-octenal,3,7-dimethyl-(8ci,9ci);beta-citronellal;rhodinal</common:synonyms>
+      <common:synonyms xml:lang="en">citronellal;.beta.-citronellal;2,3-dihydrocitral;3,7-dimethyl-6-octenal;6-octenal,3,7-dimethyl-(8ci,9ci);beta-citronellal;rhodinal</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-(dimethylamino)propan-2-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1-(dimethylamino)propan-2-ol;1-dimethylaminopropan-2-ol;dimepranol(inn);1-(dimethylamino)-2-propanol;2-propanol,1-(dimethylamino)-(6ci,7ci,8ci,9ci);dimethyl(2-hydroxypropyl)amine;dimethylisopropanolamine;n,n-dimethyl-2-hydroxypropylamine;n,n-dimethylamino-2-propanol;n,n-dimethylisopropanolamine</common:synonyms>
+      <common:synonyms xml:lang="en">1-(dimethylamino)propan-2-ol;1-dimethylaminopropan-2-ol;dimepranol(inn);1-(dimethylamino)-2-propanol;2-propanol,1-(dimethylamino)-(6ci,7ci,8ci,9ci);dimethyl(2-hydroxypropyl)amine;dimethylisopropanolamine;n,n-dimethyl-2-hydroxypropylamine;n,n-dimethylamino-2-propanol;n,n-dimethylisopropanolamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,3,5-tris(oxiran-2-ylmethyl)-1,3,5-triazinane-2,4,6-trione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,3,5-tris(oxiran-2-ylmethyl)-1,3,5-triazinane-2,4,6-trione(tgic);1,3,5-tris(oxiranylmethyl)-1,3,5-triazine-2,4,6(1h,3h,5h)-trione;tgic;aralditept710;aralditept810;tepic-g;tgicothernamestgic</common:synonyms>
+      <common:synonyms xml:lang="en">1,3,5-tris(oxiran-2-ylmethyl)-1,3,5-triazinane-2,4,6-trione(tgic);1,3,5-tris(oxiranylmethyl)-1,3,5-triazine-2,4,6(1h,3h,5h)-trione;tgic;aralditept710;aralditept810;tepic-g;tgicothernamestgic</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-methylbenzenesulfonic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;p-toluenesulphonicacid(containingamaximumof5â %h2so4);toluene-4-sulphonicacid;p-toluenesulfonicacid;tsa</common:synonyms>
+      <common:synonyms xml:lang="en">p-toluenesulphonicacid(containingamaximumof5â %h2so4);toluene-4-sulphonicacid;p-toluenesulfonicacid;tsa</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

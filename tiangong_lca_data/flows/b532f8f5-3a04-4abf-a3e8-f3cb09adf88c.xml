@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>b532f8f5-3a04-4abf-a3e8-f3cb09adf88c</common:UUID>
       <name>
-        <baseName xml:lang="en">3-(2-(2-hydroxyethoxy)ethylimino)-2,2-dimethylpropyl dodecanoate/n</baseName>
+        <baseName xml:lang="en">3-(2-(2-hydroxyethoxy)ethylimino)-2,2-dimethylpropyl dodecanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;aldimine2;sikahardenerlg;sikahã?rterlg</common:synonyms>
+      <common:synonyms xml:lang="en">aldimine2;sikahardenerlg;sikahã?rterlg</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

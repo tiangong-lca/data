@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c8-10</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c8-10;c-810kosher;c-810lkosher;ecoric60;ecoric80;ecoric810;fractionatedfattyacidc8-10;mmfa0850,caprylic-capricblend;palmac;philacid0610;philacid0810-ic;philacid0810-n3;radiacid0636;radiacid0640;radiacid0640ck;radiacid0640k;radiacid0641;radiacid5641-kortacidpkprecut;radiacide0329;sinar-fa0810;ultracide810;ultracide810ch;unioleofac0810</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c8-10;c-810kosher;c-810lkosher;ecoric60;ecoric80;ecoric810;fractionatedfattyacidc8-10;mmfa0850,caprylic-capricblend;palmac;philacid0610;philacid0810-ic;philacid0810-n3;radiacid0636;radiacid0640;radiacid0640ck;radiacid0640k;radiacid0641;radiacid5641-kortacidpkprecut;radiacide0329;sinar-fa0810;ultracide810;ultracide810ch;unioleofac0810</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

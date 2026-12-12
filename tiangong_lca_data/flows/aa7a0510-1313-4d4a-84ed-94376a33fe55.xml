@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butane-1,4-diylbis(oxy-2-hydroxypropane-3,1-diyl) bisacrylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,4-butanediylbis[oxy(2-hydroxy-3,1-propanediyl)]diacrylate;laromerlr8765;miramerpe230</common:synonyms>
+      <common:synonyms xml:lang="en">1,4-butanediylbis[oxy(2-hydroxy-3,1-propanediyl)]diacrylate;laromerlr8765;miramerpe230</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

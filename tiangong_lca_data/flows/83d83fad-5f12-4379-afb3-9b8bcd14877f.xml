@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 2,3-diisobutylnaphthalene-1-sulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiumdiisobutylnaphthalenesulphonate</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumdiisobutylnaphthalenesulphonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

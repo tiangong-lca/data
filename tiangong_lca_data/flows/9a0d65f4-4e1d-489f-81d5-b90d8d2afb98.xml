@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trimethoxymethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;trimethylorthoformate;ethoxymethanediol;ethylorthoformate;orthoformicacidtriethylester;tmof;trimethylorthoformatetmof</common:synonyms>
+      <common:synonyms xml:lang="en">trimethylorthoformate;ethoxymethanediol;ethylorthoformate;orthoformicacidtriethylester;tmof;trimethylorthoformatetmof</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

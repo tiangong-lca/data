@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">estr-4-ene-3,11,17-trione 3-(ethylene dithioketal) 17-(2,2-dimethylpropane-1,3-diyl ketal)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

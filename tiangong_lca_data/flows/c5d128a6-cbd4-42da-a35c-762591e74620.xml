@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium [dodecanoyl(methyl)amino]acetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiumn-lauroylsarcosinate;protelanls9011,protelanls9011/p,protelanls35</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumn-lauroylsarcosinate;protelanls9011,protelanls9011/p,protelanls35</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

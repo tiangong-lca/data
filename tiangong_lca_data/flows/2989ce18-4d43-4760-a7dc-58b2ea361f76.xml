@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction product (mainly dimers, trimers and tetramers) of "distillates (petroleum), steam-cracked, c8-12 fraction", mainly c8 - c10 unsaturated aromatic and alkylaromatic hydrocarbons, predominantly styrene- and indene-derivatives, obtained by lewis acid-initiated alkylation and polymerisation</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;hydrocarbons,c9-unsatd.,polymd.;novaresc;novaresk;novaresl;novarestl;novarestm;novarestt;novaresylothernameshydrocarbons,c9-unsaturated,polymerized</common:synonyms>
+      <common:synonyms xml:lang="en">hydrocarbons,c9-unsatd.,polymd.;novaresc;novaresk;novaresl;novarestl;novarestm;novarestt;novaresylothernameshydrocarbons,c9-unsaturated,polymerized</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

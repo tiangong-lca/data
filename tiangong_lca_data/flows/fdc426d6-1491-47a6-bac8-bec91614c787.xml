@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>fdc426d6-1491-47a6-bac8-bec91614c787</common:UUID>
       <name>
-        <baseName xml:lang="en">(1s,5r)-6,8-dioxabicyclo[3.2.1]octan-4-one /n</baseName>
+        <baseName xml:lang="en">(1s,5r)-6,8-dioxabicyclo[3.2.1]octan-4-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">(1s,5r)-6,8-dioxabicyclo[3.2.1]octan-4-one;dihydrolevoglucosenone;(1s,5r)-6,8-dioxabicyclo[3.2.1]octan-4-one /n</common:synonyms>
+      <common:synonyms xml:lang="en">(1s,5r)-6,8-dioxabicyclo[3.2.1]octan-4-one;dihydrolevoglucosenone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

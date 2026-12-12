@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c16-18 and c18-unsatd., me esters</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

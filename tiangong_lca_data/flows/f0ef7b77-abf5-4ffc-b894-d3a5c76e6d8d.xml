@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-dodecenyl dihydrofuran-2,5-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dihydro-3-(tetrapropenyl)furan-2,5-dione;ddsa;ddsa_c;tpsa</common:synonyms>
+      <common:synonyms xml:lang="en">dihydro-3-(tetrapropenyl)furan-2,5-dione;ddsa;ddsa_c;tpsa</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

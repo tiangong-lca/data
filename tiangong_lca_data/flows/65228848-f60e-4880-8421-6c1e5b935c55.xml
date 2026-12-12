@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-tert-butyl-4-methylphenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-tert-butyl-p-cresol;2-tert-butyl-4-methylphenol;4-methyl-2-tert.-butylphenol;b-kresol;ionol240;mbpc;mtbp;ralox240</common:synonyms>
+      <common:synonyms xml:lang="en">2-tert-butyl-p-cresol;2-tert-butyl-4-methylphenol;4-methyl-2-tert.-butylphenol;b-kresol;ionol240;mbpc;mtbp;ralox240</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

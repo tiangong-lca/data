@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzene-1,4-diamine dihydrochloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzene-1,4-diaminedihydrochloride;p-phenylenediaminedihydrochloride</common:synonyms>
+      <common:synonyms xml:lang="en">benzene-1,4-diaminedihydrochloride;p-phenylenediaminedihydrochloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

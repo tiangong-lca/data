@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrocarbons,c4-10-unsaturated</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hydrocarbons,c4-10-unsatd.;ndgc6-c11olefins</common:synonyms>
+      <common:synonyms xml:lang="en">hydrocarbons,c4-10-unsatd.;ndgc6-c11olefins</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

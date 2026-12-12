@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">calcium tetraoxomolybdate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;calciummolybdate;calciummolybdatefiltercakedry</common:synonyms>
+      <common:synonyms xml:lang="en">calciummolybdate;calciummolybdatefiltercakedry</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

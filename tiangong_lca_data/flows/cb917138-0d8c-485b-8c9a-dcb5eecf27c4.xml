@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetrasodium 2-[bis(carboxylatomethyl)amino]pentanedioate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetrasodiumn,n-bis(carboxylatomethyl)-l-glutamate;dissolvinegl-38;dissolvinegl-45-sla;dissolvinegl-47-s;dissolvinegl-74(oldtradename);dissolvinegl-pd;dissolvinegl-pd-s;glda4na;nervanaidgbs5(oldtradename)</common:synonyms>
+      <common:synonyms xml:lang="en">tetrasodiumn,n-bis(carboxylatomethyl)-l-glutamate;dissolvinegl-38;dissolvinegl-45-sla;dissolvinegl-47-s;dissolvinegl-74(oldtradename);dissolvinegl-pd;dissolvinegl-pd-s;glda4na;nervanaidgbs5(oldtradename)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

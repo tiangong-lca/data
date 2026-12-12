@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of butane-2,2-diyl dihydroperoxide and di-sec-butylhexaoxidane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;butanoxm;curoxm;ketanoxb;metox-50</common:synonyms>
+      <common:synonyms xml:lang="en">butanoxm;curoxm;ketanoxb;metox-50</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

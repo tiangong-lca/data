@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">potassium hydrogen (1-hydroxy-1-phosphonoethyl)phosphonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(1-hydroxyethylidene)bisphosphonicacid,potassiumsalt;cublenk2222;cublenk4023</common:synonyms>
+      <common:synonyms xml:lang="en">(1-hydroxyethylidene)bisphosphonicacid,potassiumsalt;cublenk2222;cublenk4023</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

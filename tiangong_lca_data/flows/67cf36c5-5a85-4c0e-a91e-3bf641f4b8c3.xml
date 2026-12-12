@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,3,5,6-tetrafluoro-4-methylbenzyl alcohol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tfxoh</common:synonyms>
+      <common:synonyms xml:lang="en">tfxoh</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methoxyethene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methylvinylether;1-methoxyethylene;ethene,methoxy-(9ci);ether,methylvinyl(8ci);methoxyethene;methoxyethylene;mve;vinylmethylether</common:synonyms>
+      <common:synonyms xml:lang="en">methylvinylether;1-methoxyethylene;ethene,methoxy-(9ci);ether,methylvinyl(8ci);methoxyethene;methoxyethylene;mve;vinylmethylether</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ammonium fluoride hydrofluoride</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;ammoniumbifluoride;ammoniumhydrogendifluoride;ambiothernamesammoniumbifluoride</common:synonyms>
+      <common:synonyms xml:lang="en">ammoniumbifluoride;ammoniumhydrogendifluoride;ambiothernamesammoniumbifluoride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

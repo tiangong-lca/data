@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>761d75b8-5ff4-4beb-8768-af32c4c26396</common:UUID>
       <name>
-        <baseName xml:lang="en">propanoic acid, 2-hydroxy-, compound with 3-[2-(dimethylamino)ethyl]1-(2-ethylhexyl)(4-methyl-1,3-phenylene)bis[carbamate] ( 1:1)</baseName>
+        <baseName xml:lang="en">propanoic acid, 2-hydroxy-, compound with 3-[2-(dimethylamino)ethyl]1-(2-ethylhexyl)(4-methyl-1,3-phenylene)bis[carbamate] (1:1)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;lacticacid,compoundwith3-[2-(dimethylamino)ethyl]1-(2-ethylhexyl)toluene-2,4-dicarbamate(1:1);nottraded</common:synonyms>
+      <common:synonyms xml:lang="en">lacticacid,compoundwith3-[2-(dimethylamino)ethyl]1-(2-ethylhexyl)toluene-2,4-dicarbamate(1:1);nottraded</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

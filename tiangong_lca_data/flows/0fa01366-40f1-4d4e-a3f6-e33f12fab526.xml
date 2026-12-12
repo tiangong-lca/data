@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium hydrogen 4-amino-5-hydroxynaphthalene-2,7-disulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

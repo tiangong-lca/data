@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-(4,6-bis((biphenyl-4-yl)-1,3,5-triazine-2-yl)-1,3-benzodiole</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

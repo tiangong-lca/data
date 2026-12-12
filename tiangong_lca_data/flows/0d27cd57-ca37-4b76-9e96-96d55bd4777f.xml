@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">dipotassium sulfite</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;potassiumsulphite;dipotassiumsulfite;kaliumsulfit;potassiumsulfite;potassiumsulfite(k2so3)(6ci,7ci);sulfurousacid,dipotassiumsalt(8ci,9ci);sulfurousacid,dipotassiumsalt(8cl,9cl)</common:synonyms>
+      <common:synonyms xml:lang="en">potassiumsulphite;dipotassiumsulfite;kaliumsulfit;potassiumsulfite;potassiumsulfite(k2so3)(6ci,7ci);sulfurousacid,dipotassiumsalt(8ci,9ci);sulfurousacid,dipotassiumsalt(8cl,9cl)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

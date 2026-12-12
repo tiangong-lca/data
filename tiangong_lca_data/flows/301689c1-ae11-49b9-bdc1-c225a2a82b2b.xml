@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>301689c1-ae11-49b9-bdc1-c225a2a82b2b</common:UUID>
       <name>
-        <baseName xml:lang="en">acrylic acid 4-[[(4-benzoylphenoxy)carbonyl]oxy]butyl ester/n</baseName>
+        <baseName xml:lang="en">acrylic acid 4-[[(4-benzoylphenoxy)carbonyl]oxy]butyl ester</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-propenoicacid,4-[[(4-benzoylphenoxy)carbonyl]oxy]butylester</common:synonyms>
+      <common:synonyms xml:lang="en">2-propenoicacid,4-[[(4-benzoylphenoxy)carbonyl]oxy]butylester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

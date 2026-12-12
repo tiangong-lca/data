@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">thymidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;thymidine</common:synonyms>
+      <common:synonyms xml:lang="en">thymidine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

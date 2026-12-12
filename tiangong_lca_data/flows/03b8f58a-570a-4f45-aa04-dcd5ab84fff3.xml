@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium iodide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;sodiumiodide</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumiodide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

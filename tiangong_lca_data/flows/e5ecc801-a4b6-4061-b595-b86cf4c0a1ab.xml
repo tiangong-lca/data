@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">icosane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;icosane;parafol20</common:synonyms>
+      <common:synonyms xml:lang="en">icosane;parafol20</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

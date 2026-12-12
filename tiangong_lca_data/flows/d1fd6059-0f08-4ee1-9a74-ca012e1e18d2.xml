@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2,4,6,6-pentamethylheptane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,2,4,6,6-pentamethylheptane</common:synonyms>
+      <common:synonyms xml:lang="en">2,2,4,6,6-pentamethylheptane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

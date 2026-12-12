@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-cyanoguanidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyanoguanidine;1-cyanoguanidin;dcd;dicyandiamide;dicyanodiamide;didiin</common:synonyms>
+      <common:synonyms xml:lang="en">cyanoguanidine;1-cyanoguanidin;dcd;dicyandiamide;dicyanodiamide;didiin</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,5-dimethyl-1,2-dioxolane-3,5-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3,5-dimethyl-1,2-dioxolane-3,5-diol;andonoxpd-40;curoxa-300;noroxpd-40;promoxp300;trigonox44b</common:synonyms>
+      <common:synonyms xml:lang="en">3,5-dimethyl-1,2-dioxolane-3,5-diol;andonoxpd-40;curoxa-300;noroxpd-40;promoxp300;trigonox44b</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

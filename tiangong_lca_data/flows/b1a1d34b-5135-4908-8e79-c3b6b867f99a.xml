@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 2-(1,2-dihydroxyethyl)-4-hydroxy-5-oxo-2,5-dihydrofuran-3-olate (non-preferred name)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodiumascorbate</common:synonyms>
+      <common:synonyms xml:lang="en">sodiumascorbate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">heptanal</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;heptanal;1-heptaldehyde;1-hexanecarbaldehyde;heptan-1-al;oenanthaldehyde</common:synonyms>
+      <common:synonyms xml:lang="en">heptanal;1-heptaldehyde;1-hexanecarbaldehyde;heptan-1-al;oenanthaldehyde</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

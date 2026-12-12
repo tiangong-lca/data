@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-(2,3-dimethylbutane-2,3-diyl)bis[4-(propan-2-yl)benzene]</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ccpib;curoxâ®cc-p3</common:synonyms>
+      <common:synonyms xml:lang="en">ccpib;curoxâ®cc-p3</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

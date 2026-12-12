@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">propyl chlorocarbonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;chloroformicacidpropylester;n-propylchloroformate;propylchloroformate;carbonochloridicacid,propylester(9ci);chlorameisensaeurepropylester;formicacid,chloro-,propylester(6ci,7ci,8ci);propylchlorocarbonate</common:synonyms>
+      <common:synonyms xml:lang="en">chloroformicacidpropylester;n-propylchloroformate;propylchloroformate;carbonochloridicacid,propylester(9ci);chlorameisensaeurepropylester;formicacid,chloro-,propylester(6ci,7ci,8ci);propylchlorocarbonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-{1,8-diethyl-1h,3h,4h,9h-pyrano[3,4-b]indol-1-yl}acetic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

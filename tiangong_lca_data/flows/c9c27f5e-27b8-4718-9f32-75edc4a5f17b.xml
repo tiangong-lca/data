@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-chloro-4-(dichloromethyl)benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-chloro-1-(dichloromethyl)benzene;1-chloro-4-(dichloromethyl)benzene;4-chlorobenzalchloride;p-chlorbenzalchlorid;p-chlorobenzalchloride</common:synonyms>
+      <common:synonyms xml:lang="en">4-chloro-1-(dichloromethyl)benzene;1-chloro-4-(dichloromethyl)benzene;4-chlorobenzalchloride;p-chlorbenzalchlorid;p-chlorobenzalchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

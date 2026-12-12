@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">zinc bis(o,o-dibutyl dithiophosphate)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;zinco,o,o&amp;#039;,o&amp;#039;-tetrabutylbis(phosphorodithioate)</common:synonyms>
+      <common:synonyms xml:lang="en">zinco,o,o',o'-tetrabutylbis(phosphorodithioate)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

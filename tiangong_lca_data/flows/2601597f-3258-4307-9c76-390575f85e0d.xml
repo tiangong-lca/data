@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>2601597f-3258-4307-9c76-390575f85e0d</common:UUID>
       <name>
-        <baseName xml:lang="en">2,2'-[ethylenebis(oxyphenyl-2,1-eneazo)]bis[n-(2,3-dihydro-2-oxo-1h-benzimidazol-5-yl)-3-oxobutyramide</baseName>
+        <baseName xml:lang="en">2,2'-[ethylenebis(oxyphenyl-2,1-eneazo)]bis[n-(2,3-dihydro-2-oxo-1h-benzimidazol-5-yl)-3-oxobutyramide]</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,2&amp;#039;-[ethylenebis(oxyphenyl-2,1-eneazo)]bis[n-(2,3-dihydro-2-oxo-1h-benzimidazol-5-yl)-3-oxobutyramide;chromofineyellow6281;cromophtalyellow2go;cromophtalyellowk1410;sudapermyellow2909</common:synonyms>
+      <common:synonyms xml:lang="en">2,2'-[ethylenebis(oxyphenyl-2,1-eneazo)]bis[n-(2,3-dihydro-2-oxo-1h-benzimidazol-5-yl)-3-oxobutyramide;chromofineyellow6281;cromophtalyellow2go;cromophtalyellowk1410;sudapermyellow2909</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

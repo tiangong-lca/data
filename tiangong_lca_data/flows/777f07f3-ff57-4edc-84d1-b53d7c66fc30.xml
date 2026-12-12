@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">glycerides, mixed decanoyl and octanoyl</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glycerides,mixeddecanoylandoctanoyl;bergabestmct-oil;caprylic/caprictriglyceride;chint:tglc8-10mixed;cremercoor;cremercoormct;crodamolgtcc;crodamolgtcc65;dubmct;grindsted;miglyol810;miglyol812;mmester6000;mmester7000;palmester;palmsurfmct60/40;paryoltmc810t;phaseireachkandidat;quolio60;quolio75;rodalube380;rofacergpt;rofacergtcc;rofacergtcc60;rofacergtcc70/30;rofetangtcc;rofetangtcc70/30;romulgingtcc;romulgingtcc70/30;softenol3108;triglyceridesc8/c10;waglinol3/9280</common:synonyms>
+      <common:synonyms xml:lang="en">glycerides,mixeddecanoylandoctanoyl;bergabestmct-oil;caprylic/caprictriglyceride;chint:tglc8-10mixed;cremercoor;cremercoormct;crodamolgtcc;crodamolgtcc65;dubmct;grindsted;miglyol810;miglyol812;mmester6000;mmester7000;palmester;palmsurfmct60/40;paryoltmc810t;quolio60;quolio75;rodalube380;rofacergpt;rofacergtcc;rofacergtcc60;rofacergtcc70/30;rofetangtcc;rofetangtcc70/30;romulgingtcc;romulgingtcc70/30;softenol3108;triglyceridesc8/c10;waglinol3/9280</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

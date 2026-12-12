@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1h-1,2,4-triazole</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,2,4-triazole;1,2,4-triazol;1,2,4-triazool;1h-1,2,4-triazole;triazole</common:synonyms>
+      <common:synonyms xml:lang="en">1,2,4-triazole;1,2,4-triazol;1,2,4-triazool;1h-1,2,4-triazole;triazole</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

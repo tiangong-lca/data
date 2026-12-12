@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>eb638fd2-c301-4a51-91df-e2513ca8b145</common:UUID>
       <name>
-        <baseName xml:lang="en">2-(1-(2-hydroxy-3,5-di-tert-pentyl-phenyl)ethyl)-4,6-di-tert-pentylphenyl acrylate/n</baseName>
+        <baseName xml:lang="en">2-(1-(2-hydroxy-3,5-di-tert-pentyl-phenyl)ethyl)-4,6-di-tert-pentylphenyl acrylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-(1-(2-hydroxy-3,5-di-tert-pentyl-phenyl)ethyl)-4,6-di-tert-pentylphenylacrylate;sumilizergs(f);zikanox-549</common:synonyms>
+      <common:synonyms xml:lang="en">2-(1-(2-hydroxy-3,5-di-tert-pentyl-phenyl)ethyl)-4,6-di-tert-pentylphenylacrylate;sumilizergs(f);zikanox-549</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">propane-2-thiol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;propane-2-thiol</common:synonyms>
+      <common:synonyms xml:lang="en">propane-2-thiol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

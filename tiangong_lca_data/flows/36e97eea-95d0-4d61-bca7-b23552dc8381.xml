@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>36e97eea-95d0-4d61-bca7-b23552dc8381</common:UUID>
       <name>
-        <baseName xml:lang="en">2-methoxyacetic acid/n</baseName>
+        <baseName xml:lang="en">2-methoxyacetic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methoxyaceticacid;2-methoxyaceticacid;aceticacid,methoxy-(6ci,7ci,8ci,9ci);methoxyessigsã¤ure;methoxyethanoicacid</common:synonyms>
+      <common:synonyms xml:lang="en">methoxyaceticacid;2-methoxyaceticacid;aceticacid,methoxy-(6ci,7ci,8ci,9ci);methoxyessigsã¤ure;methoxyethanoicacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

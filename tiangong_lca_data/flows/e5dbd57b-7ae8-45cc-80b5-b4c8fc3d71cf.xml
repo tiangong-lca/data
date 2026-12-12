@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of [trans(cis)]-4,4'-methylenebis(cyclohexylamine) and [trans(trans)]-4,4'-methylenebis(cyclohexylamine) and [cis(cis)]-4,4'-methylenebis(cyclohexylamine)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4,4&amp;#039;-methylenebis(cyclohexylamine);amicurepacm;pacm20;vestaminpacm</common:synonyms>
+      <common:synonyms xml:lang="en">4,4'-methylenebis(cyclohexylamine);amicurepacm;pacm20;vestaminpacm</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

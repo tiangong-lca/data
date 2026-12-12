@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tert-butyl 2,2-dimethylpropaneperoxoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tert-butylperoxypivalate;trigonox25</common:synonyms>
+      <common:synonyms xml:lang="en">tert-butylperoxypivalate;trigonox25</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

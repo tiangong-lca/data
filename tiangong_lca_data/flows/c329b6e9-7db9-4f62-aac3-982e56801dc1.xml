@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">urea phosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;ureaphosphate;multi-up;up17.5-44-0;ureaphosphatesalt;urea,phosphate(1:1)</common:synonyms>
+      <common:synonyms xml:lang="en">ureaphosphate;multi-up;up17.5-44-0;ureaphosphatesalt;urea,phosphate(1:1)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

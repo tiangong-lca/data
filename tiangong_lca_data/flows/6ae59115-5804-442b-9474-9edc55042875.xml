@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cadmium (ii)</baseName>
 </name>
-      <common:synonyms xml:lang="en">element in usetox</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

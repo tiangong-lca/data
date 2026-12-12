@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n,n-dimethylbutan-1-amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n-dimethylbutylamine;butyldimethylamine;butyldimethylamine;dimethylbutylamine;n,n-dimethyl-1-butanamine;n,n-dimethylbutylamine;1-butanamine,n,n-dimethyl-</common:synonyms>
+      <common:synonyms xml:lang="en">n,n-dimethylbutylamine;butyldimethylamine;butyldimethylamine;dimethylbutylamine;n,n-dimethyl-1-butanamine;n,n-dimethylbutylamine;1-butanamine,n,n-dimethyl-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">l-arginine hydrochloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(+)-l-argininehydrochloride;l-argininehydrochloride;l-argininemonohydrochloride;l-arginine-hcl</common:synonyms>
+      <common:synonyms xml:lang="en">(+)-l-argininehydrochloride;l-argininehydrochloride;l-argininemonohydrochloride;l-arginine-hcl</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

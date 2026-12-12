@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl 4-{[(3-methoxy-4-methyl-5-oxo-4,5-dihydro-1h-1,2,4-triazole-1-carbonyl)amino]sulfonyl}-5-methylthiophene-3-carboxylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

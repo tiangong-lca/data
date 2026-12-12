@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-benzenedisulfonic acid, 2,2'-[1,2-ethenediylbis[(3-sulfo-4,1-phenylene)imino[6-[bis(2-hydroxypropyl)amino]-1,3,5-triazine-4,2-diyl]imino]]bis-, hexasodium salt</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

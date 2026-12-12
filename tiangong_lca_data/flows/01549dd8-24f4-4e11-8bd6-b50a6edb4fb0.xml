@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">residues (petroleum), hydrodesulfurized vacuum</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;residues(petroleum),hydrodesulfurizedvacuum;residues(petroleum),hydrodesulfurizedvacuumacomplexcombinationofhydrocarbonsobtainedbytreatingavacuumresiduumwithhydrogeninthepresenceofacatalystunderconditionsprimarilytoremoveorganicsulfurcompounds.itconsistsofhydrocarbonshavingcarbonnumberspredominantlygreaterthanc34andboilingapproximatelyabove495â°c(923â°f).;hyconresidue</common:synonyms>
+      <common:synonyms xml:lang="en">residues(petroleum),hydrodesulfurizedvacuum;residues(petroleum),hydrodesulfurizedvacuumacomplexcombinationofhydrocarbonsobtainedbytreatingavacuumresiduumwithhydrogeninthepresenceofacatalystunderconditionsprimarilytoremoveorganicsulfurcompounds.itconsistsofhydrocarbonshavingcarbonnumberspredominantlygreaterthanc34andboilingapproximatelyabove495â°c(923â°f).;hyconresidue</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

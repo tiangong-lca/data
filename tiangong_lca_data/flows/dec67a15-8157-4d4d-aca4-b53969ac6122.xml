@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">pentanoyl chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;valerylchloride;n-butanecarbonylchloride;n-pentanoylchloride;pentanoicacidchloride;pentanoylchloride(9ci);valeroylchloride;valerylchloride(6ci,7ci,8ci)</common:synonyms>
+      <common:synonyms xml:lang="en">valerylchloride;n-butanecarbonylchloride;n-pentanoylchloride;pentanoicacidchloride;pentanoylchloride(9ci);valeroylchloride;valerylchloride(6ci,7ci,8ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

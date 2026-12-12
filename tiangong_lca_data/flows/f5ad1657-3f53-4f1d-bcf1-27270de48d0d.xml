@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-bromohexane</baseName>
 </name>
-      <common:synonyms xml:lang="en">1-bromohexane;n-hexyl bromide;bromohexane;hexane, 1-bromo-;notknown;1-Hexyl bromide;1-bromhexan;AB1002137;AC1L1Q9N;AC1Q27UL;AC1Q2VSA;AKOS000118767;B0600;BB_SC-6675;Bromohexane;Hexane, 1-bromo-;Hexyl bromide;I14-6067;n-Hexyl bromide;nchembio.205-comp17</common:synonyms>
+      <common:synonyms xml:lang="en">1-bromohexane;n-hexyl bromide;bromohexane;hexane, 1-bromo-;1-Hexyl bromide;1-bromhexan;AB1002137;AC1L1Q9N;AC1Q27UL;AC1Q2VSA;AKOS000118767;B0600;BB_SC-6675;Bromohexane;Hexane, 1-bromo-;Hexyl bromide;I14-6067;n-Hexyl bromide;nchembio.205-comp17</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

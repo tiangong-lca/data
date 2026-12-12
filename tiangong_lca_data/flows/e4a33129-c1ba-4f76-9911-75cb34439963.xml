@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">Exo-1,7,7-trimethylbicyclo[2.2.1]hept-2-yl acetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;exo-1,7,7-trimethylbicyclo[2.2.1]hept-2-ylacetate;bornylacetateliquid;iba;isoborneol,acetate;isobornylacetate;isobornylacetateextra;isobornylacetateextra(iba)</common:synonyms>
+      <common:synonyms xml:lang="en">exo-1,7,7-trimethylbicyclo[2.2.1]hept-2-ylacetate;bornylacetateliquid;iba;isoborneol,acetate;isobornylacetate;isobornylacetateextra;isobornylacetateextra(iba)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

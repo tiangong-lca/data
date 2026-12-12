@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,3-bis(aminomethyl)benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;m-phenylenebis(methylamine);mxda</common:synonyms>
+      <common:synonyms xml:lang="en">m-phenylenebis(methylamine);mxda</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

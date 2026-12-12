@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,4-dihydro-2h-pyran</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3,4-dihydro-2h-pyran;.delta.2-dihydropyran;2,3-dihydro-4h-pyran;2h-3,4-dihydropyran;2h-pyran,3,4-dihydro-(8ci,9ci);3,4-dihydro-2(h)-pyran;5,6-dihydro-4h-pyran;dihydro-2h-pyran;dihydropyran;pyran,dihydro-(7ci)</common:synonyms>
+      <common:synonyms xml:lang="en">3,4-dihydro-2h-pyran;.delta.2-dihydropyran;2,3-dihydro-4h-pyran;2h-3,4-dihydropyran;2h-pyran,3,4-dihydro-(8ci,9ci);3,4-dihydro-2(h)-pyran;5,6-dihydro-4h-pyran;dihydro-2h-pyran;dihydropyran;pyran,dihydro-(7ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

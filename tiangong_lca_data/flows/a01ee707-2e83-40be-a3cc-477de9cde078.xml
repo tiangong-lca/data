@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trisodium hydrogendicarbonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;trisodiumhydrogendicarbonate;crex;sodiumsesquicarbonate</common:synonyms>
+      <common:synonyms xml:lang="en">trisodiumhydrogendicarbonate;crex;sodiumsesquicarbonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

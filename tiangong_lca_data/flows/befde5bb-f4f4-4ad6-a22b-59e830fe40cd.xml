@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">7-hydroxy-3,7-dimethyloctanal</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;7-hydroxycitronellal;3,7-dimethyl-7-hydroxyoctanal;7-hydroxy-3,7-dimethyloctanal;citronellalhydrate;citronellal,hydroxy-;cyclalia;cyclosia;fixol;hydroxycitronellal;laurine;lilylaldehyde;muguetsynthetic;muguettineprinciple;octanal,7-hydroxy-3,7-dimethyl-(6ci,7ci,8ci,9ci);phixia</common:synonyms>
+      <common:synonyms xml:lang="en">7-hydroxycitronellal;3,7-dimethyl-7-hydroxyoctanal;7-hydroxy-3,7-dimethyloctanal;citronellalhydrate;citronellal,hydroxy-;cyclalia;cyclosia;fixol;hydroxycitronellal;laurine;lilylaldehyde;muguetsynthetic;muguettineprinciple;octanal,7-hydroxy-3,7-dimethyl-(6ci,7ci,8ci,9ci);phixia</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

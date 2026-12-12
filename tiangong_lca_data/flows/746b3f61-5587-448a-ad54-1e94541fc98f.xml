@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">amino(imino)methanaminium chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;guanadinehydrochloride;guanidiniumchloride</common:synonyms>
+      <common:synonyms xml:lang="en">guanadinehydrochloride;guanidiniumchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

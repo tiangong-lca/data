@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trichloro(methyl)silane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;methyltrichlorosilane;trichloro(methyl)silane;c-331;dowcorning(r)z-1211(methyltrichlorosilane);me-tricl-silan;monomethyltrichlorosilane;mtcs;mts;rhodorsilmtcs2000;sc3013</common:synonyms>
+      <common:synonyms xml:lang="en">methyltrichlorosilane;trichloro(methyl)silane;c-331;dowcorning(r)z-1211(methyltrichlorosilane);me-tricl-silan;monomethyltrichlorosilane;mtcs;mts;rhodorsilmtcs2000;sc3013</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

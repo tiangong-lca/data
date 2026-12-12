@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,4,7,9-tetramethyl-4,7-decanediol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;envirogemad01</common:synonyms>
+      <common:synonyms xml:lang="en">envirogemad01</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-(10,11-dihydro-5h-dibenzo[a,d][7]annulen-5-ylidene)-n,n-dimethylpropan-1-amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

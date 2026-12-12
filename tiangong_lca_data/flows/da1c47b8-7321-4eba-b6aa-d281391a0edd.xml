@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">a mixture of: triphenylthiophosphate and tertiary butylated phenyl derivatives</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;amixtureof:triphenylthiophosphateandtertiarybutylatedphenylderivatives;reactionmassof:triphenylthiophosphateandtertiarybutylatedphenylderivatives</common:synonyms>
+      <common:synonyms xml:lang="en">amixtureof:triphenylthiophosphateandtertiarybutylatedphenylderivatives;reactionmassof:triphenylthiophosphateandtertiarybutylatedphenylderivatives</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

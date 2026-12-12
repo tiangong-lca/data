@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">poly[(aminophenyl)methyl]aniline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;formaldehyde,oligomericreactionproductswithaniline;ancaminedl-50;aniline-formaldehydecondensate;aniline-formaldehydecopolymer;aniline-formaldehydepolymer;aniline-formaldehyderesin;formaldehyde,condensationproductwithaniline;mda;methylenediaminobenzene;methylenedianiline;polymethylenepolyphenylenepolyamineothernamestechnicalmda</common:synonyms>
+      <common:synonyms xml:lang="en">formaldehyde,oligomericreactionproductswithaniline;ancaminedl-50;aniline-formaldehydecondensate;aniline-formaldehydecopolymer;aniline-formaldehydepolymer;aniline-formaldehyderesin;formaldehyde,condensationproductwithaniline;mda;methylenediaminobenzene;methylenedianiline;polymethylenepolyphenylenepolyamineothernamestechnicalmda</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

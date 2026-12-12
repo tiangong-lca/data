@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cerium(3+)</baseName>
 </name>
-      <common:synonyms xml:lang="en">element;cerium</common:synonyms>
+      <common:synonyms xml:lang="en">cerium</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

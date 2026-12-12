@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of cis-1,4-bis[(vinyloxy)methyl]cyclohexane and trans-1,4-bis[(vinyloxy)methyl]cyclohexane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,4-bis[(vinyloxy)methyl]cyclohexane;chdve</common:synonyms>
+      <common:synonyms xml:lang="en">1,4-bis[(vinyloxy)methyl]cyclohexane;chdve</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

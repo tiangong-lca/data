@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">[3R-(3α,3aβ,7β,8aα)]-2,3,4,7,8,8a-hexahydro-3,6,8,8-tetramethyl-1H-3a,7-methanoazulene</baseName>
 </name>
-      <common:synonyms xml:lang="en">(;(-)-.alpha.-Cedrene;(-)-alpha-cedrene;(1S,2R,5S)-2,6,6,8-Tetramethyltricyclo[5.3.1.01.5]undec-8-ene;(1S,2R,5S,7S)-2,6,6,8-tetramethyltricyclo[5.3.1.0(1,5)]undec-8-ene;)-alpha-Cedrene;ALPHA-CEDRENE;CPD-8776;Cedr-8-ene;LMPR0103690006;STOCK1N-53148;[3R-(3alpha,3abeta,7beta,8aalpha)]-2,3,4,7,8,8a-hexahydro-3,6,8,8-tetramethyl-1H-3a,7-methanoazulene;alpha-cedrene</common:synonyms>
+      <common:synonyms xml:lang="en">(-)-.alpha.-Cedrene;(-)-alpha-cedrene;(1S,2R,5S)-2,6,6,8-Tetramethyltricyclo[5.3.1.01.5]undec-8-ene;(1S,2R,5S,7S)-2,6,6,8-tetramethyltricyclo[5.3.1.0(1,5)]undec-8-ene;)-alpha-Cedrene;ALPHA-CEDRENE;CPD-8776;Cedr-8-ene;LMPR0103690006;STOCK1N-53148;[3R-(3alpha,3abeta,7beta,8aalpha)]-2,3,4,7,8,8a-hexahydro-3,6,8,8-tetramethyl-1H-3a,7-methanoazulene;alpha-cedrene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

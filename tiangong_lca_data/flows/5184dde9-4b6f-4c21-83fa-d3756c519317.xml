@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">propane-1,2-diol, propoxylated</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;propane-1,2-diol,propoxylated;propane-1,2-diol,propoxylated1-4.5molespropoxylated;petol250-2;petolps460-5p;polypropyleneglycol</common:synonyms>
+      <common:synonyms xml:lang="en">propane-1,2-diol,propoxylated;propane-1,2-diol,propoxylated1-4.5molespropoxylated;petol250-2;petolps460-5p;polypropyleneglycol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

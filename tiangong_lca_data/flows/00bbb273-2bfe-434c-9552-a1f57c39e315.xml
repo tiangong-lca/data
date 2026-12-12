@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-(3-methyl-5-oxo-4,5-dihydro-1h-pyrazol-1-yl)benzenesulfonic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;m-(4,5-dihydro-3-methyl-5-oxo-1h-pyrazol-1-yl)benzenesulphonicacid;1-(3&amp;#039;-sulfophenyl)-3-methyl-5-pyrazolone;3-(3-methyl-5-oxo-4,5-dihydropyrazol-1-yl)benzenesulfonicacid;3-(5-hydroxy-3-methyl-pyrazol-1-yl)benzenesulfonicacid;3-methyl-1-(3&amp;#039;-sulfophenyl)-5-pyrazolone;3-methyl-1-(m-sulfophenyl)-2-pyrazolin-5-one;benzenesulfonicacid,3-(4,5-dihydro-3-methyl-5-oxo-1h-pyrazol-1-yl)-;benzenesulfonicacid,3-(4,5-dihydro-3-methyl-5-oxo-1h-pyrazol-1-yl)-(9ci);benzenesulfonicacid,m-(3-methyl-5-oxo-2-pyrazolin-1-yl)-;benzenesulfonicacid,m-(3-methyl-5-oxo-2-pyrazolin-1-yl)-(7ci,8ci);m-(3-methyl-5-oxo-2-pyrazolin-1-yl)benzenesulfonicacid</common:synonyms>
+      <common:synonyms xml:lang="en">m-(4,5-dihydro-3-methyl-5-oxo-1h-pyrazol-1-yl)benzenesulphonicacid;1-(3'-sulfophenyl)-3-methyl-5-pyrazolone;3-(3-methyl-5-oxo-4,5-dihydropyrazol-1-yl)benzenesulfonicacid;3-(5-hydroxy-3-methyl-pyrazol-1-yl)benzenesulfonicacid;3-methyl-1-(3'-sulfophenyl)-5-pyrazolone;3-methyl-1-(m-sulfophenyl)-2-pyrazolin-5-one;benzenesulfonicacid,3-(4,5-dihydro-3-methyl-5-oxo-1h-pyrazol-1-yl)-;benzenesulfonicacid,3-(4,5-dihydro-3-methyl-5-oxo-1h-pyrazol-1-yl)-(9ci);benzenesulfonicacid,m-(3-methyl-5-oxo-2-pyrazolin-1-yl)-;benzenesulfonicacid,m-(3-methyl-5-oxo-2-pyrazolin-1-yl)-(7ci,8ci);m-(3-methyl-5-oxo-2-pyrazolin-1-yl)benzenesulfonicacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

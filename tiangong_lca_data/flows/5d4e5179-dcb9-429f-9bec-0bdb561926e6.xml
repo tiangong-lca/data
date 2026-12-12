@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methoxyprop-1-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isopropenylmethylether;2-methoxypropen;ipm</common:synonyms>
+      <common:synonyms xml:lang="en">isopropenylmethylether;2-methoxypropen;ipm</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">barium dihydroxide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;bariumhydroxide;bariumhydroxidemonhydrate;bariumhydroxidemonohydrate;bariumhydroxideoctahydrate</common:synonyms>
+      <common:synonyms xml:lang="en">bariumhydroxide;bariumhydroxidemonhydrate;bariumhydroxidemonohydrate;bariumhydroxideoctahydrate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

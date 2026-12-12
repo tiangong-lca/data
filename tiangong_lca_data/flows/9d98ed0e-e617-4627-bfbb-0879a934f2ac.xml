@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">glycerides, c12-18</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glycerides,c12-18;glycerides,c12-18thissubstanceisidentifiedbysdasubstancename:c12-c18trialkylglycerideandsdareportingnumber:16-001-00.;grundmasse;massaestarinum;softisan100;witepsol;witocan</common:synonyms>
+      <common:synonyms xml:lang="en">glycerides,c12-18;glycerides,c12-18thissubstanceisidentifiedbysdasubstancename:c12-c18trialkylglycerideandsdareportingnumber:16-001-00.;grundmasse;massaestarinum;softisan100;witepsol;witocan</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

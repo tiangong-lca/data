@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">vanadium dioxide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;vanadiumdioxide</common:synonyms>
+      <common:synonyms xml:lang="en">vanadiumdioxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

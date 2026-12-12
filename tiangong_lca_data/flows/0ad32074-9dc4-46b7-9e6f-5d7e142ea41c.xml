@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">complex mixture of esters of hydrogenated resin and rosin acids, with pentaerythritol.</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;resinacidsandrosinacids,hydrogenated,esterswithpentaerythritol</common:synonyms>
+      <common:synonyms xml:lang="en">resinacidsandrosinacids,hydrogenated,esterswithpentaerythritol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

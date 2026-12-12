@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-chloro-4-isocyanato-1-methylbenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3-chloro-p-tolylisocyanate;2-chlor-4-isocyanato-1-methylbenzol;2-chlor-4-isocyanatotoluol;3-chlor-4-methyl-1-isocyanatobenzol;3-chlor-4-methylphenylisocyanat;3-chlor-p-toluolisocyanat;4-isocyanato-2-chlortoluol;4-methyl-3-chlorphenylisocyanat;benzene,2-chloro-4-isocyanato-1-methyl-;cmpi;isocyansaeure-(3-chlor-4-methylphenylester)</common:synonyms>
+      <common:synonyms xml:lang="en">3-chloro-p-tolylisocyanate;2-chlor-4-isocyanato-1-methylbenzol;2-chlor-4-isocyanatotoluol;3-chlor-4-methyl-1-isocyanatobenzol;3-chlor-4-methylphenylisocyanat;3-chlor-p-toluolisocyanat;4-isocyanato-2-chlortoluol;4-methyl-3-chlorphenylisocyanat;benzene,2-chloro-4-isocyanato-1-methyl-;cmpi;isocyansaeure-(3-chlor-4-methylphenylester)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

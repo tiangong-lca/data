@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">8-methylnonyl methacrylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isodecylmethacrylate;2-propenoicacid,2-methyl-,8-methylnonylester;bisomeridma;methacrylicacid,isodecylester;miramerm131</common:synonyms>
+      <common:synonyms xml:lang="en">isodecylmethacrylate;2-propenoicacid,2-methyl-,8-methylnonylester;bisomeridma;methacrylicacid,isodecylester;miramerm131</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

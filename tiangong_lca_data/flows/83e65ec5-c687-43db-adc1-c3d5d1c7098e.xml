@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trisodium mono-(5-(1,2-dihydroxethyl)-4-oxido-2-oxo-2,5-dihydro-furan-3-yl)phosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;na-ascorbylphosphat;na-ascorbylphosphate;sodiumascorbylphosphate</common:synonyms>
+      <common:synonyms xml:lang="en">na-ascorbylphosphat;na-ascorbylphosphate;sodiumascorbylphosphate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

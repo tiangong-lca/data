@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,3'-[oxybis(ethane-2,1-diyloxy)]dipropan-1-amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3,3&amp;#039;-oxybis(ethyleneoxy)bis(propylamine)</common:synonyms>
+      <common:synonyms xml:lang="en">3,3'-oxybis(ethyleneoxy)bis(propylamine)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

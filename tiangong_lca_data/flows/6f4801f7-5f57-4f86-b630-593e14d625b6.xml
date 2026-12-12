@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(2s,3r,4s; 5r)-oxane-2,3,4,5-tetrol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;xylose;alfa-xylose(d);d-xylosect;d-xylosectr;woodsugar;xylosecl;xylose-ul-13c5</common:synonyms>
+      <common:synonyms xml:lang="en">xylose;alfa-xylose(d);d-xylosect;d-xylosectr;woodsugar;xylosecl;xylose-ul-13c5</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

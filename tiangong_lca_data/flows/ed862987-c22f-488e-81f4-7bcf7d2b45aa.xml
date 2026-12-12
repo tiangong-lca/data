@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>ed862987-c22f-488e-81f4-7bcf7d2b45aa</common:UUID>
       <name>
-        <baseName xml:lang="en">4-[[4-[bis(oxiran-2-ylmethyl)amino]phenyl]methyl]-n,n-bis(oxiran-2-ylmethyl)aniline/n/n</baseName>
+        <baseName xml:lang="en">4-[[4-[bis(oxiran-2-ylmethyl)amino]phenyl]methyl]-n,n-bis(oxiran-2-ylmethyl)aniline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4,4&amp;#039;-methylenebis[n,n-bis(2,3-epoxypropyl)aniline];elm-434;epotohtoyh-404;lapoxartf-23;lapoxartf13-23;lapoxartf-13;lapoxartf-14;lapoxartf-15;lapoxartf-16;lapoxartf-17;lapoxartf-18</common:synonyms>
+      <common:synonyms xml:lang="en">4,4'-methylenebis[n,n-bis(2,3-epoxypropyl)aniline];elm-434;epotohtoyh-404;lapoxartf-23;lapoxartf13-23;lapoxartf-13;lapoxartf-14;lapoxartf-15;lapoxartf-16;lapoxartf-17;lapoxartf-18</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

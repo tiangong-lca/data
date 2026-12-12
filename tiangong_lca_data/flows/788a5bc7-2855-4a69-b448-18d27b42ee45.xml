@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrogenated rosin</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;rosin,hydrogenated;hypalech</common:synonyms>
+      <common:synonyms xml:lang="en">rosin,hydrogenated;hypalech</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

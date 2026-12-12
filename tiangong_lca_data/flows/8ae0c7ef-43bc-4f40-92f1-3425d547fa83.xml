@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrocarbons, c5-rich</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;hydrocarbons,c5-rich;lowboilingpointnaphtha-unspecified;c5dienescrude;c5-nichtaromaten;c5-nonaromatics</common:synonyms>
+      <common:synonyms xml:lang="en">hydrocarbons,c5-rich;lowboilingpointnaphtha-unspecified;c5dienescrude;c5-nichtaromaten;c5-nonaromatics</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

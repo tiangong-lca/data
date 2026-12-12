@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">7,7,9,9,11,11,13,13,15,15-decamethyl-3,8,10,12,14-pentaoxa-7,9,11,13,15-pentasilanonadecan-1-yl 2-methylprop-2-enoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;kf-1622;kf-1631;x-22-1622</common:synonyms>
+      <common:synonyms xml:lang="en">kf-1622;kf-1631;x-22-1622</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

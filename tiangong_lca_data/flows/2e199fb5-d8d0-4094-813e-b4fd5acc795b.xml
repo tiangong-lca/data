@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-methyl-1h-imidazole</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1-methylimidazole;1-methyl-1h-imidazole;imidazole,1-methyl-(6ci,7ci,8ci);n-methylimidazole;n1-methylimidazole</common:synonyms>
+      <common:synonyms xml:lang="en">1-methylimidazole;1-methyl-1h-imidazole;imidazole,1-methyl-(6ci,7ci,8ci);n-methylimidazole;n1-methylimidazole</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

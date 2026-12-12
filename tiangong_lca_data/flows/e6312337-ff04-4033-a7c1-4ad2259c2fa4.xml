@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-methyl-4-(prop-1-en-2-yl)cyclohex-1-ene; 1-methyl-4-(propan-2-yl)cyclohexa-1,3-diene; 1-methyl-4-(propan-2-ylidene)cyclohex-1-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;depanoli</common:synonyms>
+      <common:synonyms xml:lang="en">depanoli</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

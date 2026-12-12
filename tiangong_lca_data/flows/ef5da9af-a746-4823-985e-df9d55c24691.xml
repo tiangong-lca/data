@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">(methylsulfanyl)ethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ethylmethylsulphide</common:synonyms>
+      <common:synonyms xml:lang="en">ethylmethylsulphide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

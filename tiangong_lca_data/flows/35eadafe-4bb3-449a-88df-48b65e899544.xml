@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of (1s,1'r)-[1-(3',3'-dimethyl-1'-cyclohexyl)ethoxycarbonyl]methyl propanoate, (1r,1'r)-[1-(3',3'-dimethyl-1'-cyclohexyl)ethoxycarbonyl]methyl propanoate and (1r*,2'r*)-(2,6,6-trimethyl-1-cycloheptyloxycarbonyl)methyl propanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;aceticacid,2-(1-oxopropoxy)-,1-(3,3-dimethylcyclohexyl)ethylester;romandolide</common:synonyms>
+      <common:synonyms xml:lang="en">aceticacid,2-(1-oxopropoxy)-,1-(3,3-dimethylcyclohexyl)ethylester;romandolide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

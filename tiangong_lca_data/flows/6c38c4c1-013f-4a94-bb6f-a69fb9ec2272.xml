@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2,4,4,6,6,8,8,10,10-decamethyl-1,3,5,7,9,2,4,6,8,10-pentoxapentasilecane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;decamethylcyclopentasiloxane;baysiloned5g;brbcm50;dowcorning(r)245fluid;exot216s;kf995;pentamered5;sb32;shtsf405;silbionepentamered5;sl25;t-216b;tsf405;xe14-b9042c</common:synonyms>
+      <common:synonyms xml:lang="en">decamethylcyclopentasiloxane;baysiloned5g;brbcm50;dowcorning(r)245fluid;exot216s;kf995;pentamered5;sb32;shtsf405;silbionepentamered5;sl25;t-216b;tsf405;xe14-b9042c</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

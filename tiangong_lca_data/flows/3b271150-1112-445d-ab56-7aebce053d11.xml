@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-anhydro-6-o-palmitoyl-d-glucitol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sorbitanpalmitate;span40</common:synonyms>
+      <common:synonyms xml:lang="en">sorbitanpalmitate;span40</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

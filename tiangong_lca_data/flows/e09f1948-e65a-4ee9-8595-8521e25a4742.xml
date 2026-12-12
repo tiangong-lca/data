@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cyclohexyl(phenyl)methanone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyclohexylphenylketone</common:synonyms>
+      <common:synonyms xml:lang="en">cyclohexylphenylketone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

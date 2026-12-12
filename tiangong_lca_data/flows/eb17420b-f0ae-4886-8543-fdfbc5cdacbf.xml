@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-amino-1,3-propanediol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-aminopropane-1,3-diol</common:synonyms>
+      <common:synonyms xml:lang="en">2-aminopropane-1,3-diol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

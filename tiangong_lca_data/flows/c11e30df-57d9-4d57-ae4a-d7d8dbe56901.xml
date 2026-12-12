@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">pyrrolidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;pyrrolidine</common:synonyms>
+      <common:synonyms xml:lang="en">pyrrolidine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tris[3-bromo-2,2-bis(bromomethyl)propyl] phosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fr-370;fr-372;reoflampb-370;rk-370</common:synonyms>
+      <common:synonyms xml:lang="en">fr-370;fr-372;reoflampb-370;rk-370</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

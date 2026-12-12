@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methoxymethyl triphenyl phosphonium chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(methoxymethyl)triphenylphosphoniumchloride;mmc</common:synonyms>
+      <common:synonyms xml:lang="en">(methoxymethyl)triphenylphosphoniumchloride;mmc</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

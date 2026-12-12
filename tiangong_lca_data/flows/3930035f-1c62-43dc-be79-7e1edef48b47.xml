@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetraethoxysilane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;ethylsilicate;tetraethylorthosilicate;tetraethylsilicate;dowcorning(r)z-6697silane;dynasylan(r)a;ethylsilicate28;jh-t28;silanilsi28;silbondpure;teos</common:synonyms>
+      <common:synonyms xml:lang="en">ethylsilicate;tetraethylorthosilicate;tetraethylsilicate;dowcorning(r)z-6697silane;dynasylan(r)a;ethylsilicate28;jh-t28;silanilsi28;silbondpure;teos</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

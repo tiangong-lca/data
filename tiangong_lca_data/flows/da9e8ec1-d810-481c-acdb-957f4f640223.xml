@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">naphtha (petroleum), light polymn.</baseName>
 </name>
-      <common:synonyms xml:lang="en">petroleum product;naphtha(petroleum),lightpolymn.othernamesnaphta,polymerization,light;naphtha,petroleum,lightpolymn.</common:synonyms>
+      <common:synonyms xml:lang="en">naphtha(petroleum),lightpolymn.othernamesnaphta,polymerization,light;naphtha,petroleum,lightpolymn.</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

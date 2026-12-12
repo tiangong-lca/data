@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hexadec-1-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hexadec-1-ene;linealene16;neodene16</common:synonyms>
+      <common:synonyms xml:lang="en">hexadec-1-ene;linealene16;neodene16</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

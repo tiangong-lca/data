@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">pyrimidine-2,4,6(1h,3h,5h)-trione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;barbituricacid;2,4,6(1h,3h,5h)-pyrimidinetrione(9ci);2,4,6-pyrimidinetriol;2,4,6-pyrimidinetrione;2,4,6-trihydroxypyrimidine;2,4,6-trioxohexahydropyrimidine;6-hydroxyuracil;barbituricacid(8ci);hydrouracil,6-hydroxy-(7ci);malonylurea;pyrimidinetrione;urea,n,n&amp;#039;-(1,3-dioxo-1,3-propanediyl)-</common:synonyms>
+      <common:synonyms xml:lang="en">barbituricacid;2,4,6(1h,3h,5h)-pyrimidinetrione(9ci);2,4,6-pyrimidinetriol;2,4,6-pyrimidinetrione;2,4,6-trihydroxypyrimidine;2,4,6-trioxohexahydropyrimidine;6-hydroxyuracil;barbituricacid(8ci);hydrouracil,6-hydroxy-(7ci);malonylurea;pyrimidinetrione;urea,n,n'-(1,3-dioxo-1,3-propanediyl)-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

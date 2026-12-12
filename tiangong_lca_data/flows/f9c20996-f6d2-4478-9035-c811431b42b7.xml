@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sucrose</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sucrose</common:synonyms>
+      <common:synonyms xml:lang="en">sucrose</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

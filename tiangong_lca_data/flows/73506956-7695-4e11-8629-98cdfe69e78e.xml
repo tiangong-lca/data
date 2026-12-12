@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">toluene, reaction product with nitrosulphuric acid (mixture of concentrated nitric acid and concentrated sulphuric acid)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

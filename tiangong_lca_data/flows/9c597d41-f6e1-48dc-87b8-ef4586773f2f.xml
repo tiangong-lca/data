@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-methylcycloprop-1-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyclopropene,1-methyl-othernames1-methylcyclopropene</common:synonyms>
+      <common:synonyms xml:lang="en">cyclopropene,1-methyl-othernames1-methylcyclopropene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

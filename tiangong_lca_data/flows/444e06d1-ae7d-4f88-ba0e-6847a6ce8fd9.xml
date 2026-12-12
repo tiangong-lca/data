@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,3-dihydroxypropyl 2-sulfanylacetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;mercaptoaceticacid,monoesterwithpropane-1,2,3-triol;glycerylthioglycolate70%(gmt70);glycerylthioglycolate75%(gmt75);glycerylthioglycolate75/81%(gmt75/81);glycerylthioglycolate80%(gmt80)</common:synonyms>
+      <common:synonyms xml:lang="en">mercaptoaceticacid,monoesterwithpropane-1,2,3-triol;glycerylthioglycolate70%(gmt70);glycerylthioglycolate75%(gmt75);glycerylthioglycolate75/81%(gmt75/81);glycerylthioglycolate80%(gmt80)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

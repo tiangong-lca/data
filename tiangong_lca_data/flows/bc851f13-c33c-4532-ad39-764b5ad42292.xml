@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">acetic acid; zirconium</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;zirconiumacetate;zirconiumdi(acetate)oxide;zircross139</common:synonyms>
+      <common:synonyms xml:lang="en">zirconiumacetate;zirconiumdi(acetate)oxide;zircross139</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

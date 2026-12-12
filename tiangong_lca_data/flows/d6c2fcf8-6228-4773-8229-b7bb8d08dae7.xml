@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-(2,5-dimethoxyphenyl)acetamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n-(2,5-dimethoxyphenyl)acetamide;1-acetylamino-2,5-dimethoxybenzene;1-acetylamino-2,5-dimethoxybenzol;2&amp;#039;,5&amp;#039;-dimethoxyacetanilide;2,5-dimethoxyacetanilide;2-acetamidohydoquinonedimethylether;2-acetamidohydroquinonedimethylether;2-acetylamino-1,4-dimethoxybenzene;2-acetylamino-1,4-dimethoxybenzol;acetanilide,2&amp;#039;,5&amp;#039;-dimethoxy-;acetanilide,2,5-dimethoxy;acetchinonbase</common:synonyms>
+      <common:synonyms xml:lang="en">n-(2,5-dimethoxyphenyl)acetamide;1-acetylamino-2,5-dimethoxybenzene;1-acetylamino-2,5-dimethoxybenzol;2',5'-dimethoxyacetanilide;2,5-dimethoxyacetanilide;2-acetamidohydoquinonedimethylether;2-acetamidohydroquinonedimethylether;2-acetylamino-1,4-dimethoxybenzene;2-acetylamino-1,4-dimethoxybenzol;acetanilide,2',5'-dimethoxy-;acetanilide,2,5-dimethoxy;acetchinonbase</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

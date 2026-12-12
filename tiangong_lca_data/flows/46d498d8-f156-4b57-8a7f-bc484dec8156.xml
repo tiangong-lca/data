@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,4-dichloro-2-(1,1,2,3,3,3-hexafluoropropoxy)-5-nitrobenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,5-dichlor-1-(1,1,2,3,3,3-hexafluorpropoxy)-4-nitrobenzol,dhnb;ca946;ca946a;cga230672</common:synonyms>
+      <common:synonyms xml:lang="en">2,5-dichlor-1-(1,1,2,3,3,3-hexafluorpropoxy)-4-nitrobenzol,dhnb;ca946;ca946a;cga230672</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">triethoxy[3-(oxiran-2-ylmethoxy)propyl]silane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;[3-(2,3-epoxypropoxy)propyl]triethoxysilane;dynasylan(r)glyeo</common:synonyms>
+      <common:synonyms xml:lang="en">[3-(2,3-epoxypropoxy)propyl]triethoxysilane;dynasylan(r)glyeo</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

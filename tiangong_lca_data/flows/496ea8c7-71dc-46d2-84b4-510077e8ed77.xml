@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ammonium carbamate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ammoniumcarbamate;ammoniumcarbamate(6ci,7ci);ammoniumaminoformiat;ammoniumcarbamat;ammoniumcarbaminat;carbamicacid,monoammoniumsalt;carbamicacid,monoammoniumsalt(8ci,9ci)</common:synonyms>
+      <common:synonyms xml:lang="en">ammoniumcarbamate;ammoniumcarbamate(6ci,7ci);ammoniumaminoformiat;ammoniumcarbamat;ammoniumcarbaminat;carbamicacid,monoammoniumsalt;carbamicacid,monoammoniumsalt(8ci,9ci)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

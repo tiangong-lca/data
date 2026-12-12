@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-methylformamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n-methylformamide;formamide,n-methyl-(8ci,9ci);methylformamide;monomethylformamid;monomethylformamide;n-methylformimidicacid;n-monomethylformamide;nsc3051</common:synonyms>
+      <common:synonyms xml:lang="en">n-methylformamide;formamide,n-methyl-(8ci,9ci);methylformamide;monomethylformamid;monomethylformamide;n-methylformimidicacid;n-monomethylformamide;nsc3051</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

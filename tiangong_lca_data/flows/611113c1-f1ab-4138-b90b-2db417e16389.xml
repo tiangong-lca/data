@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl cyanoacetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methylcyanoacetate;aceticacid,cyano-,methylester;cyanoaceticacid,methylester;mcya</common:synonyms>
+      <common:synonyms xml:lang="en">methylcyanoacetate;aceticacid,cyano-,methylester;cyanoaceticacid,methylester;mcya</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

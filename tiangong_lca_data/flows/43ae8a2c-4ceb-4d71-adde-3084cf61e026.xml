@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">{2-[(2,6-dichlorophenyl)amino]phenyl}acetic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;diclofenac</common:synonyms>
+      <common:synonyms xml:lang="en">diclofenac</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,1'-[propane-2,2-diylbis(4,1-phenyleneoxy)]dipropan-2-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1,1&amp;#039;-isopropylidenebis(p-phenyleneoxy)dipropan-2-ol;dianol;kh-52</common:synonyms>
+      <common:synonyms xml:lang="en">1,1'-isopropylidenebis(p-phenyleneoxy)dipropan-2-ol;dianol;kh-52</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

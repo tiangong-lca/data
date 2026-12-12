@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-({[3-(methylsulfanyl)phenyl]carbamoyl}oxy)ethyl prop-2-enoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,3-dichloro-2-(dichloromethyl)benzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;î±,î±,2,6-tetrachlorotoluene;2,6-dichlorbenzalchlorid;2,6-dichlorobenzalchloride</common:synonyms>
+      <common:synonyms xml:lang="en">î±,î±,2,6-tetrachlorotoluene;2,6-dichlorbenzalchlorid;2,6-dichlorobenzalchloride</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>d35cdb42-9387-4c5d-894c-5ff06779e325</common:UUID>
       <name>
-        <baseName xml:lang="en">9,10-dihydro-9-oxa-10-phospaphenanthrene-10-oxide(dopo) /n/n</baseName>
+        <baseName xml:lang="en">9,10-dihydro-9-oxa-10-phospaphenanthrene-10-oxide(dopo)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;6h-dibenz[c,e][1,2]oxaphosphorin6-oxide;dopo;hca</common:synonyms>
+      <common:synonyms xml:lang="en">6h-dibenz[c,e][1,2]oxaphosphorin6-oxide;dopo;hca</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

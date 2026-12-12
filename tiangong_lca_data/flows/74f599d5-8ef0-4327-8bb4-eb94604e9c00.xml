@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">malic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dl-malicacid;dlmalicacid;dlmalicacid-foodgrade;hydroxysuccinicacid;malicacid</common:synonyms>
+      <common:synonyms xml:lang="en">dl-malicacid;dlmalicacid;dlmalicacid-foodgrade;hydroxysuccinicacid;malicacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

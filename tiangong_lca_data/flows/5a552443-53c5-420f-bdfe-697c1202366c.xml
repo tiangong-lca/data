@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetradecan-1-ol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetradecanol;alfol1214;alkonat1214ch;alkonat1214cl;co-1214;ecorol14/98;ecorol14/99;ecorol24;ecorol24/55;ecorol26;ecorol28;kalcol;leunapol-fa14;mascol14/98,tetradecan-1-ol;mascol24;alkohols,c12-14(cas-no80206-82-2,einecs-no279-420-3);mascol26,alkohols,c12-16,(cas-no68855-56-1;einecs-no272-490-6);mascol28;alkoholsc12-16(cas-no67762-25-8,einecs-no267-006-5);nacol14;nafol1214;palmerolothernames1-tetradecanol</common:synonyms>
+      <common:synonyms xml:lang="en">tetradecanol;alfol1214;alkonat1214ch;alkonat1214cl;co-1214;ecorol14/98;ecorol14/99;ecorol24;ecorol24/55;ecorol26;ecorol28;kalcol;leunapol-fa14;mascol14/98,tetradecan-1-ol;mascol24;alkohols,c12-14(cas-no80206-82-2,einecs-no279-420-3);mascol26,alkohols,c12-16,(cas-no68855-56-1;einecs-no272-490-6);mascol28;alkoholsc12-16(cas-no67762-25-8,einecs-no267-006-5);nacol14;nafol1214;palmerolothernames1-tetradecanol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

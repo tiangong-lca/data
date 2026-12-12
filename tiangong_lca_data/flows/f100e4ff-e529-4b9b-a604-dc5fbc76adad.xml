@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n,n'-ethane-1,2-diylbis(n-acetylacetamide)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n,n&amp;#039;-ethylenebis[n-acetylacetamide];taed;tetraacetylethylenediamine</common:synonyms>
+      <common:synonyms xml:lang="en">n,n'-ethylenebis[n-acetylacetamide];taed;tetraacetylethylenediamine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

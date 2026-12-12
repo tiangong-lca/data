@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-bromo-1-(3-chloropyridin-2-yl)-1h-pyrazole-5-carboxylic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;dbc80</common:synonyms>
+      <common:synonyms xml:lang="en">dbc80</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

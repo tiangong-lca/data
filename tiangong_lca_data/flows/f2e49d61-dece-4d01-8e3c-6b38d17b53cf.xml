@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ascorbic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ascorbicacid</common:synonyms>
+      <common:synonyms xml:lang="en">ascorbicacid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

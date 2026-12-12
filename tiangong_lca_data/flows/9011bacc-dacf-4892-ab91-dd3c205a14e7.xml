@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-nitrosobis(2,2,2-trifluoroethyl) amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

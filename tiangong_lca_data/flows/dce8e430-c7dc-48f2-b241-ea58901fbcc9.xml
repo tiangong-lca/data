@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-phenylindolin-2-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phenyloxindole;notavailable</common:synonyms>
+      <common:synonyms xml:lang="en">phenyloxindole</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">6-methylheptyl sulfanylacetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isooctylmercaptoacetate;6-methylheptylsulfanylacetate;iotg;isooctylthioglycolate</common:synonyms>
+      <common:synonyms xml:lang="en">isooctylmercaptoacetate;6-methylheptylsulfanylacetate;iotg;isooctylthioglycolate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

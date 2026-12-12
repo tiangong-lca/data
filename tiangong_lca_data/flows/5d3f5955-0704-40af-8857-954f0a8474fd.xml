@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">lead dinitrate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;leaddinitrate;bleinitrat;leadnitrate;lead(ii)nitrate;nitratedeplomb;plumbousnitrate</common:synonyms>
+      <common:synonyms xml:lang="en">leaddinitrate;bleinitrat;leadnitrate;lead(ii)nitrate;nitratedeplomb;plumbousnitrate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

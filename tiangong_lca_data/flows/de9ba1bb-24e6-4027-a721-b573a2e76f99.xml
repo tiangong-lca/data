@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methyl-1-[4-(methylsulfanyl)phenyl]propan-1-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1-propanone,2-methyl-1-[4-(methylthio)phenyl]-</common:synonyms>
+      <common:synonyms xml:lang="en">1-propanone,2-methyl-1-[4-(methylthio)phenyl]-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>aade4181-3239-497b-8ae6-aa187bd0a33d</common:UUID>
       <name>
-        <baseName xml:lang="en">9-fluoro-11,17,21-trihydroxy-16-methylpregna-1,4-diene-3,20-dione/n9a-fluoro-11ß,17a,21-trihydroxy-16ß-methylpregna-1,4-diene-3,20-dione</baseName>
+        <baseName xml:lang="en">9-fluoro-11,17,21-trihydroxy-16-methylpregna-1,4-diene-3,20-dione; 9a-fluoro-11ß,17a,21-trihydroxy-16ß-methylpregna-1,4-diene-3,20-dione</baseName>
 </name>
-      <common:synonyms xml:lang="en">betamethasone;(1r,2s,10s,11s,13s,14r,15s,17s)-1-fluoro-14,17-dihydroxy-14-(2-hydroxyacetyl)-2,13,15-trimethyltetracyclo[8.7.0.0â²,â?·.0â¹â¹,â¹â?µ]heptadeca-3,6-dien-5-one;(8s,9r,10s,11s,13s,14s,16s,17r)-9-fluoro-11,17-dihydroxy-17-(2-hydroxyacetyl)-10,13,16-trimethyl-6,7,8,11,12,14,15,16-octahydrocyclopenta[a]phenanthren-3-one;9-fluoro-11,17,21-trihydroxy-16-methylpregna-1,4-diene-3,20-dione;9-fluoro-11,17,21-trihydroxy-16-methylpregna-1,4-diene-3,20-dione9î±-fluoro-11î²,17î±,21-trihydroxy-16î²-methylpregna-1,4-diene-3,20-dione;betalcohol;pregna-1,4-diene-3,20-dione,9-fluoro-11,17,21-trihydroxy-16-methyl-,(11beta,16beta)-;9-fluoro-11,17,21-trihydroxy-16-methylpregna-1,4-diene-3,20-dione/n9a-fluoro-11ß,17a,21-trihydroxy-16ß-methylpregna-1,4-diene-3,20-dione</common:synonyms>
+      <common:synonyms xml:lang="en">betamethasone;(1r,2s,10s,11s,13s,14r,15s,17s)-1-fluoro-14,17-dihydroxy-14-(2-hydroxyacetyl)-2,13,15-trimethyltetracyclo[8.7.0.0â²,â?·.0â¹â¹,â¹â?µ]heptadeca-3,6-dien-5-one;(8s,9r,10s,11s,13s,14s,16s,17r)-9-fluoro-11,17-dihydroxy-17-(2-hydroxyacetyl)-10,13,16-trimethyl-6,7,8,11,12,14,15,16-octahydrocyclopenta[a]phenanthren-3-one;9-fluoro-11,17,21-trihydroxy-16-methylpregna-1,4-diene-3,20-dione;9-fluoro-11,17,21-trihydroxy-16-methylpregna-1,4-diene-3,20-dione9î±-fluoro-11î²,17î±,21-trihydroxy-16î²-methylpregna-1,4-diene-3,20-dione;betalcohol;pregna-1,4-diene-3,20-dione,9-fluoro-11,17,21-trihydroxy-16-methyl-,(11beta,16beta)-;9a-fluoro-11ß,17a,21-trihydroxy-16ß-methylpregna-1,4-diene-3,20-dione</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

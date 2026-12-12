@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-[(2,5-dichlorophenyl)diazenyl]-3-hydroxy-n-(2-oxo-2,3-dihydro-1h-benzimidazol-5-yl)-2-naphthamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

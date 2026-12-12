@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cobalt(2+) sulfate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;cobaltsulfate;cobaltsulphate;cobalt(ii)sulphate;cobalthydroxideintermediateproduct;cobaltsulphateheptahydrate;cobaltsulphatesolution;cobalt(2+)sulfate;cobalt(ii)sulfate;shepcosulphatectg;shepcosulphatefg;shepcosulphatefg1;shepcosulphatemono;shepcosulphatemono1;shepcosulphaterg;shepcosulphaterg1;shepcosulphatesolutiontg;shepcosulphatesolutiontg1;shepcosulphatetg;shepcosulphatetg1;shepcosulphatetg2;shepcosulphatetg3;shepcosulphatetg4</common:synonyms>
+      <common:synonyms xml:lang="en">cobaltsulfate;cobaltsulphate;cobalt(ii)sulphate;cobalthydroxideintermediateproduct;cobaltsulphateheptahydrate;cobaltsulphatesolution;cobalt(2+)sulfate;cobalt(ii)sulfate;shepcosulphatectg;shepcosulphatefg;shepcosulphatefg1;shepcosulphatemono;shepcosulphatemono1;shepcosulphaterg;shepcosulphaterg1;shepcosulphatesolutiontg;shepcosulphatesolutiontg1;shepcosulphatetg;shepcosulphatetg1;shepcosulphatetg2;shepcosulphatetg3;shepcosulphatetg4</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

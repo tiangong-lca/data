@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2-bis[(nonanoyloxy)methyl]butyl nonanoate (non-preferred name)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-ethyl-2-[[(1-oxononyl)oxy]methyl]propane-1,3-diyldinonan-1-oate;hatcol2939;oxlubel9-tmp</common:synonyms>
+      <common:synonyms xml:lang="en">2-ethyl-2-[[(1-oxononyl)oxy]methyl]propane-1,3-diyldinonan-1-oate;hatcol2939;oxlubel9-tmp</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

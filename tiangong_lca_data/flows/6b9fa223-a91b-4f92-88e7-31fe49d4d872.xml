@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">aminophenazone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;aminophenazone</common:synonyms>
+      <common:synonyms xml:lang="en">aminophenazone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

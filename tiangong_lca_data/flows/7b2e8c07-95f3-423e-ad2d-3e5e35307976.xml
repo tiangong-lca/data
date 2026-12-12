@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction product of 2,4-di (tert-butyl)phenol, phosphorous trichloride and biphenyl</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sandostabp-epq;alkanoxp-epq</common:synonyms>
+      <common:synonyms xml:lang="en">sandostabp-epq;alkanoxp-epq</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

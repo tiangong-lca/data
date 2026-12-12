@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,7,7-trimethylbicyclo[2.2.1]hept-2-yl acetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;l-born-2-ylacetate</common:synonyms>
+      <common:synonyms xml:lang="en">l-born-2-ylacetate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">aluminum trichloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;aluminiumchloride;aluminiumchloride,anhydrous;aluminiumtrichloride;aluminiumtrichloridehydrated;aluminiumchlorid;aluminumchloride(8ci);aluminumchloride(alcl3)(9ci);aluminumtrichloride;aluminumtrichloride(alcl3);aluminum(iii)chloride;anhydrousaluminiumchloride;tkflock;trichloroaluminum</common:synonyms>
+      <common:synonyms xml:lang="en">aluminiumchloride;aluminiumchloride,anhydrous;aluminiumtrichloride;aluminiumtrichloridehydrated;aluminiumchlorid;aluminumchloride(8ci);aluminumchloride(alcl3)(9ci);aluminumtrichloride;aluminumtrichloride(alcl3);aluminum(iii)chloride;anhydrousaluminiumchloride;tkflock;trichloroaluminum</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">potassium hydrogen {[bis(phosphonomethyl)amino]methyl}phosphonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;[nitrilotris(methylene)]trisphosphonicacid,potassiumsalt;cublena4624</common:synonyms>
+      <common:synonyms xml:lang="en">[nitrilotris(methylene)]trisphosphonicacid,potassiumsalt;cublena4624</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

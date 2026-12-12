@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">thiamphenicol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;thiamphenicol</common:synonyms>
+      <common:synonyms xml:lang="en">thiamphenicol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

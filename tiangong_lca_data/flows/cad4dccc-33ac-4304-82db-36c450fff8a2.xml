@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">proquazone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;proquazone</common:synonyms>
+      <common:synonyms xml:lang="en">proquazone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

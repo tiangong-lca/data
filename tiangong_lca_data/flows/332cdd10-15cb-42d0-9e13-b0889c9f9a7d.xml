@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl 5-amino-4-cyano-3-methylthiophene-2-carboxylate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

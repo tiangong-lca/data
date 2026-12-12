@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>247ad684-907b-4ba6-b873-074f122f4a49</common:UUID>
       <name>
-        <baseName xml:lang="en">sodium 3-[2-(1,5-dioxonaphthalen-2-yl)hydrazinyl]-4-hydroxybenzenesulfonate/n</baseName>
+        <baseName xml:lang="en">sodium 3-[2-(1,5-dioxonaphthalen-2-yl)hydrazinyl]-4-hydroxybenzenesulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;sodium3-[(1,5-dihydroxy-2-naphthyl)azo]-4-hydroxybenzenesulphonate;sodium3-[(1,5-dihydroxy-2-naphthyl)azo]-4-hydroxybenzenesulphonateothernamesmordantblack9</common:synonyms>
+      <common:synonyms xml:lang="en">sodium3-[(1,5-dihydroxy-2-naphthyl)azo]-4-hydroxybenzenesulphonate;sodium3-[(1,5-dihydroxy-2-naphthyl)azo]-4-hydroxybenzenesulphonateothernamesmordantblack9</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

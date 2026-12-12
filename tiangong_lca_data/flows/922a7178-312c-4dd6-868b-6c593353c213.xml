@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-phenoxyethyl 2-methylpropanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-phenoxyethylisobutyrate;phenox</common:synonyms>
+      <common:synonyms xml:lang="en">2-phenoxyethylisobutyrate;phenox</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

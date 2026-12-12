@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ipconazole (iso); (1rs,2sr,5rs;1rs,2sr,5sr)-2-(4-chlorobenzyl)-5-isopropyl-1-(1h-1,2,4-triazol-1-ylmethyl)cyclopentanol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;cyclopentanol,2-[(4-chlorophenyl)methyl]-5-(1-methylethyl)-1-(1h-1,2,4-triazol-1-ylmethyl)-othernamesipconazole</common:synonyms>
+      <common:synonyms xml:lang="en">cyclopentanol,2-[(4-chlorophenyl)methyl]-5-(1-methylethyl)-1-(1h-1,2,4-triazol-1-ylmethyl)-othernamesipconazole</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

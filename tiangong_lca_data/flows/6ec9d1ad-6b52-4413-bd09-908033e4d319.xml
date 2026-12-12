@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl-3-(4-chlorophenyl)-3-((n-(isopropylcarbonyl)-l-valyl)amino)propanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

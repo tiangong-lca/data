@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2,4-trimethylpentane-1,3-diyl bis(2-methylpropanoate)</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1-isopropyl-2,2-dimethyltrimethylenediisobutyrate;eastmantxibtm</common:synonyms>
+      <common:synonyms xml:lang="en">1-isopropyl-2,2-dimethyltrimethylenediisobutyrate;eastmantxibtm</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">6-acetyl-1,1,2,4,4,7-hexamethyltetraline</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;1-(5,6,7,8-tetrahydro-3,5,5,6,8,8-hexamethyl-2-naphthyl)ethan-1-one;fixolid;ganolid;kevolide;tentarome;tetralide;tonalid</common:synonyms>
+      <common:synonyms xml:lang="en">1-(5,6,7,8-tetrahydro-3,5,5,6,8,8-hexamethyl-2-naphthyl)ethan-1-one;fixolid;ganolid;kevolide;tentarome;tetralide;tonalid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

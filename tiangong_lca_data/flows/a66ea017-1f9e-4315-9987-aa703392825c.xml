@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">tetrasodium-1,2-bis(4-fluoro-6-[5-(1-amino-2-sulfonatoanthrachinon-4-ylamino)-2,4,6-trimethyl-3-sulfonatophenylamino]-1,3,5-triazin-2-ylamino)ethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;tetrasodium1,2-bis(4-fluoro-6-[5-(1-amino-2-sulfonatoanthrachinon-4-ylamino)-2,4,6-trimethyl-3-sulfonatophenylamino]-1,3,5-triazin-2-ylamino)ethane;tetrasodium-1,2-bis(4-fluoro-6-[5-(1-amino-2-sulfonatoanthrachinon-4-ylamino)-2,4,6-trimethyl-3-sulfonatophenylamino]-1,3,5-triazin-2-ylamino)ethane</common:synonyms>
+      <common:synonyms xml:lang="en">tetrasodium1,2-bis(4-fluoro-6-[5-(1-amino-2-sulfonatoanthrachinon-4-ylamino)-2,4,6-trimethyl-3-sulfonatophenylamino]-1,3,5-triazin-2-ylamino)ethane;tetrasodium-1,2-bis(4-fluoro-6-[5-(1-amino-2-sulfonatoanthrachinon-4-ylamino)-2,4,6-trimethyl-3-sulfonatophenylamino]-1,3,5-triazin-2-ylamino)ethane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

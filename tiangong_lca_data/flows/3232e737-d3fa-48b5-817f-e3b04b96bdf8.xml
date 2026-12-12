@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3,7-dihydroxy-12-oxocholan-24-oic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

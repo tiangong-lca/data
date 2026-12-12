@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hfc-4310mee</baseName>
 </name>
-      <common:synonyms xml:lang="en">(s,s)-1,1,1,2,2,3,4,5,5,5-decafluoropentane;reactionmassof:(r,r)-1,1,1,2,2,3,4,5,5,5-decafluoropentane;vertrel(r)xf;0.0;hfc-43-10mee;(3r,4r)-1,1,1,2,2,3,4,5,5,5-decafluoropentane;(3s,4s)-1,1,1,2,2,3,4,5,5,5-decafluoropentane;1,1,1,2,2,3,4,5,5,5-decafluoropentane;420-640-8;decafluopentane;reactionmassof(3r,4r)-1,1,1,2,2,3,4,5,5,5-decafluoropentaneand(3s,4s)-1,1,1,2,2,3,4,5,5,5-decafluoropentane;1,1,1,2,2,3,4,5,5,5-Decafluoropentane;1,1,1,2,3,4,4,5,5,5-Decafluoropentane;2,3-Dihydroperfluoropentane;2H,3H-Decafluoropentane;2H,3H-Perfluoropentane;43-10mee;AC1L3B5T;AC1Q4HN6;KST-1B0407;PC0375;Pentane, 1,1,1,2,2,3,4,5,5,5-decafluoro-;R 4310;Vertrel XF;pentane, 2,3-dihydroperfluoro-</common:synonyms>
+      <common:synonyms xml:lang="en">(s,s)-1,1,1,2,2,3,4,5,5,5-decafluoropentane;reactionmassof:(r,r)-1,1,1,2,2,3,4,5,5,5-decafluoropentane;vertrel(r)xf;hfc-43-10mee;(3r,4r)-1,1,1,2,2,3,4,5,5,5-decafluoropentane;(3s,4s)-1,1,1,2,2,3,4,5,5,5-decafluoropentane;1,1,1,2,2,3,4,5,5,5-decafluoropentane;420-640-8;decafluopentane;reactionmassof(3r,4r)-1,1,1,2,2,3,4,5,5,5-decafluoropentaneand(3s,4s)-1,1,1,2,2,3,4,5,5,5-decafluoropentane;1,1,1,2,2,3,4,5,5,5-Decafluoropentane;1,1,1,2,3,4,4,5,5,5-Decafluoropentane;2,3-Dihydroperfluoropentane;2H,3H-Decafluoropentane;2H,3H-Perfluoropentane;43-10mee;AC1L3B5T;AC1Q4HN6;KST-1B0407;PC0375;Pentane, 1,1,1,2,2,3,4,5,5,5-decafluoro-;R 4310;Vertrel XF;pentane, 2,3-dihydroperfluoro-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

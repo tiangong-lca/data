@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>2b445ced-58a0-4f6c-b8c2-3ca55d65996d</common:UUID>
       <name>
-        <baseName xml:lang="en">(3r)- 3,7-dimethyloct-6-enal</baseName>
+        <baseName xml:lang="en">(3r)-3,7-dimethyloct-6-enal</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(r)-3,7-dimethyloct-6-enal;d-citronellal</common:synonyms>
+      <common:synonyms xml:lang="en">(r)-3,7-dimethyloct-6-enal;d-citronellal</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

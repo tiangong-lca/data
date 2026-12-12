@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">isooctadecanoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isooctadecanoicacid;prisorine3502;prisorine3503;prisorine3505;prisorine3508;radiacid0905;radiacid0907;radiacid0908;radiacid0909;radiacid0917</common:synonyms>
+      <common:synonyms xml:lang="en">isooctadecanoicacid;prisorine3502;prisorine3503;prisorine3505;prisorine3508;radiacid0905;radiacid0907;radiacid0908;radiacid0909;radiacid0917</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>644b6e62-5b2f-40eb-a15e-7c947a68e911</common:UUID>
       <name>
-        <baseName xml:lang="en">4,4'-({5-[3-tert-butyl-5-(2-hydroxypropan-2-yl)-4-methylbenzyl]-2,4,6-trimethylbenzene-1,3-diyl}dimethanediyl)bis(2,6-di-tert-butylphenol)/n</baseName>
+        <baseName xml:lang="en">4,4'-({5-[3-tert-butyl-5-(2-hydroxypropan-2-yl)-4-methylbenzyl]-2,4,6-trimethylbenzene-1,3-diyl}dimethanediyl)bis(2,6-di-tert-butylphenol)</baseName>
 </name>
-      <common:synonyms xml:lang="en">3,3&amp;#039;,3&amp;#039;&amp;#039;,5,5&amp;#039;,5&amp;#039;&amp;#039;-hexa-tert-butyl-î±,î±&amp;#039;,î±&amp;#039;&amp;#039;-(mesitylene-2,4,6-triyl)tri-p-cresol;ethanox(r)330;evernox1330;kinox30;songnox1330;thanox330;1,3,5-trimethyl-2,4,6-tris(3,5-di-tert-butyl-4-hydroxybenzyl)benzene;2,4,6-tris(3&amp;#039;,5&amp;#039;-di-tert-butyl-4&amp;#039;-hydroxybenzyl)mesitylene;3,3&amp;#039;,3&amp;#039;&amp;#039;,5,5&amp;#039;,5&amp;#039;&amp;#039;-hexa-tert-butyl-a,a&amp;#039;,a&amp;#039;&amp;#039;-(mesitylene-2,4,;4,4'-({5-[3-tert-butyl-5-(2-hydroxypropan-2-yl)-4-methylbenzyl]-2,4,6-trimethylbenzene-1,3-diyl}dimethanediyl)bis(2,6-di-tert-butylphenol)/n</common:synonyms>
+      <common:synonyms xml:lang="en">3,3',3'',5,5',5''-hexa-tert-butyl-î±,î±',î±''-(mesitylene-2,4,6-triyl)tri-p-cresol;ethanox(r)330;evernox1330;kinox30;songnox1330;thanox330;1,3,5-trimethyl-2,4,6-tris(3,5-di-tert-butyl-4-hydroxybenzyl)benzene;2,4,6-tris(3',5'-di-tert-butyl-4'-hydroxybenzyl)mesitylene;3,3',3'',5,5',5''-hexa-tert-butyl-a,a',a''-(mesitylene-2,4,;4,4'-({5-[3-tert-butyl-5-(2-hydroxypropan-2-yl)-4-methylbenzyl]-2,4,6-trimethylbenzene-1,3-diyl}dimethanediyl)bis(2,6-di-tert-butylphenol)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

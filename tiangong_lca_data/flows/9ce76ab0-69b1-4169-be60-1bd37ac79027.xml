@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">quaternary ammonium compounds, tri-c8-10-alkylmethyl, chlorides</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;quaternaryammoniumcompounds,tri-c8-10-alkylmethyl,chlorides</common:synonyms>
+      <common:synonyms xml:lang="en">quaternaryammoniumcompounds,tri-c8-10-alkylmethyl,chlorides</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

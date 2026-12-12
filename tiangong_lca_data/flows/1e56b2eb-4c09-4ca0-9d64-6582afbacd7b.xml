@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">p-(2-methoxyethyl)phenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

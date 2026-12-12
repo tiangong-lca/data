@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">pcb-18</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,4-dichloro-2-(2-chlorophenyl)benzene;2,2&amp;#039;,5-trichlorobiphenyl;1,1'-Biphenyl, 2,2',5-trichloro-;2,2',5-TRICHLOROBIPHENYL;2,5,2'-Trichlorobiphenyl;AC1L1YGN;DCMURXAZTZQAFB-UHFFFAOYSA-;PCB 18;PCB No 18</common:synonyms>
+      <common:synonyms xml:lang="en">1,4-dichloro-2-(2-chlorophenyl)benzene;2,2',5-trichlorobiphenyl;1,1'-Biphenyl, 2,2',5-trichloro-;2,2',5-TRICHLOROBIPHENYL;2,5,2'-Trichlorobiphenyl;AC1L1YGN;DCMURXAZTZQAFB-UHFFFAOYSA-;PCB 18;PCB No 18</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trisodium phosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;trisodiumorthophosphate;agentt148;fosforansodu;phospril;prayphostsp12tg;prayphostsp6tg;prayphostsptg;trisodiumphosphate;trisodiumphosphatecrystalline;tsp</common:synonyms>
+      <common:synonyms xml:lang="en">trisodiumorthophosphate;agentt148;fosforansodu;phospril;prayphostsp12tg;prayphostsp6tg;prayphostsptg;trisodiumphosphate;trisodiumphosphatecrystalline;tsp</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

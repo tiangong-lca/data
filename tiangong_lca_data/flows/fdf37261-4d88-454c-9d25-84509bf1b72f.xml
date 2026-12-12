@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-nitro-n-(3-methyl-3,6-dihydro-2h-1,3,5-oxadiazin-4-yl)amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;n-nitro-5-methyl-tetrahydro-4h-1,3,5-oxodiazin-4-imin;n-nitro-n-(3-methyl-3,6-dihydro-2h-1,3,5-oxadiazin-4-yl)amine;n-nitro-5-methyl-tetrahydro-4h-1,3,5-oxodiazin-4-imine;oxa;oxadiazinamin</common:synonyms>
+      <common:synonyms xml:lang="en">n-nitro-5-methyl-tetrahydro-4h-1,3,5-oxodiazin-4-imin;n-nitro-n-(3-methyl-3,6-dihydro-2h-1,3,5-oxadiazin-4-yl)amine;n-nitro-5-methyl-tetrahydro-4h-1,3,5-oxodiazin-4-imine;oxa;oxadiazinamin</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

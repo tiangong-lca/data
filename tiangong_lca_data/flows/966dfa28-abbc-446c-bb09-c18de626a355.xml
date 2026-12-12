@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">benzenesulfonic acid, propenated, calcium salt, overbased</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;benzenesulfonicacid,propenated,calciumsalt,overbased</common:synonyms>
+      <common:synonyms xml:lang="en">benzenesulfonicacid,propenated,calciumsalt,overbased</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

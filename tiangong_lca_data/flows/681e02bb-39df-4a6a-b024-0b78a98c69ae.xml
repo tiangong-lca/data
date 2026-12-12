@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hydrochlorothiazide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;hydrochlorothiazide</common:synonyms>
+      <common:synonyms xml:lang="en">hydrochlorothiazide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,4,6-tris(allyloxy)-1,3,5-triazine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,4,6-triallyloxy-1,3,5-triazine;tac</common:synonyms>
+      <common:synonyms xml:lang="en">2,4,6-triallyloxy-1,3,5-triazine;tac</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

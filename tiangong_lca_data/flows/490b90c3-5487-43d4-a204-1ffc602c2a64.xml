@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">5-(trifluoromethyl)-1h-pyrazole-3-carboxylic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

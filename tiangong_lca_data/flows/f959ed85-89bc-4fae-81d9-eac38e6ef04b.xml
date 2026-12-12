@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1,2-dimethoxybenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;veratrole;2-dimethoxyanisole;2-dimethoxybenzol;o,o-dimethylcatechol;o-dimethoxybenzene</common:synonyms>
+      <common:synonyms xml:lang="en">veratrole;2-dimethoxyanisole;2-dimethoxybenzol;o,o-dimethylcatechol;o-dimethoxybenzene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">acetamiprid (iso); (1e)-n-[(6-chloropyridin-3-yl)methyl]-n'-cyano-n-methylethanimidamide; (e)-n1-[(6-chloro-3-pyridyl)methyl]-n2-cyano-n1-methylacetamidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

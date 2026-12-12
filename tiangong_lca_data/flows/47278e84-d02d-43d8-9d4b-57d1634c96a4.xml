@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trisodium 2-{[4-({4-[(4-amino-6-chloro-1,3,5-triazin-2-yl)amino]-5-sulfonato-1-naphthyl}diazenyl)-2,5-dimethylphenyl]diazenyl}benzene-1,4-disulfonate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;trisodium2-[[4-[[4-[(4-amino-6-chloro-1,3,5-triazin-2-yl)amino]-5-sulphonatonaphthyl]azo]-2,5-dimethylphenyl]azo]benzene-1,4-disulphonate</common:synonyms>
+      <common:synonyms xml:lang="en">trisodium2-[[4-[[4-[(4-amino-6-chloro-1,3,5-triazin-2-yl)amino]-5-sulphonatonaphthyl]azo]-2,5-dimethylphenyl]azo]benzene-1,4-disulphonate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

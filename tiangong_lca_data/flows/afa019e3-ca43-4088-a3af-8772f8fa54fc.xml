@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">natamycin</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;natamycin</common:synonyms>
+      <common:synonyms xml:lang="en">natamycin</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">methyl octanoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methyloctanoate;ce-895</common:synonyms>
+      <common:synonyms xml:lang="en">methyloctanoate;ce-895</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

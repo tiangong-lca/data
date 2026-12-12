@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-cyano-3,5,5-trimethylcyclohexanone</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;3-cyano-3,5,5-trimethylcyclohexanone;isophoronenitrile</common:synonyms>
+      <common:synonyms xml:lang="en">3-cyano-3,5,5-trimethylcyclohexanone;isophoronenitrile</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

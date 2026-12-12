@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-isopropylidene-1-methylcyclohexene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;p-mentha-1,4(8)-diene;p-mentha-1,4(8)-dieneothernamescyclohexene,1-methyl-4-(1-methylethylidene)-</common:synonyms>
+      <common:synonyms xml:lang="en">p-mentha-1,4(8)-diene;p-mentha-1,4(8)-dieneothernamescyclohexene,1-methyl-4-(1-methylethylidene)-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

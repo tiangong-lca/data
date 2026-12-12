@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">propylidynetrimethanol, ethoxylated, esters with acrylic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;propylidynetrimethanol,ethoxylated,esterswithacrylicacid;propylidynetrimethanol,ethoxylated,esterswithacrylicacid1-6.5molesethoxylated;agisyn2836;chemspec:3-eo;chint:acrylic(tmp+3eo)trie;desmoluxlpmxj6958;etermer2380;etermer2380tf;laromerlr8863;phaseiireachkandidat;photomer4149f</common:synonyms>
+      <common:synonyms xml:lang="en">propylidynetrimethanol,ethoxylated,esterswithacrylicacid;propylidynetrimethanol,ethoxylated,esterswithacrylicacid1-6.5molesethoxylated;agisyn2836;chemspec:3-eo;chint:acrylic(tmp+3eo)trie;desmoluxlpmxj6958;etermer2380;etermer2380tf;laromerlr8863;photomer4149f</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

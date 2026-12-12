@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">iodinated glycerol</baseName>
 </name>
-      <common:synonyms xml:lang="en">-;1,3-Dioxolane-4-methanol, 2-(1-iodoethyl)-;1,3-Dioxolane-4-methanol, 2-(iodoethyl)-;1,3-Dioxolene-4-methanol, 2-1-iodoethyl;2-(1-IODOETHYL)-1,3-DIOXOLANE-4-METHANOL;2-(1-Iodoethyl)-1,3-dioxolan-4-ylmethanol;AC1L2J84;Glycerol, Iodinated;Glycerol, Iondinated;Glycerol, iodinated [USAN:BAN];I in postition 1 on ethyl moiety;Iodinated Glycerol B;Iodopropylidene glycerol;NCI-C55469;[2-(1-iodoethyl)-1,3-dioxolan-4-yl]methanol;iodoglycerin</common:synonyms>
+      <common:synonyms xml:lang="en">1,3-Dioxolane-4-methanol, 2-(1-iodoethyl)-;1,3-Dioxolane-4-methanol, 2-(iodoethyl)-;1,3-Dioxolene-4-methanol, 2-1-iodoethyl;2-(1-IODOETHYL)-1,3-DIOXOLANE-4-METHANOL;2-(1-Iodoethyl)-1,3-dioxolan-4-ylmethanol;AC1L2J84;Glycerol, Iodinated;Glycerol, Iondinated;Glycerol, iodinated [USAN:BAN];I in postition 1 on ethyl moiety;Iodinated Glycerol B;Iodopropylidene glycerol;NCI-C55469;[2-(1-iodoethyl)-1,3-dioxolan-4-yl]methanol;iodoglycerin</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

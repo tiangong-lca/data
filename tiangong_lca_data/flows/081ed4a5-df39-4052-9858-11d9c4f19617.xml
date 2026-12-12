@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fatty acids, c18-unsatd., dimers, reaction products with polyethylenepolyamines</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fattyacids,c18-unsatd.,dimers,reactionproductswithpolyethylenepolyaminesothernamesfattyacids,c18-unsaturated,dimers,reactionproductswithpolyethylenepolyamines;polyamideresin;polyaminoamide</common:synonyms>
+      <common:synonyms xml:lang="en">fattyacids,c18-unsatd.,dimers,reactionproductswithpolyethylenepolyaminesothernamesfattyacids,c18-unsaturated,dimers,reactionproductswithpolyethylenepolyamines;polyamideresin;polyaminoamide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

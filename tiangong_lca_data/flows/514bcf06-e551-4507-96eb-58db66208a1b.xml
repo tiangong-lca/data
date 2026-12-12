@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-ethyl-n,n-bis(2-ethylhexyl)hexan-1-amine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2-ethyl-n,n-bis(2-ethylhexyl)hexylamine;1-hexanamine,2-ethyl-n,n-bis(2-ethylhexyl)-(9ci);trihexylamine,2,2&amp;#039;,2&amp;#039;&amp;#039;-triethyl-(6ci,7ci,8ci);tris(2-ethylhexyl)amine</common:synonyms>
+      <common:synonyms xml:lang="en">2-ethyl-n,n-bis(2-ethylhexyl)hexylamine;1-hexanamine,2-ethyl-n,n-bis(2-ethylhexyl)-(9ci);trihexylamine,2,2',2''-triethyl-(6ci,7ci,8ci);tris(2-ethylhexyl)amine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

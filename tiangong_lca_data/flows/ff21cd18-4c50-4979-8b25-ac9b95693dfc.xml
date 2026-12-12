@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">7-oxabicyclo[4.1.0]hept-3-ylmethyl 2-methylprop-2-enoate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

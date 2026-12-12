@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">trichloroacetyl chloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;trichloroacetylchloride;ctca</common:synonyms>
+      <common:synonyms xml:lang="en">trichloroacetylchloride;ctca</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">sodium 1-oxidopyridine-2-thione</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;pyridine-2-thiol1-oxide,sodiumsalt;pyridine-2-thiol1-oxide,sodiumsalt(sodiumpyrithione)</common:synonyms>
+      <common:synonyms xml:lang="en">pyridine-2-thiol1-oxide,sodiumsalt;pyridine-2-thiol1-oxide,sodiumsalt(sodiumpyrithione)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

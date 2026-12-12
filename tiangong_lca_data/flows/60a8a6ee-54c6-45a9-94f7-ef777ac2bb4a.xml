@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-[(4r)-4-(propan-2-yl)cyclohex-1-en-1-yl]propanal</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

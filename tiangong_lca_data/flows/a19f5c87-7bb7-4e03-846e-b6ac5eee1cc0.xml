@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">o-xylene</baseName>
 </name>
-      <common:synonyms xml:lang="en">o-xylene;xylene, 2-;benzene, 1,2-dimethyl;benzene, 1,2-dimethyl-;1,2-dimethylbenzene;2-xylene;ortho-xylene;1,2-xylene;2-methyltoluene;benzene,1,2-dimethyl-(9ci);notapplicable;o-dimethylbenzene;o-methyltoluene;o-xylene(8ci);o-xylol;orthoxylene;1,4-dimethylbenzene;benzene,1,2-dimethyl-;o-xylene,orthoxylene,o-xylol;ortho-xylene-kemiplas,slovenia;ortoxilene;xylene,o-;1,2-Dimethylbenzene;1,2-Dimethylbenzol;1,2-Xylene;2-Xylene;3,4-Xylene;AB1002555;AC1L1OBD;AKOS000269058;BENZENE,1,2-DIMETHYL;Benzene, 1,2-dimethyl-;Benzene, dimethyl-, chloromethylated;Benzene, o-dimethyl-;CPD-1421;OXE;Ortho-Xylene;S0650;SBB040816;X0012;Xylene, o-;Xylene, o-isomer;o-Dimethylbenzene;o-Methyltoluene;o-XYLENE- D10;o-Xylenes;o-Xylol</common:synonyms>
+      <common:synonyms xml:lang="en">o-xylene;xylene, 2-;benzene, 1,2-dimethyl;benzene, 1,2-dimethyl-;1,2-dimethylbenzene;2-xylene;ortho-xylene;1,2-xylene;2-methyltoluene;benzene,1,2-dimethyl-(9ci);o-dimethylbenzene;o-methyltoluene;o-xylene(8ci);o-xylol;orthoxylene;1,4-dimethylbenzene;benzene,1,2-dimethyl-;o-xylene,orthoxylene,o-xylol;ortho-xylene-kemiplas,slovenia;ortoxilene;xylene,o-;1,2-Dimethylbenzene;1,2-Dimethylbenzol;1,2-Xylene;2-Xylene;3,4-Xylene;AB1002555;AC1L1OBD;AKOS000269058;BENZENE,1,2-DIMETHYL;Benzene, 1,2-dimethyl-;Benzene, dimethyl-, chloromethylated;Benzene, o-dimethyl-;CPD-1421;OXE;Ortho-Xylene;S0650;SBB040816;X0012;Xylene, o-;Xylene, o-isomer;o-Dimethylbenzene;o-Methyltoluene;o-XYLENE- D10;o-Xylenes;o-Xylol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

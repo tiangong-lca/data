@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,5-dichloro-4-(1,1,2,3,3,3-hexafluoropropoxy)phenylamine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;ca944a;2,5-dichlor-4-(1,1,2,3,3,3-hexafluorpropoxy)phenylamin,dha</common:synonyms>
+      <common:synonyms xml:lang="en">ca944a;2,5-dichlor-4-(1,1,2,3,3,3-hexafluorpropoxy)phenylamin,dha</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

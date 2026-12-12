@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-bromo-3,3,3-trifluoroprop-1-ene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;halotronbrx</common:synonyms>
+      <common:synonyms xml:lang="en">halotronbrx</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,3-dihydro-2,2-dimethyl-1h-perimidine</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,3-dihydro-2,2-dimethyl-1h-perimidine;c-23</common:synonyms>
+      <common:synonyms xml:lang="en">2,3-dihydro-2,2-dimethyl-1h-perimidine;c-23</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

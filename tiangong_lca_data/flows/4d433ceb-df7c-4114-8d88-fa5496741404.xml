@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">isooctyldinitrophenol</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;isooctyldinitrophenol;dncp</common:synonyms>
+      <common:synonyms xml:lang="en">isooctyldinitrophenol;dncp</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

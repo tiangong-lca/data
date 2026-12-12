@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butyl phosphate</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;phosphoricacid,butylester</common:synonyms>
+      <common:synonyms xml:lang="en">phosphoricacid,butylester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

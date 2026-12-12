@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-[(methoxycarbonyl)amino]-3,3-dimethylbutanoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;bms214702-01;l-tert-leucine,(n-methoxycarbonyl)-;l-valine,n-(methoxycarbonyl)-3-methyl;moc-l-tert-leucine</common:synonyms>
+      <common:synonyms xml:lang="en">bms214702-01;l-tert-leucine,(n-methoxycarbonyl)-;l-valine,n-(methoxycarbonyl)-3-methyl;moc-l-tert-leucine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

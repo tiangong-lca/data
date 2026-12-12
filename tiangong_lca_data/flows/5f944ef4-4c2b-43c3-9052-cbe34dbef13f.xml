@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">zinc dinitrate</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;zincnitrate;aerotexacceleratornumber5;celloxan;gardoproducts;nitricacid,zincsalt(8ci,9ci);x4(nitrate);zincdinitrate;zincnitrate(zn(no3)2);zinc(ii)nitrate</common:synonyms>
+      <common:synonyms xml:lang="en">zincnitrate;aerotexacceleratornumber5;celloxan;gardoproducts;nitricacid,zincsalt(8ci,9ci);x4(nitrate);zincdinitrate;zincnitrate(zn(no3)2);zinc(ii)nitrate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

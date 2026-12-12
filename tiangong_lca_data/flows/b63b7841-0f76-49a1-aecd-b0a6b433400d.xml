@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alkoxylation reaction product of glycerin as starter and ethylene oxyde (eo) as monomer</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;glycerol,ethoxylated;glycerol,ethoxylated1-6.5molesethoxylated;glicerodac2</common:synonyms>
+      <common:synonyms xml:lang="en">glycerol,ethoxylated;glycerol,ethoxylated1-6.5molesethoxylated;glicerodac2</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

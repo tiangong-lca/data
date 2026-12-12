@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-methoxy-4-prop-1-en-1-ylbenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;(e)-anethole;anethole;benzene,1-methoxy-4-(1-propenyl)-,(e)-;transanethole</common:synonyms>
+      <common:synonyms xml:lang="en">(e)-anethole;anethole;benzene,1-methoxy-4-(1-propenyl)-,(e)-;transanethole</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

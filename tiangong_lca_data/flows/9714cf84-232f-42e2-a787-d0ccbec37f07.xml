@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">reaction mass of [trans-1,1,4,4-tetramethoxy-2-butene + cis-1,1,4,4-tetramethoxy-2-butene]</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;reactionmassof2-butene,1,1,4,4-tetramethoxy-,(2e)-and2-butene,1,1,4,4-tetramethoxy-,(2z)-othernamesreactionmassofcis-1,1,4,4-tetramethoxy-2-buteneandtrans-1,1,4,4-tetramethoxy-2-butene</common:synonyms>
+      <common:synonyms xml:lang="en">reactionmassof2-butene,1,1,4,4-tetramethoxy-,(2e)-and2-butene,1,1,4,4-tetramethoxy-,(2z)-othernamesreactionmassofcis-1,1,4,4-tetramethoxy-2-buteneandtrans-1,1,4,4-tetramethoxy-2-butene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

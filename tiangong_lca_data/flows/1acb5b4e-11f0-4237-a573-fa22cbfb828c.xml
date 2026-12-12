@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">3-(methoxycarbonyl)-5-nitrobenzoic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;methyl5-nitrohydrogen.isophthalate;1,3benxenedicarboxylicacid;5-nipamme;5-nitro-,1-methylester;5-nitroisophthalicacidmonomethylester</common:synonyms>
+      <common:synonyms xml:lang="en">methyl5-nitrohydrogen.isophthalate;1,3benxenedicarboxylicacid;5-nipamme;5-nitro-,1-methylester;5-nitroisophthalicacidmonomethylester</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

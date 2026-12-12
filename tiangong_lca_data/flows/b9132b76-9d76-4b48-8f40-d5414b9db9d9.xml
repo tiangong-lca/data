@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">lead monoxide</baseName>
 </name>
-      <common:synonyms xml:lang="en">inorganic;leadmonoxide;leadmonoxide(leadoxide);brm080;e315;leadoxideyellow,lead(2+)oxide;leadprotoxide;litharge(pure);massicot;plumbousoxide;yellowleadorcher;leadoxide;leadoxideyellow;lead(2+)oxide;leadprotoxide;litharge(pure);massicot;plumbousoxide;yellowleadorcher;leadoxide;puristarr9-12othernamesleadoxide</common:synonyms>
+      <common:synonyms xml:lang="en">leadmonoxide;leadmonoxide(leadoxide);brm080;e315;leadoxideyellow,lead(2+)oxide;leadprotoxide;litharge(pure);massicot;plumbousoxide;yellowleadorcher;leadoxide;leadoxideyellow;lead(2+)oxide;leadprotoxide;litharge(pure);massicot;plumbousoxide;yellowleadorcher;leadoxide;puristarr9-12othernamesleadoxide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

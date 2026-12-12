@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">alkanes, c10-c13, chloro</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;alkanes,c10-13,chloro;alkanes,c10-13,chloro(shortchainchlorinatedparaffins);chlorinatedparaffins,c10-13;cereclorothernamesshortchainchlorinatedparaffins</common:synonyms>
+      <common:synonyms xml:lang="en">alkanes,c10-13,chloro;alkanes,c10-13,chloro(shortchainchlorinatedparaffins);chlorinatedparaffins,c10-13;cereclorothernamesshortchainchlorinatedparaffins</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

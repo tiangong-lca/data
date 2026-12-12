@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">n-{2-[3-chloro-5-(trifluoromethyl)pyridin-2-yl]ethyl}-2-(trifluoromethyl)benzamide</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;fluopyram(iso);n-{2-[3-chloro-5-(trifluoromethyl)pyridin-2-yl]ethyl}-2-(trifluoromethyl)benzamide</common:synonyms>
+      <common:synonyms xml:lang="en">fluopyram(iso);n-{2-[3-chloro-5-(trifluoromethyl)pyridin-2-yl]ethyl}-2-(trifluoromethyl)benzamide</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

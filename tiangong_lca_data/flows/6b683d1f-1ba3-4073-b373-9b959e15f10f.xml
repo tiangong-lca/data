@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">4-hydroxybenzenesulfonic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;4-hydroxybenzenesulphonicacid;4-hydroxybenzenesulfonicacid;4-hydroxyphenylsulfonicacid;4-phenolsulfonicacid;benzenesulfonicacid,4-hydroxy-(9ci);benzenesulfonicacid,p-hydroxy-(8ci);p-hydroxybenzenesulfonicacid;p-phenolsulfonicacid;p-sulfophenol</common:synonyms>
+      <common:synonyms xml:lang="en">4-hydroxybenzenesulphonicacid;4-hydroxybenzenesulfonicacid;4-hydroxyphenylsulfonicacid;4-phenolsulfonicacid;benzenesulfonicacid,4-hydroxy-(9ci);benzenesulfonicacid,p-hydroxy-(8ci);p-hydroxybenzenesulfonicacid;p-phenolsulfonicacid;p-sulfophenol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

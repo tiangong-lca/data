@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,2'-[oxybis(methylene)]bis[2-(hydroxymethyl)propane-1,3-diol]</baseName>
 </name>
-      <common:synonyms xml:lang="en">organic;2,2,2&amp;#039;,2&amp;#039;-tetrakis(hydroxymethyl)-3,3&amp;#039;-oxydipropan-1-ol;d-pe300;dipentaerythritol</common:synonyms>
+      <common:synonyms xml:lang="en">2,2,2',2'-tetrakis(hydroxymethyl)-3,3'-oxydipropan-1-ol;d-pe300;dipentaerythritol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

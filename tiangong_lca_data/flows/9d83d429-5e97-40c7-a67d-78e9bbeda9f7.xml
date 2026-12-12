@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">castor oil, hydrogenated, lithium salt</baseName>
 </name>
-      <common:synonyms xml:lang="en">organometallic;castoroil,hydrogenated,lithiumsalt</common:synonyms>
+      <common:synonyms xml:lang="en">castoroil,hydrogenated,lithiumsalt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>
