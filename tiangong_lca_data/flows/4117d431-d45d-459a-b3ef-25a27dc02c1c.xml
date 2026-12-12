@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2,4-xylidine hydrochloride</baseName>
 </name>
-      <common:synonyms xml:lang="en">2,4-dimethylanilinehydrochloride;050982;1-Amino-2,4-dimethylbenzene;2,4-DMA;2,4-Dimethylaniline;2,4-Dimethylbenzenamine;2,4-Dimethylbenzeneamine;2,4-Dimethylphenylamine;2,4-XYLIDINE;2,4-Xylylamine;2,4-dimethyl-Benzenamine;2,4-dimethyl-phenylamine;2,4-dimethylbenzene-1-amine;2-Methyl-p-toluidine;4-Amino-1,3-dimethylbenzene;4-Amino-1,3-xylene;4-Amino-3-methyltoluene;4-Amino-m-xylene;4-Methyl-o-toluidine;AC-10693;AC1L1OCG;AC1Q2HZW;AKOS000119112;Aniline, 2,4-dimethyl-;BBL002472;Benzenamine, 2,4-dimethyl-;SMR001307301;ST088469;TPC-I107;asym-m-xylidene;m-Xylidine;m-Xylidine (VAN);meta-Xylidine</common:synonyms>
+      <common:synonyms xml:lang="en">2,4-dimethylanilinehydrochloride;050982;1-Amino-2,4-dimethylbenzene;2,4-DMA;2,4-Dimethylaniline;2,4-Dimethylbenzenamine;2,4-Dimethylbenzeneamine;2,4-Dimethylphenylamine;2,4-Xylylamine;2,4-dimethyl-Benzenamine;2,4-dimethyl-phenylamine;2,4-dimethylbenzene-1-amine;2-Methyl-p-toluidine;4-Amino-1,3-dimethylbenzene;4-Amino-1,3-xylene;4-Amino-3-methyltoluene;4-Amino-m-xylene;4-Methyl-o-toluidine;AC-10693;AC1L1OCG;AC1Q2HZW;AKOS000119112;Aniline, 2,4-dimethyl-;BBL002472;Benzenamine, 2,4-dimethyl-;SMR001307301;ST088469;TPC-I107;asym-m-xylidene;m-Xylidine;m-Xylidine (VAN);meta-Xylidine</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

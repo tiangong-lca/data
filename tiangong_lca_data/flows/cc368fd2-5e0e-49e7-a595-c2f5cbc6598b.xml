@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">acetaldehyde--ammonia</baseName>
 </name>
-      <common:synonyms xml:lang="en">AC1L1U8X;AC1Q4U6F;Ethanol, 1-amino-;acetaldehyde;azane</common:synonyms>
+      <common:synonyms xml:lang="en">AC1L1U8X;AC1Q4U6F;Ethanol, 1-amino-;azane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

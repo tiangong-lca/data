@@ -39,8 +39,8 @@ checkPaths:
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
 lastReviewedAt: 2026-12-12
-lastReviewedCommit: 8ad34bd818c7189a3f8998de6d4f6a8b5429aecc
-lastReviewedNote: "Data #55 upgrades scripts/validate-changed-xml.py with schema-batched xmllint, strict TIDAS/CAS check-digit validation (with temp-copy normalization for verified valid unpadded/7-digit CAS values), temp-copy W3C-XSD default xml:lang='en' materialization for LCIA generalComment (libxml2 internal-error workaround), and diff-scoped relative URI regression checks (failing newly added/introduced/deleted gaps while warning transparently on pre-existing base gaps)."
+lastReviewedCommit: 4b837a1af3fe9a6ad94e1c76f5a5eac57945d43e
+lastReviewedNote: "Reviewed Data #57: surgically synced upstream linancn/EF-reference-package-3.1-Correction PR #10 (EF-13/14/15) and Track A PR #11 (EF-12A/12B/03A/03C/03D) across 3,681 flow XMLs and 5 LCIA method XMLs; validated all 3,686 changed XMLs offline via scripts/validate-changed-xml.py --require-xmllint (0 errors); validation tooling and governance rules remain unchanged."
 related:
   - AGENTS.md
   - .docpact/config.yaml

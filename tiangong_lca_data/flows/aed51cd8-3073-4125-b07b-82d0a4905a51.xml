@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">turpentine</baseName>
 </name>
-      <common:synonyms xml:lang="en">0.0;indonesianturpentineoil;turpentineoil;essencedeterebenthine;gumturpentile;gumturpentineoil;gumturpentineoil,consistingofthevolatilefractionresultingfromthedistillationofoleoresincollectedbytappingsoftwoodsfrompinaceaderivatives(genus:pinus).itconsistsofterpenes,mainlymonoterpenessuchasalpha-pineneandbeta-pinene.;turpentine;turpentine,oil;turpentine,oil(gum);.beta.-Ketopropane;2-propanone;A0054;AC1L18NO;ACETONE, ACS;ACETONE, HPLC;AKOS000120890;Aceton;Aceton [German, Dutch, Polish];Acetone (NF);Acetone (TN);Azeton;Chevron acetone;Dimethyl formaldehyde;Dimethyl ketone;Dimethylformaldehyde;Dimethylketal;Dimethylketon;Ketone propane;Ketone, dimethyl;Ketone, dimethyl-;Methyl ketone;Propanon;Pyroacetic acid;Pyroacetic ether;acetone;beta-Ketopropane;dimethylcetone;dimethylketone;nchem.180-comp8;propan-2-one;propanone</common:synonyms>
+      <common:synonyms xml:lang="en">0.0;indonesianturpentineoil;turpentineoil;essencedeterebenthine;gumturpentile;gumturpentineoil;gumturpentineoil,consistingofthevolatilefractionresultingfromthedistillationofoleoresincollectedbytappingsoftwoodsfrompinaceaderivatives(genus:pinus).itconsistsofterpenes,mainlymonoterpenessuchasalpha-pineneandbeta-pinene.;turpentine;turpentine,oil;turpentine,oil(gum)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

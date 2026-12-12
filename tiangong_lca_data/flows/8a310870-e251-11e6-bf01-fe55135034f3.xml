@@ -15,7 +15,7 @@
           <common:category level="2">Emissions to air, unspecified</common:category>
 </common:elementaryFlowCategorization>
 </classificationInformation>
-      
+      <CASNumber>25291-17-2</CASNumber>
       <common:generalComment xml:lang="en">01.00.000</common:generalComment>
 </dataSetInformation>
     <quantitativeReference>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">ammonium acetate</baseName>
 </name>
-      <common:synonyms xml:lang="en">ammoniumacetate;acetic acid, ammonium salt;aceticacid,ammoniumsalt,ammoniumethanoate;aceticacid;azane;ammoniumethanoate;ammoniumacetat;azaniumacetate;AC1LAO3Q;Azanium Acetate;acetic acid ammonium salt</common:synonyms>
+      <common:synonyms xml:lang="en">ammoniumacetate;acetic acid, ammonium salt;aceticacid,ammoniumsalt,ammoniumethanoate;azane;ammoniumethanoate;ammoniumacetat;azaniumacetate;AC1LAO3Q;Azanium Acetate;acetic acid ammonium salt</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

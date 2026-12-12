@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">thiocyanic acid (-1 ion)</baseName>
 </name>
-      <common:synonyms xml:lang="en">AC1L1ST7;HSCN;Isothiocyanate;N#C-S(-);NCS-;Rhodanid;Rhodanide;SCN(-);Thiocyanate anion;Thiocyanate ion;Thiocyanate ion (1-);Thiocyanate ion (2-);Thiocyanogen ((SCN)2(1-));Thiozyanat;[S-C#N](-);hydrogen thiocyanate;nitridosulfidocarbonate(1-);nitridothiocarbonate(1-);nitridothiocarbonate(IV);thiocyanate;thiocyanic acid</common:synonyms>
+      <common:synonyms xml:lang="en">AC1L1ST7;HSCN;Isothiocyanate;N#C-S(-);NCS-;Rhodanid;Rhodanide;SCN(-);Thiocyanate anion;Thiocyanate ion;Thiocyanate ion (1-);Thiocyanate ion (2-);Thiocyanogen ((SCN)2(1-));Thiozyanat;[S-C#N](-);hydrogen thiocyanate;nitridosulfidocarbonate(1-);nitridothiocarbonate(1-);nitridothiocarbonate(IV);thiocyanate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">heptene</baseName>
 </name>
-      <common:synonyms xml:lang="en">1-HEPTENE;1-n-Heptene;AC1L1XQ9;AC1Q2VPB;H0042;Hept-1-ene;Heptene (mixed cis and trans);Heptene (petroleum);Heptylene;S0337;SBB059882;n-Hept-1-ene</common:synonyms>
+      <common:synonyms xml:lang="en">1-n-Heptene;AC1L1XQ9;AC1Q2VPB;H0042;Hept-1-ene;Heptene (mixed cis and trans);Heptene (petroleum);Heptylene;S0337;SBB059882;n-Hept-1-ene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

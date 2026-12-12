@@ -6,8 +6,7 @@
       <name>
         <baseName xml:lang="en">3-methylhexane</baseName>
 </name>
-      <common:synonyms xml:lang="en">3-HEXANONE;3-Oxohexane;AC1L1XIG;AC1Q2UFE;Aethylpropylketon;Ethyl n-propyl ketone;Ethyl propyl ketone;H0115;Hexan-3-one;SBB061496</common:synonyms>
-      <common:synonyms xml:lang="de">Äthylpropylketon</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

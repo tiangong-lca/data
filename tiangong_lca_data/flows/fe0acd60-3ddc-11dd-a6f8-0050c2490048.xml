@@ -6,11 +6,7 @@
       <name>
         <baseName xml:lang="en">crude oil</baseName>
 </name>
-      <common:synonyms xml:lang="en">(6)Annulene;1hyz;1l83;1swi;220l;223l;2z9g;300019X;:benzene;AC1L18SP;B0020;BENZENE, ACS;BNZ;Benzeen;Benzen;Benzene (including benzene from gasoline);Benzene + aniline combo;Benzene, labeled with carbon-14;Benzene, labeled with carbon-14 and tritium;Benzene, pure;Benzene-U-14C;Benzene-UL-14C;Benzin;Benzin (Obs.);Benzine;Benzine (Obs.);Benzol 90;Benzol diluent;Benzolene;Benzolo;Bicarburet of hydrogen;Carbon oil;Coal naphtha;Cyclohexatriene;FT-0080146;Fenzen;Mineral naphtha;Motor benzol;NCI-C55276;Nitration benzene;Phene;Phenyl hydride;Polystream;Pyrobenzol;Pyrobenzole;Q0038;RNG;Rcra waste number U019;S0631;T5329368;TRANSGENIC MODEL EVALUATION II (BENZENE);[6]Annulene;benzene;benzol;benzole;ghl.PD_Mitscher_leg0.503</common:synonyms>
-      <common:synonyms xml:lang="cs">Fenzen</common:synonyms>
-      <common:synonyms xml:lang="it">Benzolo</common:synonyms>
-      <common:synonyms xml:lang="nl">Benzeen</common:synonyms>
-      <common:synonyms xml:lang="pl">Benzen</common:synonyms>
+      <common:synonyms xml:lang="en"/>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Resources</common:category>

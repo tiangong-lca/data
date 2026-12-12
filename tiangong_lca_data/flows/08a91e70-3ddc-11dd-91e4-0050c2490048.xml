@@ -6,9 +6,7 @@
       <name>
         <baseName xml:lang="en">arsenic</baseName>
 </name>
-      <common:synonyms xml:lang="en">33As;AC1NSE3M;ARS;Agent SA;Arsen;Arsen [German,Polish];Arsenic Black;Arsenic and arsenic compounds;Arsenic and certain arsenic compounds;Arsenic compounds;Arsenic hydride;Arsenic hydride (AsH3);Arsenic, elemental;Arsenic, inorganic;Arsenic, organic compounds;Arsenic, water-soluble compounds, n.o.s;Arsenic, water-soluble compounds, n.o.s.;Arsenic-75;Arsenicals;Arseniuretted hydrogen;Arsenous hydride;Arsenowodor;Arsenwasserstoff;Colloidal arsenic;Gray arsenic;Grey arsenic;Hydrogen arsenide;LTBB003188;Metallic arsenic;arsenico;arsenicum</common:synonyms>
-      <common:synonyms xml:lang="de">Arsenwasserstoff</common:synonyms>
-      <common:synonyms xml:lang="pl">Arsenowodor</common:synonyms>
+      <common:synonyms xml:lang="en">33As;AC1NSE3M;ARS;Arsen;Arsen [German,Polish];Arsenic Black;Arsenic and arsenic compounds;Arsenic and certain arsenic compounds;Arsenic compounds;Arsenic, elemental;Arsenic, inorganic;Arsenic, organic compounds;Arsenic, water-soluble compounds, n.o.s;Arsenic, water-soluble compounds, n.o.s.;Arsenic-75;Arsenicals;Colloidal arsenic;Gray arsenic;Grey arsenic;LTBB003188;Metallic arsenic;arsenico;arsenicum</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Resources</common:category>

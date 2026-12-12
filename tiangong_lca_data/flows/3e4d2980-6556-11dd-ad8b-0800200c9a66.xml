@@ -13,7 +13,7 @@
           <common:category level="2">Emissions to soil, unspecified</common:category>
 </common:elementaryFlowCategorization>
 </classificationInformation>
-      <CASNumber>382-34-3</CASNumber>
+      <CASNumber>35042-99-0</CASNumber>
       <common:generalComment xml:lang="en">CAS was wrong; replaced with correct one. Internal note: Synonyms yet to be identified and added. Reference elementary flow of the International Reference Life Cycle Data System (ILCD).</common:generalComment>
 </dataSetInformation>
     <quantitativeReference>

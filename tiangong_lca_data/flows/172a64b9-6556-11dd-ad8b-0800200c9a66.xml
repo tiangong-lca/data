@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cis-2-pentene</baseName>
 </name>
-      <common:synonyms xml:lang="en">(Z)-2-Pentene;(Z)-Pent-2-ene;.beta.-n-Amylene;2-PENTENE;2-Pentene, (2Z)-;2-Pentene, (Z)-;3-Pentene;AC1NRZYS;Hydrocarbons, C5-unsatd.;Methylethylethylene;P0065;beta-Amylene-cis;cis-2-Amylene;cis-Pentene;cis-beta-Amylene;cis-beta-N-Amylene;sym-Methylethylethylene</common:synonyms>
+      <common:synonyms xml:lang="en">(Z)-2-Pentene;(Z)-Pent-2-ene;.beta.-n-Amylene;2-Pentene, (2Z)-;2-Pentene, (Z)-;3-Pentene;AC1NRZYS;Hydrocarbons, C5-unsatd.;Methylethylethylene;P0065;beta-Amylene-cis;cis-2-Amylene;cis-Pentene;cis-beta-Amylene;cis-beta-N-Amylene;sym-Methylethylethylene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

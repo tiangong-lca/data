@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">HFE-236ea2</baseName>
 </name>
-      <common:synonyms xml:lang="en">ether, 1,2,2-trifluoroethyl trifluoromethyl-</common:synonyms>
+      <common:synonyms xml:lang="en">2-(difluoromethoxy)-1,1,1,2-tetrafluoroethane;desflurane</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>
@@ -14,7 +14,7 @@
           <common:category level="2">Emissions to air, unspecified</common:category>
 </common:elementaryFlowCategorization>
 </classificationInformation>
-      <CASNumber>84011-06-3</CASNumber>
+      <CASNumber>57041-67-5</CASNumber>
       <common:generalComment xml:lang="en">Note that this substance has two isomers with different impact factors, but registered under the same CAS. Separate elementary flows are available. Reference elementary flow of the International Reference Life Cycle Data System (ILCD).</common:generalComment>
 </dataSetInformation>
     <quantitativeReference>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-methylpentane</baseName>
 </name>
-      <common:synonyms xml:lang="en">'Isohexane';1,1-Dimethylbutane;2-Methyl pentane;AC1L1PSI;AC1Q1PA8;Dimethylpropylmethane;I14-2688;Isohexane;LTBB004353;Methyl pentane;Pentane, 2-methyl-</common:synonyms>
+      <common:synonyms xml:lang="en">'Isohexane';1,1-Dimethylbutane;2-Methyl pentane;AC1L1PSI;AC1Q1PA8;Dimethylpropylmethane;I14-2688;Isohexane;LTBB004353;Pentane, 2-methyl-</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

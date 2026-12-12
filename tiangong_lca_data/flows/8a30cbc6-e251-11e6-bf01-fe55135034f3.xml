@@ -15,7 +15,7 @@
           <common:category level="2">Emissions to non-urban air or from high stacks</common:category>
 </common:elementaryFlowCategorization>
 </classificationInformation>
-      
+      <CASNumber>920979-28-8</CASNumber>
       <common:generalComment xml:lang="en">01.00.000</common:generalComment>
 </dataSetInformation>
     <quantitativeReference>

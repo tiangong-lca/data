@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">boron</baseName>
 </name>
-      <common:synonyms xml:lang="en">boron;boric acid;sodium metaborate;boron and compounds;borane;ferro-boron;bor;boronpowder/elementalboroninalloys;elementalboroninalloys;AC1NUWBP;Bor;Boron and compounds;Boron, metallic;boracium;bore;boro</common:synonyms>
+      <common:synonyms xml:lang="en">boron;sodium metaborate;boron and compounds;borane;ferro-boron;bor;boronpowder/elementalboroninalloys;elementalboroninalloys;AC1NUWBP;Bor;Boron and compounds;Boron, metallic;boracium;bore;boro</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-butylbenzene</baseName>
 </name>
-      <common:synonyms xml:lang="en">1-Phenylbutane;AC1L1PD3;AC1Q1I1I;AKOS000121610;B0713;Benzene, butyl-;Butylbenzene;Jsp000444;N-BUTYLBENZENE;N4B;S0667</common:synonyms>
+      <common:synonyms xml:lang="en">1-Phenylbutane;AC1L1PD3;AC1Q1I1I;AKOS000121610;B0713;Benzene, butyl-;Jsp000444;N-BUTYLBENZENE;N4B;S0667</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

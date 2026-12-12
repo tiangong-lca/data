@@ -115,7 +115,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="c90a42f9-2951-4a8d-9caf-0a755de95be8" type="flow data set" uri="../flows/c90a42f9-2951-4a8d-9caf-0a755de95be8.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -8675,7 +8675,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="f0086d49-6de7-4e5a-b7db-889a41ed00fe" type="flow data set" uri="../flows/f0086d49-6de7-4e5a-b7db-889a41ed00fe.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -28625,7 +28625,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="831444c9-3da7-4e50-a213-1673d6820418" type="flow data set" uri="../flows/831444c9-3da7-4e50-a213-1673d6820418.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -31495,7 +31495,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="2fd52568-25ec-4afd-910a-dad38768a86f" type="flow data set" uri="../flows/2fd52568-25ec-4afd-910a-dad38768a86f.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -38275,7 +38275,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="3d6e11a3-58a8-4ce2-a202-1df1b995bc23" type="flow data set" uri="../flows/3d6e11a3-58a8-4ce2-a202-1df1b995bc23.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -38615,7 +38615,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="66c96611-bcbc-4535-b218-f1730ef7f01a" type="flow data set" uri="../flows/66c96611-bcbc-4535-b218-f1730ef7f01a.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -41035,7 +41035,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="2e8e0b6d-7f9e-49cb-86ca-a807a061519e" type="flow data set" uri="../flows/2e8e0b6d-7f9e-49cb-86ca-a807a061519e.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -46805,7 +46805,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="bb35c65b-50f5-4609-ac2f-d8a2f0a537d8" type="flow data set" uri="../flows/bb35c65b-50f5-4609-ac2f-d8a2f0a537d8.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -47935,7 +47935,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="7e818477-6d0a-4b59-9bf6-0af08984d366" type="flow data set" uri="../flows/7e818477-6d0a-4b59-9bf6-0af08984d366.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -60995,7 +60995,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="b80e34a8-b3db-4ef7-8c10-2beb87c3d337" type="flow data set" uri="../flows/b80e34a8-b3db-4ef7-8c10-2beb87c3d337.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to fresh water)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to fresh water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -63745,7 +63745,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="30bb80e6-b8fc-4e45-a755-d05aa0763b4f" type="flow data set" uri="../flows/30bb80e6-b8fc-4e45-a755-d05aa0763b4f.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to fresh water)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to fresh water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -72545,7 +72545,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="3bffbe64-99f1-4d99-b7ad-2354ae68c1a0" type="flow data set" uri="../flows/3bffbe64-99f1-4d99-b7ad-2354ae68c1a0.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -73745,7 +73745,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="c7e55d87-f691-47b2-bf2b-242f13d50933" type="flow data set" uri="../flows/c7e55d87-f691-47b2-bf2b-242f13d50933.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -81335,7 +81335,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="cafde9fc-64f4-4a2c-b521-1e01cae91cc3" type="flow data set" uri="../flows/cafde9fc-64f4-4a2c-b521-1e01cae91cc3.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -86215,7 +86215,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="e01da1ce-3c30-4e3c-98e2-aa6f4019d491" type="flow data set" uri="../flows/e01da1ce-3c30-4e3c-98e2-aa6f4019d491.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -97365,7 +97365,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="4465c50f-c9c9-40eb-9c57-736d89337a5e" type="flow data set" uri="../flows/4465c50f-c9c9-40eb-9c57-736d89337a5e.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to urban air close to ground)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -100995,7 +100995,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8a11a6c8-c6df-4a91-9a1a-801bc9039511" type="flow data set" uri="../flows/8a11a6c8-c6df-4a91-9a1a-801bc9039511.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -116435,7 +116435,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="f699c59b-af9a-4b98-a3b2-ac7a10fa3fac" type="flow data set" uri="../flows/f699c59b-af9a-4b98-a3b2-ac7a10fa3fac.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -118515,7 +118515,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="142bfd04-9187-4904-bcde-ac72ba50ea5f" type="flow data set" uri="../flows/142bfd04-9187-4904-bcde-ac72ba50ea5f.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -119695,7 +119695,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="df1dc0e1-37b9-4e83-ab7a-fbee7b4b0424" type="flow data set" uri="../flows/df1dc0e1-37b9-4e83-ab7a-fbee7b4b0424.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -126325,7 +126325,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="dcdb9131-9c77-4492-a900-fc0daa96b6bf" type="flow data set" uri="../flows/dcdb9131-9c77-4492-a900-fc0daa96b6bf.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -134805,7 +134805,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="9ff4e53b-4d1c-47dc-ac7f-ed1139c5dc1c" type="flow data set" uri="../flows/9ff4e53b-4d1c-47dc-ac7f-ed1139c5dc1c.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -143545,7 +143545,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="84fc17db-ed4c-4fc9-b8e8-bc7990e2822f" type="flow data set" uri="../flows/84fc17db-ed4c-4fc9-b8e8-bc7990e2822f.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -150645,7 +150645,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="1588db63-96e4-470b-b836-f02f4d2c39cd" type="flow data set" uri="../flows/1588db63-96e4-470b-b836-f02f4d2c39cd.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -150945,7 +150945,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="14428794-83e7-4399-810a-9452c9c9d874" type="flow data set" uri="../flows/14428794-83e7-4399-810a-9452c9c9d874.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -157495,7 +157495,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="782e6251-f11d-4e71-9316-dc71abc7fd85" type="flow data set" uri="../flows/782e6251-f11d-4e71-9316-dc71abc7fd85.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -166735,7 +166735,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="c031e177-09b7-438e-89fb-eee72eaddb6c" type="flow data set" uri="../flows/c031e177-09b7-438e-89fb-eee72eaddb6c.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -172735,7 +172735,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="265984d8-a1ff-4a51-947f-2a026cffd7c4" type="flow data set" uri="../flows/265984d8-a1ff-4a51-947f-2a026cffd7c4.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to lower stratosphere and upper troposphere)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -185265,7 +185265,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="c97861c9-d32f-492f-a6e6-5b39406951c0" type="flow data set" uri="../flows/c97861c9-d32f-492f-a6e6-5b39406951c0.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -202655,7 +202655,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="c5689df9-5244-415c-b638-9db6744cd4ba" type="flow data set" uri="../flows/c5689df9-5244-415c-b638-9db6744cd4ba.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -218085,7 +218085,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="421b882a-a7bd-405f-aa8a-07256b92926b" type="flow data set" uri="../flows/421b882a-a7bd-405f-aa8a-07256b92926b.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to sea water)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to sea water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -227795,7 +227795,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="21443c15-f3a0-4537-82fd-427f06878901" type="flow data set" uri="../flows/21443c15-f3a0-4537-82fd-427f06878901.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -236755,7 +236755,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="019c7104-8a83-41b8-875c-833b324700f1" type="flow data set" uri="../flows/019c7104-8a83-41b8-875c-833b324700f1.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -236905,7 +236905,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="8b75eecc-7fe2-4c2f-8a27-f70358a1bf96" type="flow data set" uri="../flows/8b75eecc-7fe2-4c2f-8a27-f70358a1bf96.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -248625,7 +248625,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="cc21fb56-f24d-4a86-8477-8e82d5771f29" type="flow data set" uri="../flows/cc21fb56-f24d-4a86-8477-8e82d5771f29.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to water, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -255535,7 +255535,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="15d621ee-e14a-4a07-b031-c5e17439a771" type="flow data set" uri="../flows/15d621ee-e14a-4a07-b031-c5e17439a771.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -264845,7 +264845,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="d195ddb8-25c6-4d9e-9272-2770b5587ff2" type="flow data set" uri="../flows/d195ddb8-25c6-4d9e-9272-2770b5587ff2.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to fresh water)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to fresh water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -286145,7 +286145,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="281799c9-8109-44a3-8c84-18e45767e1bf" type="flow data set" uri="../flows/281799c9-8109-44a3-8c84-18e45767e1bf.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to air, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -293525,7 +293525,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="70f9d3cb-c9d7-4275-82d6-730f9094638c" type="flow data set" uri="../flows/70f9d3cb-c9d7-4275-82d6-730f9094638c.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -296105,7 +296105,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="cac92a61-262d-481e-a0b3-420a9ff44d30" type="flow data set" uri="../flows/cac92a61-262d-481e-a0b3-420a9ff44d30.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to sea water)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to sea water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -313555,7 +313555,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="575fc6b1-04a6-4e22-9fc2-71d21c6eddd6" type="flow data set" uri="../flows/575fc6b1-04a6-4e22-9fc2-71d21c6eddd6.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to sea water)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to sea water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -331555,7 +331555,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="0cbed8ad-1c91-4649-9435-fb6ad67e669e" type="flow data set" uri="../flows/0cbed8ad-1c91-4649-9435-fb6ad67e669e.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to water, unspecified (long-term))</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -343065,7 +343065,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="d8f31ffa-9d80-4b7b-92c1-c178de05b36e" type="flow data set" uri="../flows/d8f31ffa-9d80-4b7b-92c1-c178de05b36e.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to sea water)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to sea water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -349875,7 +349875,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="13dbc475-6ca8-4c33-86a5-7fc65ca87bbf" type="flow data set" uri="../flows/13dbc475-6ca8-4c33-86a5-7fc65ca87bbf.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -350865,7 +350865,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="922225d6-bf6a-4557-9ec7-b3aca1cc4672" type="flow data set" uri="../flows/922225d6-bf6a-4557-9ec7-b3aca1cc4672.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2s)-2-hydroxypropanoate (Mass, kg, Emissions to non-agricultural soil)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -386565,7 +386565,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="ad75375e-6eef-41ad-bb42-62fddebc833b" type="flow data set" uri="../flows/ad75375e-6eef-41ad-bb42-62fddebc833b.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to non-urban air or from high stacks)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -400495,7 +400495,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="c9a7bff8-8dd3-4e4f-893f-115001b21f2f" type="flow data set" uri="../flows/c9a7bff8-8dd3-4e4f-893f-115001b21f2f.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -401285,7 +401285,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="300b9f0a-cb7d-465c-b444-d899af6aa841" type="flow data set" uri="../flows/300b9f0a-cb7d-465c-b444-d899af6aa841.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -404405,7 +404405,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="b64614c0-5ac8-49b1-a654-d960e79d4f69" type="flow data set" uri="../flows/b64614c0-5ac8-49b1-a654-d960e79d4f69.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">(2r)-2,4-dihydroxy-n-(3-hydroxypropyl)-3,3-dimethylbutanamide (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -424715,7 +424715,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="2acf670b-abdf-4144-a21f-2e5171dc4bad" type="flow data set" uri="../flows/2acf670b-abdf-4144-a21f-2e5171dc4bad.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">methyl 2-hydroxypropanoate (Mass, kg, Emissions to fresh water)</common:shortDescription>
+<common:shortDescription xml:lang="en">methyl (2r)-2-hydroxypropanoate (Mass, kg, Emissions to fresh water)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -433685,7 +433685,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="df115b9e-5954-410b-ae15-f9afc1aa0e5a" type="flow data set" uri="../flows/df115b9e-5954-410b-ae15-f9afc1aa0e5a.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to soil, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
@@ -436895,7 +436895,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="1cef9329-399c-40ed-bf89-2bc020c7c590" type="flow data set" uri="../flows/1cef9329-399c-40ed-bf89-2bc020c7c590.xml" version="00.00.002">
-<common:shortDescription xml:lang="en">bis(2-ethylhexyl) but-2-enedioate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
+<common:shortDescription xml:lang="en">bis(2-ethylhexyl) fumarate (Mass, kg, Emissions to air, indoor)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>

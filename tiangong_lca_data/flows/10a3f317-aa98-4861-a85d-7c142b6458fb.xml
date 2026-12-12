@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">octan-3-one</baseName>
 </name>
-      <common:synonyms xml:lang="en">'Ethyl isoamyl ketone';2-Methylbutyl ethyl ketone;3-Heptanone, 5-methyl-;3-Methyl-5-heptanone;5-METHYL-3-HEPTANONE;5-Methylheptan-3-one;5-methyl-3-heptanon;AC1L1PMO;AC1Q2S8G;AC1Q5GYJ;AKOS000121337;BB_SC-6894;Ethyl 2-methylbutyl ketone;Ethyl amyl ketone;Ethyl sec-amyl ketone</common:synonyms>
+      <common:synonyms xml:lang="en">Ethyl amyl ketone</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

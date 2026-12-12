@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">hexane-1,6-diol</baseName>
 </name>
-      <common:synonyms xml:lang="en">hexane-1,6-diol;1,6-hexanediol;hexamethylene glycol;.alpha.,.omega.-hexanediol;.omega.-hexanediol;1,6-dihydroxyhexane;1,6-hexanediol(8ci,9ci);1.6-hexandiol;adipol;coronate;hdo;hexamethyleneglycol;hexamethylenediol;hexan-1,6-diol;miractan;nippollan;cyclohexanone;hexanediol;.alpha.,.omega.-Hexanediol;.omega.-Hexanediol;1,6-Dihydroxyhexane;1,6-HEXANEDIOL;1,6-Hexylene Glycol;AC1L1ZGI;AKOS003242194;H0099;HEZ;Hexamethylene glycol;Hexamethylenediol;I14-0593;alpha,omega-Hexanediol</common:synonyms>
+      <common:synonyms xml:lang="en">hexane-1,6-diol;1,6-hexanediol;hexamethylene glycol;.alpha.,.omega.-hexanediol;.omega.-hexanediol;1,6-dihydroxyhexane;1,6-hexanediol(8ci,9ci);1.6-hexandiol;adipol;coronate;hdo;hexamethyleneglycol;hexamethylenediol;hexan-1,6-diol;miractan;nippollan;hexanediol;.alpha.,.omega.-Hexanediol;.omega.-Hexanediol;1,6-Dihydroxyhexane;1,6-HEXANEDIOL;1,6-Hexylene Glycol;AC1L1ZGI;AKOS003242194;H0099;HEZ;Hexamethylene glycol;Hexamethylenediol;I14-0593;alpha,omega-Hexanediol</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

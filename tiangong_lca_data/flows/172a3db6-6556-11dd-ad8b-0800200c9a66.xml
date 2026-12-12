@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">2-butene-trans</baseName>
 </name>
-      <common:synonyms xml:lang="en">(2E)-2-Butene;(2E)-but-2-ene;(E)-2-Butene;(E)-2-C4H8;(E)-But-2-ene;.beta.-Butene;2-BUTENE;2-BUTENE, (E)-;2-Buten;2-Butene, (2E)-;2-trans-Butene;AC1L1XLE;B0691;Butene, 2-;Butene, mixed -1- and -2- isomers;Butene-2;Butylene-2;CH3CH=CHCH3;Dimethylethylene;Hydrocarbons, C4-unsatd.;Isoprene C4 products;Low-boiling butene-2;OR4472;Pseudobutylene;beta-Butene;beta-Butylene;beta-trans-Butylene;but-2-ene;trans-1,2-Dimethylethylene;trans-2-Butene;trans-But-2-en;trans-Butene</common:synonyms>
+      <common:synonyms xml:lang="en">(2E)-2-Butene;(2E)-but-2-ene;(E)-2-Butene;(E)-2-C4H8;(E)-But-2-ene;.beta.-Butene;2-BUTENE;2-BUTENE, (E)-;2-Buten;2-Butene, (2E)-;2-trans-Butene;AC1L1XLE;B0691;Butene, 2-;Butene, mixed -1- and -2- isomers;Butene-2;Butylene-2;CH3CH=CHCH3;Dimethylethylene;Hydrocarbons, C4-unsatd.;Isoprene C4 products;Low-boiling butene-2;OR4472;Pseudobutylene;beta-Butene;beta-Butylene;beta-trans-Butylene;trans-1,2-Dimethylethylene;trans-2-Butene;trans-But-2-en;trans-Butene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

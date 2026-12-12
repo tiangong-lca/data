@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">phenylacetic acid</baseName>
 </name>
-      <common:synonyms xml:lang="en">phenylaceticacid;phenylacetic acid;phenyl-acetic acid;benzeneacetic acid;acetic acid, phenyl-;2-phenylaceticacid;benzenaceticacid;phenylessigsã¤ure;.alpha.-Toluic acid;.omega.-Phenylacetic acid;2-Phenylacetic acid;AB1003238;AC1L1AI8;AC1Q74Z6;AKOS000291351;Acetic acid, phenyl-;Benzenacetic acid;Benzeneacetic acid;Benzeneacetiic acid;Benzylcarboxylic acid;Benzylformic acid;I14-7335;Kyselina fenyloctova;NCI60_000596;NCI60_002571;PAA;PHENYL-ACETIC ACID;Phenylethanoic acid;Phenyllacetic acid;SBB058199;alpha-Toluic acid;alpha-Tolylic acid;nchem.1002-comp1;phenylacetate;|A-Tolylic acid</common:synonyms>
+      <common:synonyms xml:lang="en">phenylaceticacid;phenylacetic acid;phenyl-acetic acid;benzeneacetic acid;acetic acid, phenyl-;2-phenylaceticacid;benzenaceticacid;phenylessigsã¤ure;.alpha.-Toluic acid;.omega.-Phenylacetic acid;2-Phenylacetic acid;AB1003238;AC1L1AI8;AC1Q74Z6;AKOS000291351;Acetic acid, phenyl-;Benzenacetic acid;Benzeneacetic acid;Benzeneacetiic acid;Benzylcarboxylic acid;Benzylformic acid;I14-7335;Kyselina fenyloctova;NCI60_000596;NCI60_002571;PAA;PHENYL-ACETIC ACID;Phenylethanoic acid;Phenyllacetic acid;SBB058199;alpha-Toluic acid;alpha-Tolylic acid;nchem.1002-comp1;|A-Tolylic acid</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

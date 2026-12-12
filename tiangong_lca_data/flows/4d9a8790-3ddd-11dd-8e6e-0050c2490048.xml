@@ -6,8 +6,7 @@
       <name>
         <baseName xml:lang="en">dibromodulcitol</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,6-Dibrom-1,6-didesoxy-D-mannit;1,6-Dibromo-1,6-D-didesoxymannitol;1,6-Dibromo-1,6-dideoxy-D-galactitol;1,6-Dibromo-1,6-dideoxy-D-mannitol;1,6-Dibromo-1,6-dideoxydulcitol;1,6-Dibromo-1,6-dideoxydulcitol (VAN);1,6-Dibromo-1,6-dideoxygalactitol;1,6-Dibromo-1,6-dideoxyhexitol;1,6-Dibromo-1,6-dideoxymannitol;1,6-Dibromo-D-mannitol;1,6-Dibromodideoxydulcitol;1,6-Dibromodulcitol;1,6-Dibromomannitol;1,6-Dideoy-1,6-dibromo-D-mannitol;1,6-dibromohexane-2,3,4,5-tetrol;AC1L1HNM;AC1Q27KU;Allitol, 1,6-dibromo-1,6-dideoxy-;D-Allitol, 1,6-dibromo-1,6-dideoxy-;D-Dibromomannitol;D-Mannitol, 1,6-dibromo-1,6-dideoxy-;DBD (alcohol);Dibromannit;Dibromannitol;Dibromdulcit;Dibromdulcitol;Dibromogalactitol;Elobromol;Galactitol, 1,6-dibromo-1,6-dideoxy-;KST-1B5660;Mannitol, 1,6-dibromo-1,6-dideoxy-, D-;Mielobromol;Mitobronitolum;Mitolactol;Mitolactolum;Myebrol;Myelobromol;NCI-C04762;NCI-C04795;NCI60_000115;NCI60_005034;R 54;mitobronitol</common:synonyms>
-      <common:synonyms xml:lang="de">1,6-Dibrom-1,6-didesoxy-D-mannit</common:synonyms>
+      <common:synonyms xml:lang="en">1,6-Dibromo-1,6-dideoxy-D-galactitol;1,6-Dibromo-1,6-dideoxydulcitol;1,6-Dibromo-1,6-dideoxydulcitol (VAN);1,6-Dibromo-1,6-dideoxygalactitol;1,6-Dibromo-1,6-dideoxyhexitol;1,6-Dibromodideoxydulcitol;1,6-Dibromodulcitol;1,6-dibromohexane-2,3,4,5-tetrol;AC1L1HNM;AC1Q27KU;Allitol, 1,6-dibromo-1,6-dideoxy-;D-Allitol, 1,6-dibromo-1,6-dideoxy-;DBD (alcohol);Dibromdulcit;Dibromdulcitol;Dibromogalactitol;Elobromol;Galactitol, 1,6-dibromo-1,6-dideoxy-;KST-1B5660;Mielobromol;Mitolactol;Mitolactolum;Myebrol;NCI-C04762;NCI-C04795;NCI60_000115;NCI60_005034;R 54</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

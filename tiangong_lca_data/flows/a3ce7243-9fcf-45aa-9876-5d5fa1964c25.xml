@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">chloronaphthalene</baseName>
 </name>
-      <common:synonyms xml:lang="en">chloronaphthalene;1-chloronaphthalene;2,4-dimethyl-1-benzofuran;3,6-dimethyl-1-benzofuran;4,7-dimethyl-1-benzofuran;5,6-dimethyl-1-benzofuran;AC1L1OYZ;DIMETHYLBENZOFURAN</common:synonyms>
+      <common:synonyms xml:lang="en">chloronaphthalene;2,4-dimethyl-1-benzofuran;3,6-dimethyl-1-benzofuran;4,7-dimethyl-1-benzofuran;5,6-dimethyl-1-benzofuran;AC1L1OYZ;DIMETHYLBENZOFURAN</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

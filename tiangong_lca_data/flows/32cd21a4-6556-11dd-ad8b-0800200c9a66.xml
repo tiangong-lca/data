@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">radon-222</baseName>
 </name>
-      <common:synonyms xml:lang="en">(219rn)radon;(224rn)radon;(226rn)radon;86Rn;AC1L2NQ4;Alphatron;KST-1A1577;KST-1A1903;KST-1A3987;Niton;Niton /(222)Radon;Niton /(222)Radon/;RADON;RN;Radium emanation;Radon 222;Radon, radioactive;Thoron (Element);actinon</common:synonyms>
+      <common:synonyms xml:lang="en">(219rn)radon;(224rn)radon;(226rn)radon;86Rn;AC1L2NQ4;Alphatron;KST-1A1577;KST-1A1903;KST-1A3987;Niton;Niton /(222)Radon;Niton /(222)Radon/;RN;Radium emanation;Radon 222;Radon, radioactive;Thoron (Element);actinon</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">fluazifop-p-butyl</baseName>
 </name>
-      <common:synonyms xml:lang="en">butyl(rs)-2-[4-(5-trifluoromethyl-2-pyridyloxy)phenoxy]propionate;butyl2-[4-[[5-(trifluoromethyl)-2-pyridyl]oxy]phenoxy]propionate;fluazifop-butyl(iso);butyl(2r)-2-(4-{[5-(trifluoromethyl)pyridin-2-yl]oxy}phenoxy)propanoate;fluazifop-butyl;AC1MHW40;AC1Q2X7L;Butyl (R)-2-(4-((5-(trifluoromethyl)-2-pyridinyl)oxy)phenoxy)propanoate;Butyl (R)-2-(4-(5-trifluoromethyl)-2-pyridyloxy)phenoxypropionate;Fusilade 2000;Fusilade 5;Fusilade DX;Fusilade II;Fusilade S;Fusilade super;I06-1789;PP 005;PP005 2E Herbicide;Propanoic acid, 2-(4-((5-(trifluoromethyl)-2-pyridinyl)oxy)phenoxy)-, butyl ester, (2R)-;Propanoic acid, 2-(4-((5-(trifluoromethyl)-2-pyridinyl)oxy)phenoxy)-, butyl ester, (R)-;ST51053238;butyl (2R)-2-(4-{[5-(trifluoromethyl)pyridin-2-yl]oxy}phenoxy)propanoate;butyl (2R)-2-[4-[5-(trifluoromethyl)pyridin-2-yl]oxyphenoxy]propanoate</common:synonyms>
+      <common:synonyms xml:lang="en">butyl(rs)-2-[4-(5-trifluoromethyl-2-pyridyloxy)phenoxy]propionate;butyl2-[4-[[5-(trifluoromethyl)-2-pyridyl]oxy]phenoxy]propionate;fluazifop-butyl(iso);butyl(2r)-2-(4-{[5-(trifluoromethyl)pyridin-2-yl]oxy}phenoxy)propanoate;AC1MHW40;AC1Q2X7L;Butyl (R)-2-(4-((5-(trifluoromethyl)-2-pyridinyl)oxy)phenoxy)propanoate;Butyl (R)-2-(4-(5-trifluoromethyl)-2-pyridyloxy)phenoxypropionate;Fusilade 2000;Fusilade 5;Fusilade DX;Fusilade II;Fusilade S;Fusilade super;I06-1789;PP 005;PP005 2E Herbicide;Propanoic acid, 2-(4-((5-(trifluoromethyl)-2-pyridinyl)oxy)phenoxy)-, butyl ester, (2R)-;Propanoic acid, 2-(4-((5-(trifluoromethyl)-2-pyridinyl)oxy)phenoxy)-, butyl ester, (R)-;ST51053238;butyl (2R)-2-(4-{[5-(trifluoromethyl)pyridin-2-yl]oxy}phenoxy)propanoate;butyl (2R)-2-[4-[5-(trifluoromethyl)pyridin-2-yl]oxyphenoxy]propanoate</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>
@@ -17,7 +17,7 @@
       <CASNumber>79241-46-6</CASNumber>
       <common:generalComment xml:lang="en">Reference elementary flow of the International Reference Life Cycle Data System (ILCD).</common:generalComment>
 	  <common:other>
-<ecn:ECNumber>274-125-6</ecn:ECNumber>
+<ecn:ECNumber>616-669-2</ecn:ECNumber>
 </common:other>
 </dataSetInformation>
     <quantitativeReference>

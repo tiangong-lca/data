@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">cyhalothrin</baseName>
 </name>
-      <common:synonyms xml:lang="en">AC1NQZ7X;Commodore;Coopertix [veterinary];Coopertix [veterinary] (TN);Cyhalothrin (BAN);Icon;Karate insecticide;OMS 3021;OMS-3021;PP 321;Sentinel;[cyano-(3-phenoxyphenyl)methyl] 3-[(Z)-2-chloro-3,3,3-trifluoroprop-1-enyl]-2,2-dimethylcyclopropane-1-carboxylate;alpha-cyano-3-phenoxybenzyl 3-(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2-dimethyl cyclopropanecarboxylate;cyano(3-phenoxyphenyl)methyl 3-[(1Z)-2-chloro-3,3,3-trifluoroprop-1-en-1-yl]-2,2-dimethylcyclopropanecarboxylate;lambclacyhalothrin;lambda-Cyhalothrin;lambdacyhalothrin</common:synonyms>
+      <common:synonyms xml:lang="en">AC1NQZ7X;Commodore;Coopertix [veterinary];Coopertix [veterinary] (TN);Cyhalothrin (BAN);Icon;Karate insecticide;OMS 3021;OMS-3021;PP 321;Sentinel;[cyano-(3-phenoxyphenyl)methyl] 3-[(Z)-2-chloro-3,3,3-trifluoroprop-1-enyl]-2,2-dimethylcyclopropane-1-carboxylate;alpha-cyano-3-phenoxybenzyl 3-(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2-dimethyl cyclopropanecarboxylate;cyano(3-phenoxyphenyl)methyl 3-[(1Z)-2-chloro-3,3,3-trifluoroprop-1-en-1-yl]-2,2-dimethylcyclopropanecarboxylate;lambclacyhalothrin;lambdacyhalothrin</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

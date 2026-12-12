@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">technetium-99</baseName>
 </name>
-      <common:synonyms xml:lang="en">(99)43Tc;(99)Tc;99Tc;AC1L1B7I;Tc 99;Technetium, isotope of mass 99;Technetium-99M;Technetium-99mTc</common:synonyms>
+      <common:synonyms xml:lang="en">(99)43Tc;(99)Tc;99Tc;AC1L1B7I;Tc 99;Technetium, isotope of mass 99;Technetium-99mTc</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

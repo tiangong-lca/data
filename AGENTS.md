@@ -44,8 +44,8 @@ checkPaths:
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
 lastReviewedAt: 2026-12-12
-lastReviewedCommit: 8ad34bd818c7189a3f8998de6d4f6a8b5429aecc
-lastReviewedNote: "Reviewed Data #55: upgraded scripts/validate-changed-xml.py with schema-batched xmllint, strict CAS check-digit validation, LCIA generalComment XSD temp-copy workaround, and diff-scoped relative URI regression guard; repository ownership, branch policy, workflow boundaries, and retired release boundaries remain unchanged."
+lastReviewedCommit: 4b837a1af3fe9a6ad94e1c76f5a5eac57945d43e
+lastReviewedNote: "Reviewed Data #57: surgically synced upstream linancn/EF-reference-package-3.1-Correction PR #10 (EF-13/14/15, 6a114a8fe..2d747d01f) and Track A PR #11 (EF-12A/12B/03A/03C/03D, b1f0c84e4..78846dc82) across 3,681 flow XMLs and 5 LCIA method XMLs (including +9 WMO ODP=0.14 factors in b5c629d6 and 100% xml:lang='zh' preservation); repository ownership, branch policy, validation tooling, and retired release boundaries remain unchanged."
 related:
   - .docpact/config.yaml
   - docs/agents/repo-architecture.md

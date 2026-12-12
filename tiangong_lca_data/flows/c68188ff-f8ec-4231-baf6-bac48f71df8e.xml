@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">1-hexene</baseName>
 </name>
-      <common:synonyms xml:lang="en">hex-1-ene;1-hexene;hexene;hexene-1;kunlun;linealene6;neodene6;neodene6xhp;1-hexen;20370_592-41-6;hex-1-exe;hexane;(C6-C7) alpha olefins(petroleum);1-n-Hexene;AC1L1XP6;AC1Q2VCC;Alkenes, C6-7 alpha-;Alkenes, C6-9 alpha-;Butyl ethylene;Butylethylene;Dialene 6;H0121;Hex-1-ene;Hexene-1;Hexylene;I14-6506;LTBB001095;S0336;alpha olefins (petroleum), (C6-C9) cut</common:synonyms>
+      <common:synonyms xml:lang="en">hex-1-ene;1-hexene;hexene-1;kunlun;linealene6;neodene6;neodene6xhp;1-hexen;20370_592-41-6;hex-1-exe;(C6-C7) alpha olefins(petroleum);1-n-Hexene;AC1L1XP6;AC1Q2VCC;Alkenes, C6-7 alpha-;Alkenes, C6-9 alpha-;Butyl ethylene;Butylethylene;Dialene 6;H0121;Hex-1-ene;Hexene-1;Hexylene;I14-6506;LTBB001095;S0336;alpha olefins (petroleum), (C6-C9) cut</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

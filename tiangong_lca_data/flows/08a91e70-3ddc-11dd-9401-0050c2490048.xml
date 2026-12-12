@@ -6,13 +6,7 @@
       <name>
         <baseName xml:lang="en">fluorine</baseName>
 </name>
-      <common:synonyms xml:lang="en">(18f)hydrogen fluoride;(3h)hydrogen fluoride;9F;AC1L24SO;AC1Q4HET;Acide fluorhydrique;Acido fluorhidrico;Acido fluoridrico;Antisal 2B;FLO;FLUORO GROUP;Fluorhydric acid;Fluorowodor;Fluorure d'hydrogene anhydre;Fluoruro de hidrogeno anhidro;Fluorwasserstoff;Fluorwaterstof;HYDROFLUORIC ACID;HYDROFLUORIC ACID, ACS;Hydrofluoride;Hydrogen fluoride (HF);Hydrogenfluorid;KST-1A1344;KST-1A1444;PC4826;Rubigine;[HF];fluorane;fluoridohydrogen;fluorum;fluorure d'hydrogene;hydrogen fluorid</common:synonyms>
-      <common:synonyms xml:lang="de">Fluorwasserstoff</common:synonyms>
-      <common:synonyms xml:lang="fr">Acide fluorhydrique;Fluorure d'hydrogene anhydre</common:synonyms>
-      <common:synonyms xml:lang="it">Acido fluoridrico</common:synonyms>
-      <common:synonyms xml:lang="nl">Fluorwaterstof</common:synonyms>
-      <common:synonyms xml:lang="pl">Fluorowodor</common:synonyms>
-      <common:synonyms xml:lang="es">Fluoruro de hidrogeno anhidro</common:synonyms>
+      <common:synonyms xml:lang="en">9F;FLO;fluorum</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

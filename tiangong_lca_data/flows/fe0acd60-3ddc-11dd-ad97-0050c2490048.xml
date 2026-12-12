@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">xylene (all isomers)</baseName>
 </name>
-      <common:synonyms xml:lang="en">1,3-Dimethylbenzene;1,3-Dimethylbenzene, benzylated;1,3-Dimethylbenzol;1,3-Xylene;2,4-Xylene;3-Xylene;AB1002661;AC1L1PVL;AC1Q2QZ7;AKOS000121123;BENZENE,1,3-DIMETHYL;Benzene, 1,3-dimethyl-;Benzene, 1,3-dimethyl-, benzylated;Benzene, m-dimethyl-;Benzylated m-xylene;LTBB002308;M-XYLENE;S0648;Santosol 150;X0013;Xylene, m-;Xylene, mixed isomers;m-Dimethylbenzene;m-Methyltoluene;m-Xylene, benzylated;m-Xylenes;m-Xylol;meta-Xylene</common:synonyms>
+      <common:synonyms xml:lang="en">1,3-Dimethylbenzene;1,3-Dimethylbenzene, benzylated;1,3-Dimethylbenzol;1,3-Xylene;2,4-Xylene;3-Xylene;AB1002661;AC1L1PVL;AC1Q2QZ7;AKOS000121123;BENZENE,1,3-DIMETHYL;Benzene, 1,3-dimethyl-;Benzene, 1,3-dimethyl-, benzylated;Benzene, m-dimethyl-;Benzylated m-xylene;LTBB002308;S0648;Santosol 150;X0013;Xylene, m-;Xylene, mixed isomers;m-Dimethylbenzene;m-Methyltoluene;m-Xylene, benzylated;m-Xylenes;m-Xylol;meta-Xylene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>

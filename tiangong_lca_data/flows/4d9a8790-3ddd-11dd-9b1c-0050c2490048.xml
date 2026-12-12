@@ -6,7 +6,7 @@
       <name>
         <baseName xml:lang="en">butene</baseName>
 </name>
-      <common:synonyms xml:lang="en">.alpha.-Butene;1-BUTENE;1-Butene, homopolymer;1-Butylene;1-C4H8;1-n-Butene;AC1L1POI;AC1Q2SNX;Actipol E6;B0689;But-1-ene;Butene, 1-;Butene, homopolymer, phosphosulfurized;Butene, homopolymer, phosphosulfurized, steam treated;Butene, polymer-bound;Butene-1;Butylene;Ethylethylene;LT01409539;Poly(1-butene);Poly-alpha-butylene;alpha-Butene;alpha-Butylene;n-Butene;n-Butylene</common:synonyms>
+      <common:synonyms xml:lang="en">.alpha.-Butene;1-Butene, homopolymer;1-Butylene;1-C4H8;1-n-Butene;AC1L1POI;AC1Q2SNX;Actipol E6;B0689;But-1-ene;Butene, 1-;Butene, homopolymer, phosphosulfurized;Butene, homopolymer, phosphosulfurized, steam treated;Butene, polymer-bound;Butene-1;Butylene;Ethylethylene;LT01409539;Poly(1-butene);Poly-alpha-butylene;alpha-Butene;alpha-Butylene;n-Butene;n-Butylene</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>
           <common:category level="0">Emissions</common:category>
