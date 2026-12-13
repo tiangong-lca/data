@@ -4,9 +4,9 @@
     <dataSetInformation>
       <common:UUID>08a91e70-3ddc-11dd-9304-0050c2490048</common:UUID>
       <name>
-        <baseName xml:lang="en">1,1,1-trichloroethane</baseName>
+        <baseName xml:lang="en">1,1,2-trichloroethane</baseName>
 </name>
-      <common:synonyms xml:lang="en">.beta.-T;.beta.-Trichloroethane;1,1,1-trichloroethane (VINYL TRICHLORIDE);1,1,2-Trichloraethan;1,1,2-Trichlorethane;1,1,1-trichloroethane, 14C-2-labeled;1,1,1-trichloroethane, 36Cl-labeled;1,2,2-Trichloroethane;112-TRICHLOROETHANE;AC1L1MU1;AC1Q3TTX;AKOS000118752;Ethane trichloride;Ethane, 1,1,2-trichloro-;I14-6705;LTBB001573;NCI-C04579;S0640;T0381;Trichloroethane, 1,1,2-;Trojchloroetan(1,1,2);Vinyl trichloride;Vinyltrichloride;beta-T;beta-Trichloroethane</common:synonyms>
+      <common:synonyms xml:lang="en">.beta.-T;.beta.-Trichloroethane;1,1,2-Trichloraethan;1,1,2-Trichlorethane;1,2,2-Trichloroethane;112-TRICHLOROETHANE;AC1L1MU1;AC1Q3TTX;AKOS000118752;Ethane trichloride;Ethane, 1,1,2-trichloro-;I14-6705;LTBB001573;NCI-C04579;S0640;T0381;Trichloroethane, 1,1,2-;Trojchloroetan(1,1,2);Vinyl trichloride;Vinyltrichloride;beta-T;beta-Trichloroethane</common:synonyms>
       <common:synonyms xml:lang="pl">Trojchloroetan(1,1,2)</common:synonyms>
       <classificationInformation>
         <common:elementaryFlowCategorization>

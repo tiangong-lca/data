@@ -33,9 +33,9 @@ checkPaths:
   - .github/workflows/validate-xml.yml
   - scripts/validate-changed-xml.py
   - tests/test_validate_changed_xml.py
-lastReviewedAt: 2026-12-12
-lastReviewedCommit: c9c4e724f85bb420357981c2e9800245864799ca
-lastReviewedNote: "Reviewed Data #59: surgically synced upstream linancn/EF-reference-package-3.1-Correction PR #13 (EF-17) across 46,187 flow XMLs and 10 LCIA method XMLs (100% field-level parity with ef@78846dc82 and 100% xml:lang='zh' preserved); repository ownership and retired release architecture remain unchanged."
+lastReviewedAt: 2026-12-13
+lastReviewedCommit: 8c4ca5c3059533fa30cf984148855b93017dad67
+lastReviewedNote: "Data #61 reviewed one air-flow label, seven exact references and twelve HFE-7100 CAS removals. The curated metadata changes leave identities, method assignments and packaging unchanged."
 related:
   - AGENTS.md
   - .docpact/config.yaml
