@@ -44934,7 +44934,7 @@
 </factor>
 <factor>
 <referenceToFlowDataSet refObjectId="08a91e70-3ddc-11dd-9304-0050c2490048" type="flow data set" uri="../flows/08a91e70-3ddc-11dd-9304-0050c2490048.xml" version="04.00.004">
-<common:shortDescription xml:lang="en">1,1,1-trichloroethane (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
+<common:shortDescription xml:lang="en">1,1,2-trichloroethane (Mass, kg, Emissions to air, unspecified)</common:shortDescription>
 </referenceToFlowDataSet>
 <location/>
 <exchangeDirection>Output</exchangeDirection>
